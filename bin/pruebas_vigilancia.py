@@ -146,6 +146,25 @@ assert V.revisar_ejercicio_anual(
      "https://x.gob.mx/a_2026.pdf", "vigencia_anual": False}) == []
 print("solo se prueban los marcados vigencia_anual  OK")
 
+# corte por servidor: tras UMBRAL_HOST fallos de red seguidos, el host se
+# salta sin tocar la red (aquí, un puerto local cerrado: falla al instante)
+V.FALLOS_HOST.clear()
+_t, _p = V.time.sleep, V.REINTENTOS
+V.time.sleep, V.REINTENTOS = (lambda s: None), 0
+caido = "http://127.0.0.1:9/x.pdf"
+for _ in range(V.UMBRAL_HOST):
+    assert V.pedir(caido)[2] not in (None, "host_inaccesible")
+assert V.host_caido("127.0.0.1:9")
+assert V.pedir(caido)[2] == "host_inaccesible"
+assert V.hosts_de({"url_pdf": caido, "url_word": None}) == {"127.0.0.1:9"}
+V.time.sleep, V.REINTENTOS = _t, _p
+V.FALLOS_HOST.clear()
+print("corte por servidor caído  OK")
+
+# las etiquetas nuevas se imprimen primero en el reporte
+assert V.ETIQUETAS["host_inaccesible"] and V.ETIQUETAS["corrida_incompleta"]
+print("etiquetas de cobertura incompleta  OK")
+
 print("\nTodas las pruebas pasaron.")
 
 
