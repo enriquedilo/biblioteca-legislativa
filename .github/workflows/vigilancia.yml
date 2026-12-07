@@ -47,27 +47,38 @@ jobs:
           fi
 
       - name: Guardar el estado observado
+        # Aunque la revisión falle: sin constancia, una semana caída se ve
+        # igual que una semana sin cambios.
+        if: always()
         run: |
           git config user.name "Vigilancia de reformas"
           git config user.email "209737312+enriquedilo@users.noreply.github.com"
+          if [ "${{ steps.revision.outcome }}" != "success" ]; then
+            { printf '> **La revisión de esta semana falló o se canceló** (%s). Lo que sigue es el reporte de la corrida anterior: no hubo detección esta semana.\n\n' "$(date -u +%Y-%m-%d)"; cat vigilancia/reporte.md; } > vigilancia/reporte.tmp && mv vigilancia/reporte.tmp vigilancia/reporte.md
+          fi
           # Deja constancia de la corrida aunque no haya hallazgos: sin esto,
           # una semana sin cambios y una semana sin ejecutarse se ven igual.
           printf '{\n  "corrida_utc": "%s",\n  "disparo": "%s",\n  "revisados": "%s",\n  "hallazgos": "%s"\n}\n' \
             "$(date -u +%Y-%m-%dT%H:%M:%SZ)" \
             "${{ github.event_name }}" \
-            "${{ steps.revision.outputs.revisados }}" \
-            "${{ steps.revision.outputs.hallazgos }}" > vigilancia/ultima_corrida.json
+            "${{ steps.revision.outputs.revisados || 'fallo' }}" \
+            "${{ steps.revision.outputs.hallazgos || 'fallo' }}" > vigilancia/ultima_corrida.json
           git add vigilancia/
           if git diff --cached --quiet; then
             echo "Sin cambios que registrar."
           else
             git commit -m "Vigilancia: ${{ steps.revision.outputs.revisados }} ordenamientos revisados" \
                        -m "Estado y reporte de la corrida automática. Detección únicamente: no se convirtió ni se actualizó ningún texto del acervo."
-            git push
+            # Si se fusionó un PR durante la corrida, el push directo falla
+            # por no ser fast-forward y se perdería el registro.
+            for i in 1 2 3; do
+              git pull --rebase origin main && git push && break
+              sleep 10
+            done
           fi
 
       - name: Avisar si algo se movió
-        if: steps.revision.outputs.hallazgos == 'si'
+        if: always() && (steps.revision.outputs.hallazgos == 'si' || steps.revision.outcome != 'success')
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
