@@ -1,0 +1,903 @@
+{
+  "id": 60,
+  "fecha_revision": "2026-12-07T19:53:11.478847+00:00",
+  "resultado": "Conversión conservada; cotejo Word/PDF con incidencias",
+  "originales_sha256_verificados": true,
+  "paginas_pdf": 51,
+  "paginas_sin_texto": [],
+  "pagina_blanca_confirmada_visualmente": false,
+  "texto_conservado": true,
+  "comparacion_word_pdf": {
+    "palabras_comparadas": 31947,
+    "palabras_pdf": 33434,
+    "frecuencias_coinciden": false,
+    "orden_coincide_separando_nota_al_pie": false,
+    "nota_al_pie_reubicada_por_lector_word": null,
+    "normalizaciones_solo_comparacion": [
+      "Misma función lexical_tokens de Sinaloa; no modifica los originales ni el Markdown."
+    ],
+    "limite": "Campos Word y encabezados permanecen en el control; las diferencias se reportan sin reparación.",
+    "solo_word": {
+      "diario": 1,
+      "oficial": 1,
+      "noviembre": 1,
+      "page": 2,
+      "mergeformat": 1,
+      "viernes": 1,
+      "embed": 1,
+      "word": 1,
+      "picture": 1,
+      "numpages": 1
+    },
+    "solo_pdf": {
+      "ley": 100,
+      "de": 348,
+      "ingresos": 50,
+      "la": 100,
+      "federación": 50,
+      "para": 50,
+      "el": 50,
+      "ejercicio": 50,
+      "fiscal": 50,
+      "cámara": 50,
+      "diputados": 50,
+      "del": 50,
+      "h": 50,
+      "congreso": 50,
+      "unión": 50,
+      "nueva": 50,
+      "dof": 50,
+      "secretaría": 100,
+      "general": 50,
+      "servicios": 50,
+      "parlamentarios": 50
+    }
+  },
+  "articulos_word": [
+    "1",
+    "2",
+    "2",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34"
+  ],
+  "articulos_pdf": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "artículo2",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "artículo93de",
+    "16",
+    "artículo22de",
+    "17",
+    "18",
+    "19",
+    "20",
+    "artículos74y75",
+    "artículo2",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "artículos113",
+    "artículo39de",
+    "26",
+    "artículo31de",
+    "27",
+    "28",
+    "artículo22",
+    "29",
+    "artículos19",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "artículo77bis29",
+    "artículo25",
+    "artículo4de",
+    "artículo42",
+    "artículo49bis"
+  ],
+  "identificadores_articulos_coinciden": false,
+  "encabezados_transitorios": [
+    {
+      "pagina": 40,
+      "encabezado": "Transitorios"
+    }
+  ],
+  "encabezados_ordinales_en_seccion_transitoria": [
+    "Primero.- La presente Ley entrará en vigor el 1 de enero de 2027, salvo lo dispuesto en el artículo 25, fracción",
+    "Segundo.- Durante el ejercicio fiscal de 2027, el Fondo de Compensación del Régimen de Pequeños",
+    "Tercero.- Durante el ejercicio fiscal de 2027, las referencias que en materia de administración, determinación,",
+    "Cuarto.- Las entidades federativas y municipios que cuenten con disponibilidades de recursos federales",
+    "Quinto.- Los recursos federales correspondientes a ejercicios fiscales anteriores al 2027 que no hayan sido",
+    "Sexto.- El Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, durante el ejercicio fiscal"
+  ],
+  "articulos_numericos_en_seccion_transitoria": [
+    "artículo77bis29",
+    "artículo25",
+    "artículo4de",
+    "artículo42",
+    "artículo49bis"
+  ],
+  "transitorios_y_notas_completos_incluidos": true,
+  "paginas_cotejadas_visualmente": [],
+  "controles_por_pagina": [
+    {
+      "pagina": 1,
+      "caracteres_no_blancos": 1808,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 19,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 2,
+      "caracteres_no_blancos": 1935,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 32,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 3,
+      "caracteres_no_blancos": 1895,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 40,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 4,
+      "caracteres_no_blancos": 1955,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 32,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 5,
+      "caracteres_no_blancos": 2098,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 33,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 6,
+      "caracteres_no_blancos": 2135,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 31,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 7,
+      "caracteres_no_blancos": 3834,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 7,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 8,
+      "caracteres_no_blancos": 4595,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 0,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 9,
+      "caracteres_no_blancos": 4464,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 0,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 10,
+      "caracteres_no_blancos": 3618,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 6,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 11,
+      "caracteres_no_blancos": 4521,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 2,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 12,
+      "caracteres_no_blancos": 3389,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 1,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 13,
+      "caracteres_no_blancos": 4186,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 0,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 14,
+      "caracteres_no_blancos": 3006,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 0,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 15,
+      "caracteres_no_blancos": 4446,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 6,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 16,
+      "caracteres_no_blancos": 4202,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 3,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 17,
+      "caracteres_no_blancos": 4197,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 5,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 18,
+      "caracteres_no_blancos": 4600,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 0,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 19,
+      "caracteres_no_blancos": 4326,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 2,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 20,
+      "caracteres_no_blancos": 3803,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 4,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 21,
+      "caracteres_no_blancos": 3783,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 2,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 22,
+      "caracteres_no_blancos": 3696,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 1,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 23,
+      "caracteres_no_blancos": 3635,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 2,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 24,
+      "caracteres_no_blancos": 3390,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 3,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 25,
+      "caracteres_no_blancos": 4205,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 1,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 26,
+      "caracteres_no_blancos": 3889,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 6,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 27,
+      "caracteres_no_blancos": 3306,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 18,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 28,
+      "caracteres_no_blancos": 3469,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 8,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 29,
+      "caracteres_no_blancos": 3695,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 5,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 30,
+      "caracteres_no_blancos": 3613,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 7,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 31,
+      "caracteres_no_blancos": 4000,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 10,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 32,
+      "caracteres_no_blancos": 3556,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 7,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 33,
+      "caracteres_no_blancos": 3853,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 5,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 34,
+      "caracteres_no_blancos": 3762,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 4,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 35,
+      "caracteres_no_blancos": 3554,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 1,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 36,
+      "caracteres_no_blancos": 3129,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 6,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 37,
+      "caracteres_no_blancos": 3248,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 4,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 38,
+      "caracteres_no_blancos": 2749,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 27,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 39,
+      "caracteres_no_blancos": 3893,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 3,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 40,
+      "caracteres_no_blancos": 3703,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 4,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 41,
+      "caracteres_no_blancos": 4561,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 0,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 42,
+      "caracteres_no_blancos": 4273,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 0,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 43,
+      "caracteres_no_blancos": 4371,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 0,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 44,
+      "caracteres_no_blancos": 4597,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 3,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 45,
+      "caracteres_no_blancos": 3735,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 8,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 46,
+      "caracteres_no_blancos": 4051,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 2,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 47,
+      "caracteres_no_blancos": 4176,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 3,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 48,
+      "caracteres_no_blancos": 3441,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 10,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 49,
+      "caracteres_no_blancos": 3687,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 6,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 50,
+      "caracteres_no_blancos": 3970,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 3,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    },
+    {
+      "pagina": 51,
+      "caracteres_no_blancos": 4069,
+      "contenido_y_signos_conservados": true,
+      "secuencia_cifras_dos_lectores_pdf": false,
+      "inicios_lista": 0,
+      "paginacion_retirada": [],
+      "inicios_lista_conservados": true,
+      "control_sinaloa_paginacion_retirada": false
+    }
+  ],
+  "alcance": "Controles de conservación en todas las páginas; comparación de cifras con Poppler y pypdf. El cotejo visual se registra por separado. No certifica vigencia jurídica.",
+  "incidencias_resueltas": [],
+  "diferencias_de_fuente": [
+    "La secuencia de encabezados numéricos difiere Word/PDF; consultar contadores y evidencia. No se corrige.",
+    "La comparación léxica Word/PDF no coincide: encabezados repetidos, campos Word y otras diferencias pendientes de cotejo. No equivale a pérdida del Markdown.",
+    "El control original con retirada de paginación difiere. Se conserva el resultado y se añade comparación simétrica de cifras sin retirar paginación.",
+    "Hay discrepancias en la secuencia de cifras entre los dos lectores PDF; requieren cotejo, no se reparan.",
+    "Word original .doc conservado por autorización expresa del usuario; no se fabrica original.docx."
+  ],
+  "formato_word_original": "doc",
+  "ocr_ejecutado": false,
+  "incidencias_descarga": [],
+  "promociones_encabezado_evitadas": [
+    {
+      "linea": 20,
+      "texto": "artículo 2o. de esta Ley, siempre que el endeudamiento neto externo o interno, respectivamente, de Petróleos",
+      "anterior": "constitutivas de deuda pública interna o externa adicionales a las autorizadas en los párrafos primero y segundo del",
+      "siguiente": "Mexicanos o de la Comisión Federal de Electricidad sea menor al autorizado en el presente artículo, en un monto",
+      "motivo": "renglón anterior sin punto final",
+      "pagina": 9
+    },
+    {
+      "linea": 32,
+      "texto": "artículo 93 de la ley antes citada. Del monto restante, se destinará hasta un 30 por ciento para cubrir a",
+      "anterior": "restante, el Instituto deberá descontar los conceptos que correspondan conforme a lo previsto en el",
+      "siguiente": "las personas permisionarias federales, los adeudos generados en términos de las disposiciones",
+      "motivo": "renglón anterior sin punto final; renglón siguiente empieza en minúscula",
+      "pagina": 16
+    },
+    {
+      "linea": 10,
+      "texto": "artículo 22 de la Ley de Tesorería de la Federación, salvo en los siguientes casos:",
+      "anterior": "Artículo 16. Los ingresos que se recauden durante el ejercicio fiscal de 2027 se concentrarán en términos del",
+      "siguiente": "I.     Se concentrarán en la Tesorería de la Federación, a más tardar el día hábil siguiente al de su",
+      "motivo": "renglón anterior sin punto final",
+      "pagina": 17
+    },
+    {
+      "linea": 37,
+      "texto": "artículos 74 y 75 del Capítulo VIII del Título II de la Ley del Impuesto sobre la Renta, que",
+      "anterior": "Las personas morales que cumplan con sus obligaciones fiscales en los términos de los",
+      "siguiente": "podrán solicitar la devolución a que se refiere esta fracción, serán aquéllas cuyos ingresos en el",
+      "motivo": "renglón anterior sin punto final; renglón siguiente empieza en minúscula",
+      "pagina": 21
+    },
+    {
+      "linea": 25,
+      "texto": "artículo 2o., fracción I, inciso D), numeral 1, subinciso c) o el numeral 2 de la Ley del Impuesto",
+      "anterior": "en territorio nacional hayan causado por la enajenación de estos combustibles en términos del",
+      "siguiente": "Especial sobre Producción y Servicios, según corresponda al tipo de combustible, con los",
+      "motivo": "renglón anterior sin punto final",
+      "pagina": 22
+    },
+    {
+      "linea": 22,
+      "texto": "artículos 113-E o 206 de la Ley del Impuesto sobre la Renta cesará el ejercicio de la opción prevista en",
+      "anterior": "Cuando la persona contribuyente deje de tributar conforme a los supuestos a que se refieren los",
+      "siguiente": "la presente fracción, a partir del mes en que se deje de tributar conforme a los supuestos establecidos",
+      "motivo": "renglón anterior sin punto final; renglón siguiente empieza en minúscula",
+      "pagina": 35
+    },
+    {
+      "linea": 32,
+      "texto": "artículo 39 de la Ley de Ingresos sobre Hidrocarburos;",
+      "anterior": "actividades por las que el Asignatario está obligado al pago del derecho establecido en el",
+      "siguiente": "ii.      Para efectos de los pagos provisionales establecidos en el artículo 40 de la Ley de",
+      "motivo": "renglón anterior sin punto final; renglón siguiente empieza en minúscula",
+      "pagina": 36
+    },
+    {
+      "linea": 42,
+      "texto": "artículo 31 de la Ley del Servicio de Administración Tributaria, dicho estudio deberá presentarse a más tardar el 30",
+      "anterior": "Durante el ejercicio fiscal de 2027, para efectos de la presentación del estudio de ingreso-gasto a que se refiere el",
+      "siguiente": "de junio de dicho año.",
+      "motivo": "renglón anterior sin punto final; renglón siguiente empieza en minúscula",
+      "pagina": 37
+    },
+    {
+      "linea": 18,
+      "texto": "artículo 22, fracción III, de la Ley del Servicio de Administración Tributaria, y deberá contener los",
+      "anterior": "que el Servicio de Administración Tributaria está obligado a proporcionar, conforme a lo previsto en el",
+      "siguiente": "montos referidos estimados para el ejercicio fiscal de 2028 en los siguientes términos:",
+      "motivo": "renglón anterior sin punto final; renglón siguiente empieza en minúscula",
+      "pagina": 38
+    },
+    {
+      "linea": 44,
+      "texto": "artículos 19, fracción II, y 107, fracción I, de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, la",
+      "anterior": "Finanzas Públicas y la Deuda Pública que se presenten al Congreso de la Unión en términos de lo previsto en los",
+      "siguiente": "información del origen de los ingresos generados por los aprovechamientos a que se refiere el numeral 6.61.22.04",
+      "motivo": "renglón anterior sin punto final; renglón siguiente empieza en minúscula",
+      "pagina": 39
+    },
+    {
+      "linea": 42,
+      "texto": "artículo 77 bis 29 de la Ley General de Salud.",
+      "anterior": "Para los efectos de lo dispuesto en el párrafo anterior, se deberá observar lo previsto en el párrafo segundo del",
+      "siguiente": "Los recursos correspondientes a los aprovechamientos que se obtengan derivados del remanente que se",
+      "motivo": "renglón anterior sin punto final",
+      "pagina": 42
+    },
+    {
+      "linea": 42,
+      "texto": "artículo 25, los párrafos sexto y séptimo del artículo 27 y el párrafo cuarto del artículo 28 de la Constitución Política",
+      "anterior": "Décimo Noveno.- Derivado de la entrada en vigor del Decreto por el que se reforman el párrafo quinto del",
+      "siguiente": "de los Estados Unidos Mexicanos, en materia de áreas y empresas estratégicas, publicado en el Diario Oficial de la",
+      "motivo": "renglón anterior sin punto final; renglón siguiente empieza en minúscula",
+      "pagina": 44
+    },
+    {
+      "linea": 55,
+      "texto": "artículo 4 de la Ley Federal de Presupuesto y Responsabilidad Hacendaria.",
+      "anterior": "XXIV, de la Ley del Impuesto sobre la Renta, ni a los entes ejecutores de gasto a que se refiere el",
+      "siguiente": "",
+      "motivo": "renglón anterior sin punto final",
+      "pagina": 45
+    },
+    {
+      "linea": 32,
+      "texto": "artículo 42, fracciones II, III, IV y IX, del Código Fiscal de la Federación, con relación a los recursos a",
+      "anterior": "refiere esta disposición transitoria, se les hubiera iniciado el ejercicio de las facultades previstas en el",
+      "siguiente": "que se refiere la fracción I de este transitorio, podrán aplicar el beneficio establecido en este, siempre",
+      "motivo": "renglón anterior sin punto final; renglón siguiente empieza en minúscula",
+      "pagina": 47
+    },
+    {
+      "linea": 52,
+      "texto": "artículo 49 Bis del Código Fiscal de la Federación.",
+      "anterior": "notificado la resolución que determina que emiten comprobantes fiscales falsos, en términos del",
+      "siguiente": "Asimismo, lo dispuesto en el presente transitorio no será aplicable cuando se trate de recursos",
+      "motivo": "renglón anterior sin punto final",
+      "pagina": 47
+    }
+  ],
+  "metadatos_normativos": {
+    "fecha_extraccion": "2026-12-07T19:53:11.478847+00:00",
+    "estado": "parcial: campos no localizados o estructura impresa no representable en el objeto solicitado",
+    "incidencias": [
+      {
+        "campo": "decreto_numero",
+        "motivo": "Dato no localizado de forma inequívoca en lo impreso; no se infiere.",
+        "pagina": 1
+      },
+      {
+        "campo": "po_publicacion.numero",
+        "motivo": "Dato no localizado de forma inequívoca en lo impreso; no se infiere.",
+        "pagina": 1
+      },
+      {
+        "campo": "po_publicacion.edicion",
+        "motivo": "Dato no localizado de forma inequívoca en lo impreso; no se infiere.",
+        "pagina": 1
+      },
+      {
+        "campo": "po_publicacion.seccion",
+        "motivo": "Dato no localizado de forma inequívoca en lo impreso; no se infiere.",
+        "pagina": 1
+      },
+      {
+        "campo": "ultima_reforma",
+        "motivo": "Dato no localizado de forma inequívoca en lo impreso; no se infiere.",
+        "pagina": 1
+      },
+      {
+        "campo": "abroga",
+        "motivo": "Dato no localizado de forma inequívoca en lo impreso; no se infiere.",
+        "pagina": 1
+      },
+      {
+        "campo": "reformas",
+        "motivo": "Notas literales conservadas con todas las fechas; fecha escalar null si hay varias. Números de diario/decreto no impresos quedan null. Captura automática pendiente de revisión."
+      },
+      {
+        "campo": "abroga",
+        "motivo": "Cláusulas expresas capturadas para cotejo; no se infieren nombres ni fechas faltantes. Revisar evidencia impresa."
+      },
+      {
+        "campo": "abroga[].nombre",
+        "motivo": "Dato no impreso; queda null.",
+        "indices": [
+          0
+        ]
+      },
+      {
+        "campo": "abroga[].po_numero",
+        "motivo": "Dato no impreso; queda null.",
+        "indices": [
+          0
+        ]
+      },
+      {
+        "campo": "abroga[].decreto",
+        "motivo": "Dato no impreso; queda null.",
+        "indices": [
+          0
+        ]
+      },
+      {
+        "campo": "abrogacion_programada",
+        "motivo": "Portada/encabezado sin declaración identificada de abrogación o término de vigencia en fecha cierta; null."
+      }
+    ],
+    "evidencia": {
+      "abroga": [
+        {
+          "pagina": 43,
+          "texto": "organizarse y operar como tal haya sido revocada a dicha fecha, deberán concentrarlos en la Tesorería de la Federación, a más tardar el 31 de diciembre de 2027, incluidos los rendimientos financieros que hubieran generado. Para efectos de lo anterior, los aprovechamientos provenientes de la concentración de los recursos que realicen las entidades federativas y municipios en términos del presente transitorio, no se considerarán extemporáneos, por lo que no causan daño a la hacienda pública ni se cubrirán cargas financieras. Los aprovechamientos a que se refiere el presente transitorio se destinarán conforme a lo establecido en el transitorio Cuarto de esta Ley. Décimo Segundo.- El Instituto para Devolver al Pueblo lo Robado, en su carácter de liquidador de la Financiera Nacional de Desarrollo Agropecuario, Rural, Forestal y Pesquero, concentrará en la Tesorería de la Federación, bajo la naturaleza de aprovechamientos, los recursos remanentes que resulten a la conclusión del proceso de liquidación de la entidad antes referida, en términos de las disposiciones aplicables, tendrán el carácter de ingresos excedentes y serán destinados por la Secretaría de Hacienda y Crédito Público, a través de la unidad competente en materia de seguros, pensiones y seguridad social, al Fondo de Pensiones para el Bienestar, en términos de las disposiciones aplicables. El Instituto para Devolver al Pueblo lo Robado, en su carácter de liquidador de la Financiera Nacional de Desarrollo Agropecuario, Rural, Forestal y Pesquero, concentrará en la Tesorería de la Federación los recursos determinados en el dictamen a que se refiere el artículo séptimo del Decreto por el que se Extingue el Organismo Público Descentralizado denominado Financiera Nacional de Desarrollo Agropecuario, Rural, Forestal y Pesquero, y se Abroga su Ley Orgánica, publicado en el Diario Oficial de la Federación el 29 de mayo de 2023 y sus posteriores modificaciones, bajo la naturaleza de aprovechamientos, y tendrán el carácter de ingresos excedentes, en términos de las disposiciones aplicables. Los recursos a que se refiere el párrafo anterior, serán destinados por la Secretaría de Hacienda y Crédito Público, a través de la unidad competente en materia de seguros, pensiones y seguridad social, al Fondo de Pensiones para el Bienestar, en términos de las disposiciones aplicables. Décimo Tercero.- Para efectos de lo establecido en el párrafo segundo del artículo 77 bis 15 de la Ley General de Salud, en los casos en que las entidades federativas concurran con Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar (IMSS-BIENESTAR) para garantizar la prestación de los servicios de salud a que se refiere el Título Tercero Bis de dicha ley, estas podrán solicitar a la Secretaría de Hacienda y Crédito Público, en términos de los convenios de coordinación que al efecto se celebren, la autorización de un adelanto de participaciones en ingresos federales a su favor, correspondientes al ejercicio fiscal, por el monto que se establezca en dichos convenios. Los recursos a que se refiere el párrafo anterior serán aportados por parte de la Secretaría de Hacienda y Crédito Público, por cuenta y orden de la entidad federativa que corresponda, al Fondo de Salud para el Bienestar, en términos de lo que se establezca en los convenios de coordinación que para tal efecto se celebren. Décimo Cuarto.- El remanente de las utilidades netas que, en su caso, se obtengan de los ingresos propios de las entidades paraestatales sectorizadas en las secretarías de la Defensa Nacional y de Marina, se concentrará en la Tesorería de la Federación bajo la naturaleza de productos. Los recursos a que hace referencia el párrafo anterior, serán destinados por la Secretaría de Hacienda y Crédito Público en un 75 por ciento al Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas y en un 25 por ciento, a través de la unidad competente en materia de seguros, pensiones y seguridad social, al Fondo de Pensiones para el Bienestar, en términos de las disposiciones aplicables. Décimo Quinto.- Las operaciones de transferencia de bienes, derechos y obligaciones que hayan realizado las empresas públicas del Estado de conformidad con los términos para la reasignación de activos y contratos publicados en el Diario Oficial de la Federación el 25 de noviembre de 2019, para reorganizar a sus empresas productivas subsidiarias y empresas filiales, no constituyen una enajenación para efectos fiscales, por tratarse de una redistribución interna de carácter administrativo que forma parte integral del proceso de creación y organización de dichas empresas y que debe mantener los mismos efectos legales otorgados a la asignación original de dichos activos. Tampoco se considerará enajenación para efectos fiscales, la transmisión de bienes, derechos y obligaciones, que se lleve a cabo con motivo de la reorganización corporativa que efectúen las empresas públicas del Estado,"
+        }
+      ],
+      "po_publicacion": {
+        "pagina": 1,
+        "texto": "Ley publicada en el Diario Oficial de la Federación el 13 de noviembre de 2026"
+      }
+    }
+  },
+  "normalizacion_millares_encabezados": [],
+  "puntuacion_previa_encabezados": [],
+  "control_pypdf_informativo": {
+    "fuente": "Usuario; piloto aprobado en la conversación",
+    "descripcion": "pypdf fragmenta números con espacios; verificado por el usuario contra originales en 11 páginas señaladas del CFF y tres de CPEUM. Markdown generado con Poppler.",
+    "decision": "Control informativo, no bloquea lotes y no modifica textos. No se atribuye cotejo visual adicional a Codex."
+  }
+}
