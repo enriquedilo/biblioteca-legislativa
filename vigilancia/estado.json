@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-24T01:39:58.492802+00:00",
+ "actualizado": "2026-12-07T19:49:54.905965+00:00",
  "ordenamientos": {
   "Sinaloa/1": {
    "id": 1,
@@ -121,17 +121,21 @@
    "nombre": "Código Penal",
    "pdf": {
     "firma": {
-     "etag": "W/\"10552b-3989853929",
-     "last_modified": "Wed, 07 Oct 2026 21:24:06 GMT",
-     "content_length": 1070379
-    }
+     "etag": "W/\"1054fe-4115355623",
+     "last_modified": "Wed, 02 Dec 2026 00:52:34 GMT",
+     "content_length": 1070334
+    },
+    "sha256": "d605522386ec8fecc8a3b7efe6cfe519f99294a214fd280ed85920e61e26b625",
+    "bytes": 1070334
    },
    "word": {
     "firma": {
-     "etag": "W/\"a4c00-3726925404",
-     "last_modified": "Wed, 07 Oct 2026 21:24:06 GMT",
-     "content_length": 674816
-    }
+     "etag": "W/\"a5000-1101193059",
+     "last_modified": "Wed, 02 Dec 2026 00:52:34 GMT",
+     "content_length": 675840
+    },
+    "sha256": "05a633d8aea2928e9bfbee184b3df53403e8f1d4c657097d65c157285d9ffc19",
+    "bytes": 675840
    }
   },
   "Sinaloa/9": {
@@ -140,17 +144,21 @@
    "nombre": "Constitución Política del Estado de Sinaloa",
    "pdf": {
     "firma": {
-     "etag": "W/\"13abcc-2966615166",
-     "last_modified": "Tue, 13 Oct 2026 19:39:06 GMT",
-     "content_length": 1289164
-    }
+     "etag": "W/\"13b1ea-1567239345",
+     "last_modified": "Wed, 02 Dec 2026 00:50:25 GMT",
+     "content_length": 1290730
+    },
+    "sha256": "f58590a30910b07938123976e4885fb92017832f750579c8b5972e1e5c8215dc",
+    "bytes": 1290730
    },
    "word": {
     "firma": {
-     "etag": "W/\"bec00-1997178016",
-     "last_modified": "Tue, 13 Oct 2026 19:39:06 GMT",
-     "content_length": 781312
-    }
+     "etag": "W/\"bf200-2241366260",
+     "last_modified": "Wed, 02 Dec 2026 00:50:25 GMT",
+     "content_length": 782848
+    },
+    "sha256": "30a2b1cbc88c9e52dbdb11353789a6d0e64d15cdf891e4a07680edf15684c537",
+    "bytes": 782848
    }
   },
   "Sinaloa/10": {
@@ -507,8 +515,11 @@
     }
    },
    "word": {
-    "firma": null,
-    "error": "URLError"
+    "firma": {
+     "etag": "W/\"1cbfa-2362032159",
+     "last_modified": "Fri, 18 Feb 2022 20:27:45 GMT",
+     "content_length": 117754
+    }
    }
   },
   "Sinaloa/29": {
@@ -516,12 +527,18 @@
    "entidad": "Sinaloa",
    "nombre": "Ley de desarrollo rural sustentable",
    "pdf": {
-    "firma": null,
-    "error": "URLError"
+    "firma": {
+     "etag": "W/\"abd67-2483741438",
+     "last_modified": "Tue, 21 Jul 2026 19:20:24 GMT",
+     "content_length": 703847
+    }
    },
    "word": {
-    "firma": null,
-    "error": "URLError"
+    "firma": {
+     "etag": "W/\"10b8a-3666419214",
+     "last_modified": "Tue, 21 Jul 2026 19:20:24 GMT",
+     "content_length": 68490
+    }
    }
   },
   "Sinaloa/30": {
@@ -529,12 +546,18 @@
    "entidad": "Sinaloa",
    "nombre": "Ley de Deuda Pública",
    "pdf": {
-    "firma": null,
-    "error": "URLError"
+    "firma": {
+     "etag": "W/\"36e0b-2175485617",
+     "last_modified": "Wed, 18 Sep 2019 21:09:11 GMT",
+     "content_length": 224779
+    }
    },
    "word": {
-    "firma": null,
-    "error": "URLError"
+    "firma": {
+     "etag": "W/\"b581-2573998804",
+     "last_modified": "Wed, 23 Oct 2019 18:43:01 GMT",
+     "content_length": 46465
+    }
    }
   },
   "Sinaloa/31": {
@@ -560,8 +583,7 @@
    },
    "word": {
     "firma": null,
-    "sha256_prefijo": "9ffee08b52f50fb68a00656b1a8a773ae3c9c8d4db93e3883e740a4ea2596557",
-    "bytes_prefijo": 93722
+    "error": "host_inaccesible"
    }
   },
   "Sinaloa/33": {
@@ -2791,9 +2813,7 @@
      "etag": "6afde833-1405bb",
      "last_modified": "Wed, 18 Nov 2026 18:02:27 GMT",
      "content_length": 1312187
-    },
-    "sha256": "f5b3ddff327d4ba4489392e0ef4fae4e50c9e8b2f033acfd30d315cc1bdd33c7",
-    "bytes": 1312187
+    }
    },
    "word": {
     "firma": {
@@ -5543,17 +5563,21 @@
    "nombre": "CÓDIGO Penal Federal",
    "pdf": {
     "firma": {
-     "etag": "2aa295-64dca69eaec00",
-     "last_modified": "Tue, 24 Mar 2026 19:46:56 GMT",
-     "content_length": 2794133
-    }
+     "etag": "2af955-6610ed946dbc0",
+     "last_modified": "Wed, 25 Nov 2026 00:24:23 GMT",
+     "content_length": 2816341
+    },
+    "sha256": "5ac5887ce9eb08e502214e4f61aba614b40bf184607449e859d58c896b229025",
+    "bytes": 2816341
    },
    "word": {
     "firma": {
-     "etag": "169600-64dca67d4dd40",
-     "last_modified": "Tue, 24 Mar 2026 19:46:21 GMT",
-     "content_length": 1480192
-    }
+     "etag": "16d400-6610ed7c96380",
+     "last_modified": "Wed, 25 Nov 2026 00:23:58 GMT",
+     "content_length": 1496064
+    },
+    "sha256": "346be4c7828732e5ab3ca2dea26c7a05850e19e9b861305d1fc6331bfb1efcff",
+    "bytes": 1496064
    }
   },
   "Federal/11": {
@@ -5604,8 +5628,7 @@
      "last_modified": "Mon, 23 Nov 2026 21:02:13 GMT",
      "content_length": 2090388
     },
-    "sha256": "c7338696813eb8b3bd875340cd97e8c37d7c5eb9e8708df4d60341b8fd4c3ac9",
-    "bytes": 2090388
+    "sha256": "c7338696813eb8b3bd875340cd97e8c37d7c5eb9e8708df4d60341b8fd4c3ac9"
    },
    "word": {
     "firma": {
@@ -5613,8 +5636,7 @@
      "last_modified": "Mon, 23 Nov 2026 21:01:26 GMT",
      "content_length": 1188864
     },
-    "sha256": "ce2f9954ec5d8e43638c513cc5ac449af1da224d2a67c5fa20075dcf441c125d",
-    "bytes": 1188864
+    "sha256": "ce2f9954ec5d8e43638c513cc5ac449af1da224d2a67c5fa20075dcf441c125d"
    }
   },
   "Federal/14": {
@@ -6577,8 +6599,7 @@
      "last_modified": "Mon, 23 Nov 2026 23:11:58 GMT",
      "content_length": 757693
     },
-    "sha256": "894055609aa9c4f2f2a6ba0c14c586e233ba1701277c59f50b00863b38b56977",
-    "bytes": 757693
+    "sha256": "894055609aa9c4f2f2a6ba0c14c586e233ba1701277c59f50b00863b38b56977"
    },
    "word": {
     "firma": {
@@ -6586,8 +6607,7 @@
      "last_modified": "Mon, 23 Nov 2026 23:11:34 GMT",
      "content_length": 292864
     },
-    "sha256": "6280824352cf20866c325ddba083415109d122e21a36606d9b7ef8e66968daef",
-    "bytes": 292864
+    "sha256": "6280824352cf20866c325ddba083415109d122e21a36606d9b7ef8e66968daef"
    }
   },
   "Federal/65": {
@@ -7527,17 +7547,21 @@
    "nombre": "LEY del Impuesto sobre la Renta",
    "pdf": {
     "firma": {
-     "etag": "2e1c5b-617d1f3d9b9c0",
-     "last_modified": "Tue, 07 May 2024 00:06:07 GMT",
-     "content_length": 3021915
-    }
+     "etag": "332950-6619887c4aa40",
+     "last_modified": "Tue, 01 Dec 2026 20:40:01 GMT",
+     "content_length": 3352912
+    },
+    "sha256": "dc210b58a6d6b1f326a66127f16d5e64b68e3f9ab4ea91ca3161165a0e5a1944",
+    "bytes": 3352912
    },
    "word": {
     "firma": {
-     "etag": "220200-617d2070b0e40",
-     "last_modified": "Tue, 07 May 2024 00:11:29 GMT",
-     "content_length": 2228736
-    }
+     "etag": "256e00-6619806e729c0",
+     "last_modified": "Tue, 01 Dec 2026 20:03:59 GMT",
+     "content_length": 2452992
+    },
+    "sha256": "26e0d5a32b97ba02e6d6cfd31cff20483f05545c016b03e25af6a39dcdb0c024",
+    "bytes": 2452992
    }
   },
   "Federal/115": {
@@ -8097,17 +8121,21 @@
    "nombre": "LEY Federal de Derechos",
    "pdf": {
     "firma": {
-     "etag": "4ee7d2-64ced04fe51c0",
-     "last_modified": "Fri, 13 Mar 2026 19:38:55 GMT",
-     "content_length": 5171154
-    }
+     "etag": "4f1bd9-661b23f47b180",
+     "last_modified": "Thu, 03 Dec 2026 03:20:54 GMT",
+     "content_length": 5184473
+    },
+    "sha256": "62ca5a1ad36c23db33d855a1c99cc012fb33c726c37531100441e7681373a2ea",
+    "bytes": 5184473
    },
    "word": {
     "firma": {
-     "etag": "302000-64ceceb7b8ec0",
-     "last_modified": "Fri, 13 Mar 2026 19:31:47 GMT",
-     "content_length": 3153920
-    }
+     "etag": "30b400-661b23cd61540",
+     "last_modified": "Thu, 03 Dec 2026 03:20:13 GMT",
+     "content_length": 3191808
+    },
+    "sha256": "abb00174a6a156ae6aa5ce65307c4c8332eec47b2c41579291087f4910ef6b58",
+    "bytes": 3191808
    }
   },
   "Federal/145": {
@@ -8310,8 +8338,7 @@
      "last_modified": "Mon, 23 Nov 2026 23:51:54 GMT",
      "content_length": 1283130
     },
-    "sha256": "f8e1328094617a19ed8167bc10c78d7df6feadaead0c70a3e9742af7cc5ecb7f",
-    "bytes": 1283130
+    "sha256": "f8e1328094617a19ed8167bc10c78d7df6feadaead0c70a3e9742af7cc5ecb7f"
    },
    "word": {
     "firma": {
@@ -8319,8 +8346,7 @@
      "last_modified": "Mon, 23 Nov 2026 23:51:25 GMT",
      "content_length": 597504
     },
-    "sha256": "373f14d578e1de277b568616ad354034941584910703a3f99682589f32031fc2",
-    "bytes": 597504
+    "sha256": "373f14d578e1de277b568616ad354034941584910703a3f99682589f32031fc2"
    }
   },
   "Federal/156": {
@@ -9530,8 +9556,7 @@
      "last_modified": "Mon, 23 Nov 2026 22:00:40 GMT",
      "content_length": 701393
     },
-    "sha256": "f6f3548d24a81d3a216427bb6b273153e6324977813549bba9cde68f19aa0a68",
-    "bytes": 701393
+    "sha256": "f6f3548d24a81d3a216427bb6b273153e6324977813549bba9cde68f19aa0a68"
    },
    "word": {
     "firma": {
@@ -9539,8 +9564,7 @@
      "last_modified": "Mon, 23 Nov 2026 22:00:16 GMT",
      "content_length": 293888
     },
-    "sha256": "abbe40fdc161403cbda41133dcedfb8f3dd0b6079614dbed095fbae5c3819031",
-    "bytes": 293888
+    "sha256": "abbe40fdc161403cbda41133dcedfb8f3dd0b6079614dbed095fbae5c3819031"
    }
   },
   "Federal/220": {
@@ -14257,8 +14281,8 @@
    "cobertura": 0.986
   },
   "Federal": {
-   "sha256_enlaces": "42a745423ff6711e09c3d3e6f6903c043879aff3c55a0725a618f5d568bcc286",
-   "enlaces": 1554,
+   "sha256_enlaces": "20f9e55ae558d9d8c85ff2d85c2875e6fc09b8e9632fb9d37ccaf06cb91a727a",
+   "enlaces": 1557,
    "lista": [
     "https://www.diputados.gob.mx/LeyesBiblio/abro/levct/LEVCT_abro.doc",
     "https://www.diputados.gob.mx/LeyesBiblio/abro/levct/LEVCT_abro.pdf",
@@ -14581,6 +14605,7 @@
     "https://www.diputados.gob.mx/LeyesBiblio/doc/LVZMM.doc",
     "https://www.diputados.gob.mx/LeyesBiblio/doc/LViv.doc",
     "https://www.diputados.gob.mx/LeyesBiblio/doc/PEF_2026.doc",
+    "https://www.diputados.gob.mx/LeyesBiblio/doc/PEF_2027.doc",
     "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados.doc",
     "https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Senado.doc",
     "https://www.diputados.gob.mx/LeyesBiblio/pdf/105.pdf",
@@ -14901,6 +14926,7 @@
     "https://www.diputados.gob.mx/LeyesBiblio/pdf/LVZMM.pdf",
     "https://www.diputados.gob.mx/LeyesBiblio/pdf/LViv.pdf",
     "https://www.diputados.gob.mx/LeyesBiblio/pdf/PEF_2026.pdf",
+    "https://www.diputados.gob.mx/LeyesBiblio/pdf/PEF_2027.pdf",
     "https://www.diputados.gob.mx/LeyesBiblio/pdf/Reg_Diputados.pdf",
     "https://www.diputados.gob.mx/LeyesBiblio/pdf/Reg_Senado.pdf",
     "https://www.diputados.gob.mx/LeyesBiblio/pdf_mov/Codigo_Civil_Federal.pdf",
@@ -15220,6 +15246,7 @@
     "https://www.diputados.gob.mx/LeyesBiblio/pdf_mov/Ley_sobre_la_Celebracion_de_Tratados.pdf",
     "https://www.diputados.gob.mx/LeyesBiblio/pdf_mov/Ordenanza_General_de_la_Armada.pdf",
     "https://www.diputados.gob.mx/LeyesBiblio/pdf_mov/Presupuesto_de_Egresos_2026.pdf",
+    "https://www.diputados.gob.mx/LeyesBiblio/pdf_mov/Presupuesto_de_Egresos_2027.pdf",
     "https://www.diputados.gob.mx/LeyesBiblio/pdf_mov/Reglamento_de_la_Camara_de_Diputados.pdf",
     "https://www.diputados.gob.mx/LeyesBiblio/pdf_mov/Reglamento_del_Senado.pdf",
     "https://www.diputados.gob.mx/LeyesBiblio/pdf_mov/Reglamento_para_el_Gobierno_Interior_del_Congreso.pdf",
