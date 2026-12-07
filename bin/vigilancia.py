@@ -30,8 +30,21 @@ VIG = os.path.join(RAIZ, "vigilancia")
 ENTIDADES = ("Sinaloa", "Nayarit", "Federal")
 UA = ("biblioteca-legislativa/1.0 (vigilancia de reformas; "
       "+github.com/enriquedilo/biblioteca-legislativa)")
-TIMEOUT = 30
+TIMEOUT = 15
 REINTENTOS = 2
+# Corte por servidor. Desde noviembre de 2026 el host de la Gaceta de Sinaloa
+# no responde a los servidores de GitHub (desde una conexión doméstica sí):
+# cada archivo agotaba tres intentos de 30 s y la corrida rebasaba las dos
+# horas del workflow, que la cancelaba sin guardar reporte. Tras este número
+# de fallos de red seguidos en un mismo host, el resto de sus archivos se
+# salta sin tocar la red y se informa una sola vez, por host.
+UMBRAL_HOST = 6
+# Presupuesto de tiempo, en segundos. Al agotarse, lo que falta se salta y se
+# conserva su observación anterior; el reporte lo declara como corrida
+# incompleta. Debe quedar holgado por debajo del timeout del workflow.
+PRESUPUESTO_ENTIDAD = int(os.environ.get("VIGILANCIA_PRESUPUESTO_ENTIDAD", 35 * 60))
+PRESUPUESTO_TOTAL = int(os.environ.get("VIGILANCIA_PRESUPUESTO_TOTAL", 90 * 60))
+FALLOS_HOST = {}  # host -> fallos de red consecutivos
 PAUSA = 0.4  # cortesía con los servidores del Congreso
 # Cuando el servidor no da cabeceras utiles, se pide solo el principio del
 # archivo en vez de bajarlo entero: basta para notar que cambio y no descarga
@@ -61,6 +74,9 @@ def pedir(url, metodo="HEAD", prefijo=None):
 
     Con `prefijo` pide solo los primeros N bytes (Range). Si el servidor no
     respeta Range devolvera el archivo completo: se corta al leerlo."""
+    host = urllib.parse.urlsplit(url).netloc
+    if host_caido(host):
+        return None, None, "host_inaccesible"
     for intento in range(REINTENTOS + 1):
         try:
             cab = {"User-Agent": UA}
@@ -72,17 +88,30 @@ def pedir(url, metodo="HEAD", prefijo=None):
                 cuerpo = None
                 if metodo == "GET":
                     cuerpo = r.read(prefijo) if prefijo else r.read()
+                FALLOS_HOST[host] = 0
                 return h, cuerpo, None
         except urllib.error.HTTPError as e:
+            # Un código HTTP prueba que el servidor responde.
+            FALLOS_HOST[host] = 0
             if e.code in (403, 405) and metodo == "HEAD":
                 return None, None, "head_no_permitido"
             if intento == REINTENTOS:
                 return None, None, "http_%d" % e.code
         except Exception as e:
             if intento == REINTENTOS:
+                FALLOS_HOST[host] = FALLOS_HOST.get(host, 0) + 1
                 return None, None, type(e).__name__
         time.sleep(1 + intento)
     return None, None, "desconocido"
+
+
+def host_caido(host):
+    return FALLOS_HOST.get(host, 0) >= UMBRAL_HOST
+
+
+def hosts_de(item):
+    return {urllib.parse.urlsplit(u).netloc
+            for u in (item.get("url_pdf"), item.get("url_word")) if u}
 
 
 def firma(h):
@@ -406,6 +435,8 @@ ETIQUETAS = {
     "ejercicio_siguiente_publicado": "Se publicó el documento del ejercicio siguiente",
     "enlace_fuera_del_catalogo": "El catálogo dejó de enlazar el archivo archivado",
     "catalogo_inaccesible": "No se pudo leer la página de catálogo",
+    "host_inaccesible": "Servidor inaccesible: archivos sin revisar esta semana",
+    "corrida_incompleta": "Corrida incompleta: se agotó el tiempo",
 }
 
 
@@ -432,11 +463,16 @@ def escribir_reporte(hallazgos, revisados, segundos, notas):
         else:
             L.append("**Atención requerida**, pero ningún cambio de contenido "
                      "confirmado.")
+        if por_tipo.get("host_inaccesible") or por_tipo.get("corrida_incompleta"):
+            L += ["", "**Cobertura incompleta.** Parte del acervo no se pudo "
+                  "revisar esta semana: que no aparezca un cambio no significa "
+                  "que no lo haya. Ver las dos primeras tablas."]
         L.append("")
         # El orden es el de lectura; lo que no esté previsto va al final en
         # vez de desaparecer. Una categoría nueva que no se imprime equivale a
         # no detectarla: `enlace_fuera_del_catalogo` se perdió así.
-        orden = ("modificado", "pendiente_de_actualizar",
+        orden = ("corrida_incompleta", "host_inaccesible",
+                 "modificado", "pendiente_de_actualizar",
                  "ejercicio_siguiente_publicado",
                  "posible_modificacion", "enlace_fuera_del_catalogo",
                  "no_encontrado", "catalogo_movido", "inaccesible",
@@ -485,11 +521,17 @@ def main():
     primera = not previo.get("ordenamientos")
 
     t0 = time.time()
+    # Se parte del estado anterior y se sobrescribe lo que se revisa. Así lo
+    # que no se alcanza a revisar (otra entidad con --entidad, host caído,
+    # presupuesto agotado) conserva su última observación en vez de borrarse.
     nuevo = {"actualizado": datetime.now(timezone.utc).isoformat(),
-             "ordenamientos": {}, "catalogos": {}}
+             "ordenamientos": dict(previo.get("ordenamientos") or {}),
+             "catalogos": dict(previo.get("catalogos") or {})}
     hallazgos, notas, revisados = [], [], 0
+    sin_revisar = {}  # (entidad, motivo) -> [ids]
 
     for ent in ents:
+        t_ent = time.time()
         inv = inventario(ent)
         if not inv:
             notas.append("%s: no se encontró el árbol de ordenamientos." % ent)
@@ -502,6 +544,16 @@ def main():
             hallazgos += hc
         for item in inv:
             clave = "%s/%d" % (ent, item["id"])
+            caidos = sorted(h for h in hosts_de(item) if host_caido(h))
+            motivo = None
+            if caidos:
+                motivo = "host:" + ",".join(caidos)
+            elif (time.time() - t_ent > PRESUPUESTO_ENTIDAD
+                  or time.time() - t0 > PRESUPUESTO_TOTAL):
+                motivo = "tiempo"
+            if motivo:
+                sin_revisar.setdefault((ent, motivo), []).append(item["id"])
+                continue
             obs, hs = revisar(item, (previo.get("ordenamientos") or {}).get(clave),
                               a.forzar_descarga or primera)
             nuevo["ordenamientos"][clave] = obs
@@ -517,6 +569,22 @@ def main():
                               if x["tipo"] in ("no_encontrado", "inaccesible")]
             else:
                 hallazgos += hs
+
+    for (ent, motivo), ids in sorted(sin_revisar.items()):
+        lista = ", ".join(str(i) for i in ids[:40]) + (" …" if len(ids) > 40 else "")
+        if motivo == "tiempo":
+            hallazgos.append({
+                "tipo": "corrida_incompleta", "entidad": ent,
+                "detalle": "%d ordenamiento(s) sin revisar por presupuesto de "
+                           "tiempo: %s" % (len(ids), lista)})
+        else:
+            hallazgos.append({
+                "tipo": "host_inaccesible", "entidad": ent,
+                "detalle": "%s no respondió (%d fallos de red seguidos); "
+                           "%d ordenamiento(s) sin revisar: %s"
+                           % (motivo[5:], UMBRAL_HOST, len(ids), lista)})
+    # Los archivos que agotaron los intentos antes del corte ya están en la
+    # tabla de inaccesibles; los saltados por el corte se cuentan arriba.
 
     if primera:
         notas.append("Primera corrida: se levantó la línea base. A partir de la "
