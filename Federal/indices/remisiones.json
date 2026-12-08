@@ -1,6 +1,6 @@
 {
- "generado": "2026-10-27T21:03:03.254343+00:00",
- "aristas": 6677,
+ "generado": "2026-12-07T19:54:20.292425+00:00",
+ "aristas": 6678,
  "nota": "Mencion nominal de un ordenamiento de la biblioteca dentro del texto de otro. Es deteccion lexica: no distingue remision normativa de cita incidental.",
  "remisiones": [
   {
@@ -6678,6 +6678,40 @@
    ]
   },
   {
+   "origen": 60,
+   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
+   "destino": 114,
+   "destino_nombre": "LEY del Impuesto sobre la Renta",
+   "menciones": 53,
+   "articulos": [
+    {
+     "articulo": "20",
+     "tipo": "cuerpo",
+     "pagina_pdf": 20
+    },
+    {
+     "articulo": "24",
+     "tipo": "cuerpo",
+     "pagina_pdf": 26
+    },
+    {
+     "articulo": "25",
+     "tipo": "cuerpo",
+     "pagina_pdf": 26
+    },
+    {
+     "articulo": "28",
+     "tipo": "cuerpo",
+     "pagina_pdf": 37
+    },
+    {
+     "articulo": "SEXTO",
+     "tipo": "transitorio",
+     "pagina_pdf": 41
+    }
+   ]
+  },
+  {
    "origen": 335,
    "origen_nombre": "REGLAMENTO de la Ley de Educación Militar del Ejército, Fuerza Aérea y Guardia Nacional",
    "destino": 46,
@@ -8479,45 +8513,6 @@
      "articulo": "105",
      "tipo": "cuerpo",
      "pagina_pdf": 27
-    }
-   ]
-  },
-  {
-   "origen": 60,
-   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2026",
-   "destino": 114,
-   "destino_nombre": "LEY del Impuesto sobre la Renta",
-   "menciones": 43,
-   "articulos": [
-    {
-     "articulo": "20",
-     "tipo": "cuerpo",
-     "pagina_pdf": 19
-    },
-    {
-     "articulo": "24",
-     "tipo": "cuerpo",
-     "pagina_pdf": 25
-    },
-    {
-     "articulo": "25",
-     "tipo": "cuerpo",
-     "pagina_pdf": 25
-    },
-    {
-     "articulo": "28",
-     "tipo": "cuerpo",
-     "pagina_pdf": 30
-    },
-    {
-     "articulo": "DÉCIMO CUARTO",
-     "tipo": "transitorio",
-     "pagina_pdf": 37
-    },
-    {
-     "articulo": "VIGÉSIMO OCTAVO",
-     "tipo": "transitorio",
-     "pagina_pdf": 46
     }
    ]
   },
@@ -10971,6 +10966,120 @@
    ]
   },
   {
+   "origen": 64,
+   "origen_nombre": "LEY de Inversión Extranjera",
+   "destino": 1,
+   "destino_nombre": "CONSTITUCIÓN Política de los Estados Unidos Mexicanos",
+   "menciones": 36,
+   "articulos": [
+    {
+     "articulo": "2",
+     "tipo": "cuerpo",
+     "pagina_pdf": 1
+    },
+    {
+     "articulo": "5",
+     "tipo": "cuerpo",
+     "pagina_pdf": 2
+    },
+    {
+     "articulo": "10",
+     "tipo": "cuerpo",
+     "pagina_pdf": 6
+    },
+    {
+     "articulo": "10 A",
+     "tipo": "cuerpo",
+     "pagina_pdf": 7
+    },
+    {
+     "articulo": "DECIMO PRIMERO",
+     "tipo": "transitorio",
+     "pagina_pdf": 19
+    },
+    {
+     "articulo": "SÉPTIMO",
+     "tipo": "transitorio",
+     "pagina_pdf": 20
+    },
+    {
+     "articulo": "SEGUNDO",
+     "tipo": "transitorio",
+     "pagina_pdf": 24
+    },
+    {
+     "articulo": "ÚNICO",
+     "tipo": "transitorio",
+     "pagina_pdf": 25
+    },
+    {
+     "articulo": "SEXTO",
+     "tipo": "transitorio",
+     "pagina_pdf": 28
+    },
+    {
+     "articulo": "DECIMO SEXTO",
+     "tipo": "transitorio",
+     "pagina_pdf": 35
+    },
+    {
+     "articulo": "DÉCIMO",
+     "tipo": "transitorio",
+     "pagina_pdf": 37
+    },
+    {
+     "articulo": "CUARTO",
+     "tipo": "transitorio",
+     "pagina_pdf": 38
+    },
+    {
+     "articulo": "DÉCIMO SEGUNDO",
+     "tipo": "transitorio",
+     "pagina_pdf": 47
+    },
+    {
+     "articulo": "DÉCIMO TERCERO",
+     "tipo": "transitorio",
+     "pagina_pdf": 49
+    },
+    {
+     "articulo": "DÉCIMO OCTAVO",
+     "tipo": "transitorio",
+     "pagina_pdf": 50
+    },
+    {
+     "articulo": "DÉCIMO NOVENO",
+     "tipo": "transitorio",
+     "pagina_pdf": 50
+    },
+    {
+     "articulo": "VIGÉSIMO",
+     "tipo": "transitorio",
+     "pagina_pdf": 51
+    },
+    {
+     "articulo": "VIGÉSIMO CUARTO",
+     "tipo": "transitorio",
+     "pagina_pdf": 52
+    },
+    {
+     "articulo": "CUADRAGÉSIMO SEGUNDO",
+     "tipo": "transitorio",
+     "pagina_pdf": 54
+    },
+    {
+     "articulo": "CUADRAGÉSIMO QUINTO",
+     "tipo": "transitorio",
+     "pagina_pdf": 55
+    },
+    {
+     "articulo": "TERCERO",
+     "tipo": "transitorio",
+     "pagina_pdf": 57
+    }
+   ]
+  },
+  {
    "origen": 69,
    "origen_nombre": "LEY de la Comisión Nacional de los Derechos Humanos",
    "destino": 1,
@@ -11923,120 +12032,6 @@
      "articulo": "SEXTO",
      "tipo": "transitorio",
      "pagina_pdf": 264
-    }
-   ]
-  },
-  {
-   "origen": 64,
-   "origen_nombre": "LEY de Inversión Extranjera",
-   "destino": 1,
-   "destino_nombre": "CONSTITUCIÓN Política de los Estados Unidos Mexicanos",
-   "menciones": 35,
-   "articulos": [
-    {
-     "articulo": "2",
-     "tipo": "cuerpo",
-     "pagina_pdf": 1
-    },
-    {
-     "articulo": "5",
-     "tipo": "cuerpo",
-     "pagina_pdf": 2
-    },
-    {
-     "articulo": "10",
-     "tipo": "cuerpo",
-     "pagina_pdf": 6
-    },
-    {
-     "articulo": "10 A",
-     "tipo": "cuerpo",
-     "pagina_pdf": 7
-    },
-    {
-     "articulo": "DECIMO PRIMERO",
-     "tipo": "transitorio",
-     "pagina_pdf": 16
-    },
-    {
-     "articulo": "SÉPTIMO",
-     "tipo": "transitorio",
-     "pagina_pdf": 17
-    },
-    {
-     "articulo": "SEGUNDO",
-     "tipo": "transitorio",
-     "pagina_pdf": 21
-    },
-    {
-     "articulo": "ÚNICO",
-     "tipo": "transitorio",
-     "pagina_pdf": 22
-    },
-    {
-     "articulo": "SEXTO",
-     "tipo": "transitorio",
-     "pagina_pdf": 25
-    },
-    {
-     "articulo": "DECIMO SEXTO",
-     "tipo": "transitorio",
-     "pagina_pdf": 32
-    },
-    {
-     "articulo": "DÉCIMO",
-     "tipo": "transitorio",
-     "pagina_pdf": 34
-    },
-    {
-     "articulo": "CUARTO",
-     "tipo": "transitorio",
-     "pagina_pdf": 35
-    },
-    {
-     "articulo": "DÉCIMO SEGUNDO",
-     "tipo": "transitorio",
-     "pagina_pdf": 44
-    },
-    {
-     "articulo": "DÉCIMO TERCERO",
-     "tipo": "transitorio",
-     "pagina_pdf": 46
-    },
-    {
-     "articulo": "DÉCIMO OCTAVO",
-     "tipo": "transitorio",
-     "pagina_pdf": 47
-    },
-    {
-     "articulo": "DÉCIMO NOVENO",
-     "tipo": "transitorio",
-     "pagina_pdf": 47
-    },
-    {
-     "articulo": "VIGÉSIMO",
-     "tipo": "transitorio",
-     "pagina_pdf": 48
-    },
-    {
-     "articulo": "VIGÉSIMO CUARTO",
-     "tipo": "transitorio",
-     "pagina_pdf": 49
-    },
-    {
-     "articulo": "CUADRAGÉSIMO SEGUNDO",
-     "tipo": "transitorio",
-     "pagina_pdf": 51
-    },
-    {
-     "articulo": "CUADRAGÉSIMO QUINTO",
-     "tipo": "transitorio",
-     "pagina_pdf": 52
-    },
-    {
-     "articulo": "TERCERO",
-     "tipo": "transitorio",
-     "pagina_pdf": 54
     }
    ]
   },
@@ -20271,7 +20266,7 @@
   },
   {
    "origen": 60,
-   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2026",
+   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
    "destino": 6,
    "destino_nombre": "CÓDIGO Fiscal de la Federación",
    "menciones": 24,
@@ -20289,27 +20284,22 @@
     {
      "articulo": "21",
      "tipo": "cuerpo",
-     "pagina_pdf": 24
+     "pagina_pdf": 25
     },
     {
      "articulo": "25",
      "tipo": "cuerpo",
-     "pagina_pdf": 25
+     "pagina_pdf": 26
     },
     {
      "articulo": "28",
      "tipo": "cuerpo",
-     "pagina_pdf": 30
-    },
-    {
-     "articulo": "DÉCIMO CUARTO",
-     "tipo": "transitorio",
      "pagina_pdf": 37
     },
     {
-     "articulo": "VIGÉSIMO OCTAVO",
+     "articulo": "SEXTO",
      "tipo": "transitorio",
-     "pagina_pdf": 46
+     "pagina_pdf": 41
     }
    ]
   },
@@ -21497,6 +21487,60 @@
    ]
   },
   {
+   "origen": 13,
+   "origen_nombre": "LEY Aduanera",
+   "destino": 1,
+   "destino_nombre": "CONSTITUCIÓN Política de los Estados Unidos Mexicanos",
+   "menciones": 22,
+   "articulos": [
+    {
+     "articulo": "SEGUNDO",
+     "tipo": "transitorio",
+     "pagina_pdf": 162
+    },
+    {
+     "articulo": "UNICO",
+     "tipo": "transitorio",
+     "pagina_pdf": 165
+    },
+    {
+     "articulo": "SÉPTIMO",
+     "tipo": "transitorio",
+     "pagina_pdf": 170
+    },
+    {
+     "articulo": "SEXTO",
+     "tipo": "transitorio",
+     "pagina_pdf": 172
+    },
+    {
+     "articulo": "TERCERO",
+     "tipo": "transitorio",
+     "pagina_pdf": 176
+    },
+    {
+     "articulo": "ÚNICO",
+     "tipo": "transitorio",
+     "pagina_pdf": 178
+    },
+    {
+     "articulo": "QUINTO",
+     "tipo": "transitorio",
+     "pagina_pdf": 196
+    },
+    {
+     "articulo": "OCTAVO",
+     "tipo": "transitorio",
+     "pagina_pdf": 202
+    },
+    {
+     "articulo": "VIGÉSIMO",
+     "tipo": "transitorio",
+     "pagina_pdf": 211
+    }
+   ]
+  },
+  {
    "origen": 25,
    "origen_nombre": "LEY de Asociaciones Público Privadas",
    "destino": 1,
@@ -22338,60 +22382,6 @@
      "articulo": "118",
      "tipo": "cuerpo",
      "pagina_pdf": 85
-    }
-   ]
-  },
-  {
-   "origen": 13,
-   "origen_nombre": "LEY Aduanera",
-   "destino": 1,
-   "destino_nombre": "CONSTITUCIÓN Política de los Estados Unidos Mexicanos",
-   "menciones": 21,
-   "articulos": [
-    {
-     "articulo": "SEGUNDO",
-     "tipo": "transitorio",
-     "pagina_pdf": 161
-    },
-    {
-     "articulo": "UNICO",
-     "tipo": "transitorio",
-     "pagina_pdf": 164
-    },
-    {
-     "articulo": "SÉPTIMO",
-     "tipo": "transitorio",
-     "pagina_pdf": 169
-    },
-    {
-     "articulo": "SEXTO",
-     "tipo": "transitorio",
-     "pagina_pdf": 171
-    },
-    {
-     "articulo": "TERCERO",
-     "tipo": "transitorio",
-     "pagina_pdf": 175
-    },
-    {
-     "articulo": "ÚNICO",
-     "tipo": "transitorio",
-     "pagina_pdf": 177
-    },
-    {
-     "articulo": "QUINTO",
-     "tipo": "transitorio",
-     "pagina_pdf": 195
-    },
-    {
-     "articulo": "OCTAVO",
-     "tipo": "transitorio",
-     "pagina_pdf": 201
-    },
-    {
-     "articulo": "VIGÉSIMO",
-     "tipo": "transitorio",
-     "pagina_pdf": 210
     }
    ]
   },
@@ -24515,6 +24505,75 @@
    ]
   },
   {
+   "origen": 60,
+   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
+   "destino": 151,
+   "destino_nombre": "LEY Federal de Presupuesto y Responsabilidad Hacendaria",
+   "menciones": 19,
+   "articulos": [
+    {
+     "articulo": "8",
+     "tipo": "cuerpo",
+     "pagina_pdf": 9
+    },
+    {
+     "articulo": "10",
+     "tipo": "cuerpo",
+     "pagina_pdf": 9
+    },
+    {
+     "articulo": "13",
+     "tipo": "cuerpo",
+     "pagina_pdf": 10
+    },
+    {
+     "articulo": "14",
+     "tipo": "cuerpo",
+     "pagina_pdf": 13
+    },
+    {
+     "articulo": "16",
+     "tipo": "cuerpo",
+     "pagina_pdf": 17
+    },
+    {
+     "articulo": "18",
+     "tipo": "cuerpo",
+     "pagina_pdf": 19
+    },
+    {
+     "articulo": "22",
+     "tipo": "cuerpo",
+     "pagina_pdf": 25
+    },
+    {
+     "articulo": "23",
+     "tipo": "cuerpo",
+     "pagina_pdf": 26
+    },
+    {
+     "articulo": "29",
+     "tipo": "cuerpo",
+     "pagina_pdf": 39
+    },
+    {
+     "articulo": "34",
+     "tipo": "cuerpo",
+     "pagina_pdf": 40
+    },
+    {
+     "articulo": "QUINTO",
+     "tipo": "transitorio",
+     "pagina_pdf": 41
+    },
+    {
+     "articulo": "SEXTO",
+     "tipo": "transitorio",
+     "pagina_pdf": 41
+    }
+   ]
+  },
+  {
    "origen": 80,
    "origen_nombre": "LEY de los Sistemas de Ahorro para el Retiro",
    "destino": 1,
@@ -25096,6 +25155,25 @@
      "articulo": "CUARTO",
      "tipo": "transitorio",
      "pagina_pdf": 45
+    }
+   ]
+  },
+  {
+   "origen": 60,
+   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
+   "destino": 112,
+   "destino_nombre": "LEY del Impuesto al Valor Agregado",
+   "menciones": 18,
+   "articulos": [
+    {
+     "articulo": "20",
+     "tipo": "cuerpo",
+     "pagina_pdf": 20
+    },
+    {
+     "articulo": "25",
+     "tipo": "cuerpo",
+     "pagina_pdf": 26
     }
    ]
   },
@@ -26516,32 +26594,32 @@
     {
      "articulo": "OCTAVO",
      "tipo": "transitorio",
-     "pagina_pdf": 201
+     "pagina_pdf": 202
     },
     {
      "articulo": "PRIMERO",
      "tipo": "transitorio",
-     "pagina_pdf": 204
+     "pagina_pdf": 205
     },
     {
      "articulo": "SEGUNDO",
      "tipo": "transitorio",
-     "pagina_pdf": 204
+     "pagina_pdf": 205
     },
     {
      "articulo": "QUINTO",
      "tipo": "transitorio",
-     "pagina_pdf": 204
+     "pagina_pdf": 205
     },
     {
      "articulo": "SEXTO",
      "tipo": "transitorio",
-     "pagina_pdf": 204
+     "pagina_pdf": 205
     },
     {
      "articulo": "SÉPTIMO",
      "tipo": "transitorio",
-     "pagina_pdf": 204
+     "pagina_pdf": 205
     }
    ]
   },
@@ -26611,75 +26689,6 @@
      "articulo": "CUARTO",
      "tipo": "transitorio",
      "pagina_pdf": 148
-    }
-   ]
-  },
-  {
-   "origen": 60,
-   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2026",
-   "destino": 151,
-   "destino_nombre": "LEY Federal de Presupuesto y Responsabilidad Hacendaria",
-   "menciones": 16,
-   "articulos": [
-    {
-     "articulo": "1",
-     "tipo": "cuerpo",
-     "pagina_pdf": 1
-    },
-    {
-     "articulo": "8",
-     "tipo": "cuerpo",
-     "pagina_pdf": 9
-    },
-    {
-     "articulo": "10",
-     "tipo": "cuerpo",
-     "pagina_pdf": 10
-    },
-    {
-     "articulo": "13",
-     "tipo": "cuerpo",
-     "pagina_pdf": 10
-    },
-    {
-     "articulo": "16",
-     "tipo": "cuerpo",
-     "pagina_pdf": 16
-    },
-    {
-     "articulo": "22",
-     "tipo": "cuerpo",
-     "pagina_pdf": 24
-    },
-    {
-     "articulo": "23",
-     "tipo": "cuerpo",
-     "pagina_pdf": 25
-    },
-    {
-     "articulo": "29",
-     "tipo": "cuerpo",
-     "pagina_pdf": 32
-    },
-    {
-     "articulo": "34",
-     "tipo": "cuerpo",
-     "pagina_pdf": 33
-    },
-    {
-     "articulo": "QUINTO",
-     "tipo": "transitorio",
-     "pagina_pdf": 34
-    },
-    {
-     "articulo": "SEXTO",
-     "tipo": "transitorio",
-     "pagina_pdf": 34
-    },
-    {
-     "articulo": "DÉCIMO CUARTO",
-     "tipo": "transitorio",
-     "pagina_pdf": 37
     }
    ]
   },
@@ -26945,6 +26954,50 @@
      "articulo": "OCTAVO",
      "tipo": "transitorio",
      "pagina_pdf": 132
+    }
+   ]
+  },
+  {
+   "origen": 219,
+   "origen_nombre": "LEY General de Turismo",
+   "destino": 1,
+   "destino_nombre": "CONSTITUCIÓN Política de los Estados Unidos Mexicanos",
+   "menciones": 16,
+   "articulos": [
+    {
+     "articulo": "ÚNICO",
+     "tipo": "transitorio",
+     "pagina_pdf": 25
+    },
+    {
+     "articulo": "CUARTO",
+     "tipo": "transitorio",
+     "pagina_pdf": 27
+    },
+    {
+     "articulo": "OCTAVO",
+     "tipo": "transitorio",
+     "pagina_pdf": 29
+    },
+    {
+     "articulo": "DÉCIMO",
+     "tipo": "transitorio",
+     "pagina_pdf": 37
+    },
+    {
+     "articulo": "NOVENO",
+     "tipo": "transitorio",
+     "pagina_pdf": 41
+    },
+    {
+     "articulo": "SEGUNDO",
+     "tipo": "transitorio",
+     "pagina_pdf": 42
+    },
+    {
+     "articulo": "QUINTO",
+     "tipo": "transitorio",
+     "pagina_pdf": 44
     }
    ]
   },
@@ -27813,50 +27866,6 @@
    ]
   },
   {
-   "origen": 219,
-   "origen_nombre": "LEY General de Turismo",
-   "destino": 1,
-   "destino_nombre": "CONSTITUCIÓN Política de los Estados Unidos Mexicanos",
-   "menciones": 15,
-   "articulos": [
-    {
-     "articulo": "ÚNICO",
-     "tipo": "transitorio",
-     "pagina_pdf": 25
-    },
-    {
-     "articulo": "CUARTO",
-     "tipo": "transitorio",
-     "pagina_pdf": 26
-    },
-    {
-     "articulo": "OCTAVO",
-     "tipo": "transitorio",
-     "pagina_pdf": 28
-    },
-    {
-     "articulo": "DÉCIMO",
-     "tipo": "transitorio",
-     "pagina_pdf": 36
-    },
-    {
-     "articulo": "NOVENO",
-     "tipo": "transitorio",
-     "pagina_pdf": 40
-    },
-    {
-     "articulo": "SEGUNDO",
-     "tipo": "transitorio",
-     "pagina_pdf": 41
-    },
-    {
-     "articulo": "QUINTO",
-     "tipo": "transitorio",
-     "pagina_pdf": 43
-    }
-   ]
-  },
-  {
    "origen": 223,
    "origen_nombre": "LEY General del Sistema de Medios de Impugnación en Materia Electoral",
    "destino": 268,
@@ -28427,6 +28436,20 @@
    ]
   },
   {
+   "origen": 60,
+   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
+   "destino": 121,
+   "destino_nombre": "LEY del Mercado de Valores",
+   "menciones": 14,
+   "articulos": [
+    {
+     "articulo": "25",
+     "tipo": "cuerpo",
+     "pagina_pdf": 26
+    }
+   ]
+  },
+  {
    "origen": 63,
    "origen_nombre": "LEY de Instituciones de Seguros y de Fianzas",
    "destino": 217,
@@ -28485,42 +28508,42 @@
     {
      "articulo": "SEXTO",
      "tipo": "transitorio",
-     "pagina_pdf": 25
+     "pagina_pdf": 28
     },
     {
      "articulo": "PRIMERO",
      "tipo": "transitorio",
-     "pagina_pdf": 27
+     "pagina_pdf": 30
     },
     {
      "articulo": "SEGUNDO",
      "tipo": "transitorio",
-     "pagina_pdf": 27
+     "pagina_pdf": 30
     },
     {
      "articulo": "TERCERO",
      "tipo": "transitorio",
-     "pagina_pdf": 28
+     "pagina_pdf": 31
     },
     {
      "articulo": "CUARTO",
      "tipo": "transitorio",
-     "pagina_pdf": 29
+     "pagina_pdf": 32
     },
     {
      "articulo": "SÉPTIMO",
      "tipo": "transitorio",
-     "pagina_pdf": 30
+     "pagina_pdf": 33
     },
     {
      "articulo": "OCTAVO",
      "tipo": "transitorio",
-     "pagina_pdf": 31
+     "pagina_pdf": 34
     },
     {
      "articulo": "QUINTO",
      "tipo": "transitorio",
-     "pagina_pdf": 33
+     "pagina_pdf": 36
     }
    ]
   },
@@ -30336,42 +30359,42 @@
     {
      "articulo": "TERCERO",
      "tipo": "transitorio",
-     "pagina_pdf": 23
+     "pagina_pdf": 26
     },
     {
      "articulo": "CUARTO",
      "tipo": "transitorio",
-     "pagina_pdf": 23
+     "pagina_pdf": 26
     },
     {
      "articulo": "SÉPTIMO",
      "tipo": "transitorio",
-     "pagina_pdf": 24
+     "pagina_pdf": 27
     },
     {
      "articulo": "SEXTO",
      "tipo": "transitorio",
-     "pagina_pdf": 25
+     "pagina_pdf": 28
     },
     {
      "articulo": "PRIMERO",
      "tipo": "transitorio",
-     "pagina_pdf": 27
+     "pagina_pdf": 30
     },
     {
      "articulo": "QUINTO",
      "tipo": "transitorio",
-     "pagina_pdf": 29
+     "pagina_pdf": 32
     },
     {
      "articulo": "OCTAVO",
      "tipo": "transitorio",
-     "pagina_pdf": 31
+     "pagina_pdf": 34
     },
     {
      "articulo": "DECIMO SEXTO",
      "tipo": "transitorio",
-     "pagina_pdf": 32
+     "pagina_pdf": 35
     }
    ]
   },
@@ -31887,12 +31910,12 @@
     {
      "articulo": "QUINTO",
      "tipo": "transitorio",
-     "pagina_pdf": 199
+     "pagina_pdf": 200
     },
     {
      "articulo": "VIGÉSIMO",
      "tipo": "transitorio",
-     "pagina_pdf": 210
+     "pagina_pdf": 211
     }
    ]
   },
@@ -33077,25 +33100,25 @@
   },
   {
    "origen": 60,
-   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2026",
-   "destino": 177,
-   "destino_nombre": "LEY Federal para la Administración y Enajenación de Bienes del Sector Público",
+   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
+   "destino": 113,
+   "destino_nombre": "LEY del Impuesto Especial sobre Producción y Servicios",
    "menciones": 11,
    "articulos": [
     {
-     "articulo": "12",
+     "articulo": "20",
      "tipo": "cuerpo",
-     "pagina_pdf": 10
+     "pagina_pdf": 20
     },
     {
-     "articulo": "13",
+     "articulo": "25",
      "tipo": "cuerpo",
-     "pagina_pdf": 10
+     "pagina_pdf": 26
     },
     {
-     "articulo": "15",
-     "tipo": "cuerpo",
-     "pagina_pdf": 14
+     "articulo": "SEXTO",
+     "tipo": "transitorio",
+     "pagina_pdf": 41
     }
    ]
   },
@@ -34515,50 +34538,6 @@
    ]
   },
   {
-   "origen": 13,
-   "origen_nombre": "LEY Aduanera",
-   "destino": 35,
-   "destino_nombre": "LEY de Comercio Exterior",
-   "menciones": 10,
-   "articulos": [
-    {
-     "articulo": "36 A",
-     "tipo": "cuerpo",
-     "pagina_pdf": 25
-    },
-    {
-     "articulo": "52",
-     "tipo": "cuerpo",
-     "pagina_pdf": 34
-    },
-    {
-     "articulo": "59",
-     "tipo": "cuerpo",
-     "pagina_pdf": 38
-    },
-    {
-     "articulo": "135 B",
-     "tipo": "cuerpo",
-     "pagina_pdf": 92
-    },
-    {
-     "articulo": "137",
-     "tipo": "cuerpo",
-     "pagina_pdf": 94
-    },
-    {
-     "articulo": "165",
-     "tipo": "cuerpo",
-     "pagina_pdf": 124
-    },
-    {
-     "articulo": "176",
-     "tipo": "cuerpo",
-     "pagina_pdf": 140
-    }
-   ]
-  },
-  {
    "origen": 17,
    "origen_nombre": "LEY de Aguas Nacionales",
    "destino": 222,
@@ -34884,15 +34863,25 @@
   },
   {
    "origen": 60,
-   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2026",
-   "destino": 112,
-   "destino_nombre": "LEY del Impuesto al Valor Agregado",
+   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
+   "destino": 177,
+   "destino_nombre": "LEY Federal para la Administración y Enajenación de Bienes del Sector Público",
    "menciones": 10,
    "articulos": [
     {
-     "articulo": "25",
+     "articulo": "12",
      "tipo": "cuerpo",
-     "pagina_pdf": 25
+     "pagina_pdf": 10
+    },
+    {
+     "articulo": "13",
+     "tipo": "cuerpo",
+     "pagina_pdf": 10
+    },
+    {
+     "articulo": "15",
+     "tipo": "cuerpo",
+     "pagina_pdf": 14
     }
    ]
   },
@@ -37253,6 +37242,50 @@
    ]
   },
   {
+   "origen": 13,
+   "origen_nombre": "LEY Aduanera",
+   "destino": 35,
+   "destino_nombre": "LEY de Comercio Exterior",
+   "menciones": 9,
+   "articulos": [
+    {
+     "articulo": "36 A",
+     "tipo": "cuerpo",
+     "pagina_pdf": 25
+    },
+    {
+     "articulo": "52",
+     "tipo": "cuerpo",
+     "pagina_pdf": 34
+    },
+    {
+     "articulo": "59",
+     "tipo": "cuerpo",
+     "pagina_pdf": 38
+    },
+    {
+     "articulo": "135 B",
+     "tipo": "cuerpo",
+     "pagina_pdf": 92
+    },
+    {
+     "articulo": "137",
+     "tipo": "cuerpo",
+     "pagina_pdf": 94
+    },
+    {
+     "articulo": "165",
+     "tipo": "cuerpo",
+     "pagina_pdf": 124
+    },
+    {
+     "articulo": "176",
+     "tipo": "cuerpo",
+     "pagina_pdf": 140
+    }
+   ]
+  },
+  {
    "origen": 18,
    "origen_nombre": "LEY de Ahorro y Crédito Popular",
    "destino": 217,
@@ -37702,27 +37735,27 @@
     {
      "articulo": "ÚNICO",
      "tipo": "transitorio",
-     "pagina_pdf": 22
+     "pagina_pdf": 25
     },
     {
      "articulo": "NOVENO",
      "tipo": "transitorio",
-     "pagina_pdf": 41
+     "pagina_pdf": 44
     },
     {
      "articulo": "DÉCIMO",
      "tipo": "transitorio",
-     "pagina_pdf": 42
+     "pagina_pdf": 45
     },
     {
      "articulo": "DÉCIMO SEGUNDO",
      "tipo": "transitorio",
-     "pagina_pdf": 44
+     "pagina_pdf": 47
     },
     {
      "articulo": "TRIGÉSIMO NOVENO",
      "tipo": "transitorio",
-     "pagina_pdf": 51
+     "pagina_pdf": 54
     }
    ]
   },
@@ -38683,27 +38716,27 @@
     {
      "articulo": "DÉCIMO OCTAVO",
      "tipo": "transitorio",
-     "pagina_pdf": 108
+     "pagina_pdf": 110
     },
     {
      "articulo": "SEGUNDO",
      "tipo": "transitorio",
-     "pagina_pdf": 110
+     "pagina_pdf": 111
     },
     {
      "articulo": "TERCERO",
      "tipo": "transitorio",
-     "pagina_pdf": 110
+     "pagina_pdf": 111
     },
     {
      "articulo": "CUARTO",
      "tipo": "transitorio",
-     "pagina_pdf": 110
+     "pagina_pdf": 111
     },
     {
      "articulo": "SEXTO",
      "tipo": "transitorio",
-     "pagina_pdf": 112
+     "pagina_pdf": 113
     }
    ]
   },
@@ -40255,7 +40288,7 @@
   },
   {
    "origen": 60,
-   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2026",
+   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
    "destino": 116,
    "destino_nombre": "LEY del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado",
    "menciones": 8,
@@ -40268,12 +40301,7 @@
     {
      "articulo": "SEXTO",
      "tipo": "transitorio",
-     "pagina_pdf": 34
-    },
-    {
-     "articulo": "DÉCIMO CUARTO",
-     "tipo": "transitorio",
-     "pagina_pdf": 37
+     "pagina_pdf": 41
     }
    ]
   },
@@ -42704,17 +42732,17 @@
     {
      "articulo": "ÚNICO",
      "tipo": "transitorio",
-     "pagina_pdf": 38
+     "pagina_pdf": 41
     },
     {
      "articulo": "TRIGÉSIMO",
      "tipo": "transitorio",
-     "pagina_pdf": 50
+     "pagina_pdf": 53
     },
     {
      "articulo": "SEGUNDO",
      "tipo": "transitorio",
-     "pagina_pdf": 53
+     "pagina_pdf": 56
     }
    ]
   },
@@ -42728,32 +42756,32 @@
     {
      "articulo": "TERCERO",
      "tipo": "transitorio",
-     "pagina_pdf": 23
+     "pagina_pdf": 26
     },
     {
      "articulo": "CUARTO",
      "tipo": "transitorio",
-     "pagina_pdf": 23
+     "pagina_pdf": 26
     },
     {
      "articulo": "SÉPTIMO",
      "tipo": "transitorio",
-     "pagina_pdf": 24
+     "pagina_pdf": 27
     },
     {
      "articulo": "SEXTO",
      "tipo": "transitorio",
-     "pagina_pdf": 25
+     "pagina_pdf": 28
     },
     {
      "articulo": "DÉCIMO",
      "tipo": "transitorio",
-     "pagina_pdf": 31
+     "pagina_pdf": 34
     },
     {
      "articulo": "SEGUNDO",
      "tipo": "transitorio",
-     "pagina_pdf": 37
+     "pagina_pdf": 40
     }
    ]
   },
@@ -46308,22 +46336,22 @@
     {
      "articulo": "QUINTO",
      "tipo": "transitorio",
-     "pagina_pdf": 199
+     "pagina_pdf": 200
     },
     {
      "articulo": "SÉPTIMO",
      "tipo": "transitorio",
-     "pagina_pdf": 204
+     "pagina_pdf": 205
     },
     {
      "articulo": "SEXTO",
      "tipo": "transitorio",
-     "pagina_pdf": 207
+     "pagina_pdf": 208
     },
     {
      "articulo": "DÉCIMO NOVENO",
      "tipo": "transitorio",
-     "pagina_pdf": 210
+     "pagina_pdf": 211
     }
    ]
   },
@@ -46904,6 +46932,25 @@
    ]
   },
   {
+   "origen": 60,
+   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
+   "destino": 61,
+   "destino_nombre": "LEY de Ingresos sobre Hidrocarburos",
+   "menciones": 6,
+   "articulos": [
+    {
+     "articulo": "21",
+     "tipo": "cuerpo",
+     "pagina_pdf": 25
+    },
+    {
+     "articulo": "25",
+     "tipo": "cuerpo",
+     "pagina_pdf": 26
+    }
+   ]
+  },
+  {
    "origen": 61,
    "origen_nombre": "LEY de Ingresos sobre Hidrocarburos",
    "destino": 1,
@@ -47019,32 +47066,32 @@
     {
      "articulo": "SEXTO",
      "tipo": "transitorio",
-     "pagina_pdf": 25
+     "pagina_pdf": 28
     },
     {
      "articulo": "PRIMERO",
      "tipo": "transitorio",
-     "pagina_pdf": 27
+     "pagina_pdf": 30
     },
     {
      "articulo": "SEGUNDO",
      "tipo": "transitorio",
-     "pagina_pdf": 27
+     "pagina_pdf": 30
     },
     {
      "articulo": "TERCERO",
      "tipo": "transitorio",
-     "pagina_pdf": 28
+     "pagina_pdf": 31
     },
     {
      "articulo": "SÉPTIMO",
      "tipo": "transitorio",
-     "pagina_pdf": 30
+     "pagina_pdf": 33
     },
     {
      "articulo": "DECIMO SEXTO",
      "tipo": "transitorio",
-     "pagina_pdf": 32
+     "pagina_pdf": 35
     }
    ]
   },
@@ -49468,17 +49515,17 @@
     {
      "articulo": "ÚNICO",
      "tipo": "transitorio",
-     "pagina_pdf": 44
+     "pagina_pdf": 45
     },
     {
      "articulo": "SEGUNDO",
      "tipo": "transitorio",
-     "pagina_pdf": 45
+     "pagina_pdf": 46
     },
     {
      "articulo": "TERCERO",
      "tipo": "transitorio",
-     "pagina_pdf": 45
+     "pagina_pdf": 46
     }
    ]
   },
@@ -49502,22 +49549,22 @@
     {
      "articulo": "NOVENO",
      "tipo": "transitorio",
-     "pagina_pdf": 26
+     "pagina_pdf": 27
     },
     {
      "articulo": "SEGUNDO",
      "tipo": "transitorio",
-     "pagina_pdf": 26
+     "pagina_pdf": 27
     },
     {
      "articulo": "TERCERO",
      "tipo": "transitorio",
-     "pagina_pdf": 26
+     "pagina_pdf": 27
     },
     {
      "articulo": "CUARTO",
      "tipo": "transitorio",
-     "pagina_pdf": 26
+     "pagina_pdf": 27
     }
    ]
   },
@@ -51683,12 +51730,12 @@
     {
      "articulo": "UNICO",
      "tipo": "transitorio",
-     "pagina_pdf": 165
+     "pagina_pdf": 166
     },
     {
      "articulo": "SÉPTIMO",
      "tipo": "transitorio",
-     "pagina_pdf": 204
+     "pagina_pdf": 205
     }
    ]
   },
@@ -52594,64 +52641,7 @@
   },
   {
    "origen": 60,
-   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2026",
-   "destino": 313,
-   "destino_nombre": "PRESUPUESTO de Egresos de la Federación para el Ejercicio Fiscal 2026",
-   "menciones": 5,
-   "articulos": [
-    {
-     "articulo": "1",
-     "tipo": "cuerpo",
-     "pagina_pdf": 1
-    },
-    {
-     "articulo": "2",
-     "tipo": "cuerpo",
-     "pagina_pdf": 7
-    },
-    {
-     "articulo": "18",
-     "tipo": "cuerpo",
-     "pagina_pdf": 18
-    }
-   ]
-  },
-  {
-   "origen": 60,
-   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2026",
-   "destino": 113,
-   "destino_nombre": "LEY del Impuesto Especial sobre Producción y Servicios",
-   "menciones": 5,
-   "articulos": [
-    {
-     "articulo": "20",
-     "tipo": "cuerpo",
-     "pagina_pdf": 19
-    }
-   ]
-  },
-  {
-   "origen": 60,
-   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2026",
-   "destino": 39,
-   "destino_nombre": "LEY de Coordinación Fiscal",
-   "menciones": 5,
-   "articulos": [
-    {
-     "articulo": "TERCERO",
-     "tipo": "transitorio",
-     "pagina_pdf": 34
-    },
-    {
-     "articulo": "SEXTO",
-     "tipo": "transitorio",
-     "pagina_pdf": 34
-    }
-   ]
-  },
-  {
-   "origen": 60,
-   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2026",
+   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
    "destino": 144,
    "destino_nombre": "LEY Federal de Derechos",
    "menciones": 5,
@@ -52664,17 +52654,17 @@
     {
      "articulo": "20",
      "tipo": "cuerpo",
-     "pagina_pdf": 19
+     "pagina_pdf": 20
     },
     {
      "articulo": "TERCERO",
      "tipo": "transitorio",
-     "pagina_pdf": 34
+     "pagina_pdf": 41
     },
     {
-     "articulo": "DÉCIMO CUARTO",
+     "articulo": "SEXTO",
      "tipo": "transitorio",
-     "pagina_pdf": 37
+     "pagina_pdf": 41
     }
    ]
   },
@@ -52784,27 +52774,27 @@
     {
      "articulo": "DÉCIMO",
      "tipo": "transitorio",
-     "pagina_pdf": 34
+     "pagina_pdf": 37
     },
     {
      "articulo": "OCTAVO",
      "tipo": "transitorio",
-     "pagina_pdf": 35
+     "pagina_pdf": 38
     },
     {
      "articulo": "SEGUNDO",
      "tipo": "transitorio",
-     "pagina_pdf": 35
+     "pagina_pdf": 38
     },
     {
      "articulo": "TERCERO",
      "tipo": "transitorio",
-     "pagina_pdf": 35
+     "pagina_pdf": 38
     },
     {
      "articulo": "CUARTO",
      "tipo": "transitorio",
-     "pagina_pdf": 35
+     "pagina_pdf": 38
     }
    ]
   },
@@ -54280,6 +54270,35 @@
      "articulo": "37",
      "tipo": "cuerpo",
      "pagina_pdf": 14
+    }
+   ]
+  },
+  {
+   "origen": 155,
+   "origen_nombre": "LEY Federal de Protección a la Propiedad Industrial",
+   "destino": 1,
+   "destino_nombre": "CONSTITUCIÓN Política de los Estados Unidos Mexicanos",
+   "menciones": 5,
+   "articulos": [
+    {
+     "articulo": "DÉCIMO OCTAVO",
+     "tipo": "transitorio",
+     "pagina_pdf": 110
+    },
+    {
+     "articulo": "CUARTO",
+     "tipo": "transitorio",
+     "pagina_pdf": 111
+    },
+    {
+     "articulo": "SÉPTIMO",
+     "tipo": "transitorio",
+     "pagina_pdf": 113
+    },
+    {
+     "articulo": "QUINTO",
+     "tipo": "transitorio",
+     "pagina_pdf": 116
     }
    ]
   },
@@ -57076,17 +57095,17 @@
     {
      "articulo": "QUINTO",
      "tipo": "transitorio",
-     "pagina_pdf": 199
+     "pagina_pdf": 200
     },
     {
      "articulo": "VIGÉSIMO",
      "tipo": "transitorio",
-     "pagina_pdf": 210
+     "pagina_pdf": 211
     },
     {
      "articulo": "DÉCIMO",
      "tipo": "transitorio",
-     "pagina_pdf": 212
+     "pagina_pdf": 213
     }
    ]
   },
@@ -57115,7 +57134,7 @@
     {
      "articulo": "VIGÉSIMO",
      "tipo": "transitorio",
-     "pagina_pdf": 210
+     "pagina_pdf": 211
     }
    ]
   },
@@ -57854,7 +57873,7 @@
   },
   {
    "origen": 60,
-   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2026",
+   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
    "destino": 1,
    "destino_nombre": "CONSTITUCIÓN Política de los Estados Unidos Mexicanos",
    "menciones": 4,
@@ -57862,23 +57881,18 @@
     {
      "articulo": "32",
      "tipo": "cuerpo",
-     "pagina_pdf": 33
+     "pagina_pdf": 40
     },
     {
-     "articulo": "DÉCIMO CUARTO",
+     "articulo": "SEXTO",
      "tipo": "transitorio",
-     "pagina_pdf": 37
-    },
-    {
-     "articulo": "VIGÉSIMO OCTAVO",
-     "tipo": "transitorio",
-     "pagina_pdf": 46
+     "pagina_pdf": 41
     }
    ]
   },
   {
    "origen": 60,
-   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2026",
+   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
    "destino": 91,
    "destino_nombre": "LEY de Protección al Ahorro Bancario",
    "menciones": 4,
@@ -57891,7 +57905,26 @@
     {
      "articulo": "25",
      "tipo": "cuerpo",
-     "pagina_pdf": 25
+     "pagina_pdf": 26
+    }
+   ]
+  },
+  {
+   "origen": 60,
+   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
+   "destino": 39,
+   "destino_nombre": "LEY de Coordinación Fiscal",
+   "menciones": 4,
+   "articulos": [
+    {
+     "articulo": "TERCERO",
+     "tipo": "transitorio",
+     "pagina_pdf": 41
+    },
+    {
+     "articulo": "SEXTO",
+     "tipo": "transitorio",
+     "pagina_pdf": 41
     }
    ]
   },
@@ -58105,6 +58138,35 @@
   {
    "origen": 64,
    "origen_nombre": "LEY de Inversión Extranjera",
+   "destino": 152,
+   "destino_nombre": "LEY Federal de Procedimiento Administrativo",
+   "menciones": 4,
+   "articulos": [
+    {
+     "articulo": "30 QUATER",
+     "tipo": "cuerpo",
+     "pagina_pdf": 13
+    },
+    {
+     "articulo": "DECIMO PRIMERO",
+     "tipo": "transitorio",
+     "pagina_pdf": 23
+    },
+    {
+     "articulo": "CUARTO",
+     "tipo": "transitorio",
+     "pagina_pdf": 38
+    },
+    {
+     "articulo": "SEGUNDO",
+     "tipo": "transitorio",
+     "pagina_pdf": 39
+    }
+   ]
+  },
+  {
+   "origen": 64,
+   "origen_nombre": "LEY de Inversión Extranjera",
    "destino": 107,
    "destino_nombre": "LEY de Vías Generales de Comunicación",
    "menciones": 4,
@@ -58112,17 +58174,17 @@
     {
      "articulo": "TERCERO",
      "tipo": "transitorio",
-     "pagina_pdf": 17
+     "pagina_pdf": 20
     },
     {
      "articulo": "SEGUNDO",
      "tipo": "transitorio",
-     "pagina_pdf": 19
+     "pagina_pdf": 22
     },
     {
      "articulo": "QUINTO",
      "tipo": "transitorio",
-     "pagina_pdf": 19
+     "pagina_pdf": 22
     }
    ]
   },
@@ -59704,35 +59766,6 @@
      "articulo": "26",
      "tipo": "cuerpo",
      "pagina_pdf": 11
-    }
-   ]
-  },
-  {
-   "origen": 155,
-   "origen_nombre": "LEY Federal de Protección a la Propiedad Industrial",
-   "destino": 1,
-   "destino_nombre": "CONSTITUCIÓN Política de los Estados Unidos Mexicanos",
-   "menciones": 4,
-   "articulos": [
-    {
-     "articulo": "DÉCIMO OCTAVO",
-     "tipo": "transitorio",
-     "pagina_pdf": 108
-    },
-    {
-     "articulo": "CUARTO",
-     "tipo": "transitorio",
-     "pagina_pdf": 110
-    },
-    {
-     "articulo": "SÉPTIMO",
-     "tipo": "transitorio",
-     "pagina_pdf": 112
-    },
-    {
-     "articulo": "QUINTO",
-     "tipo": "transitorio",
-     "pagina_pdf": 115
     }
    ]
   },
@@ -63763,12 +63796,12 @@
     {
      "articulo": "SEGUNDO",
      "tipo": "transitorio",
-     "pagina_pdf": 168
+     "pagina_pdf": 169
     },
     {
      "articulo": "CUARTO",
      "tipo": "transitorio",
-     "pagina_pdf": 170
+     "pagina_pdf": 171
     }
    ]
   },
@@ -64682,7 +64715,7 @@
   },
   {
    "origen": 60,
-   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2026",
+   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
    "destino": 243,
    "destino_nombre": "LEY Nacional de Extinción de Dominio",
    "menciones": 3,
@@ -64696,7 +64729,7 @@
   },
   {
    "origen": 60,
-   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2026",
+   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
    "destino": 145,
    "destino_nombre": "LEY Federal de Deuda Pública",
    "menciones": 3,
@@ -64715,7 +64748,7 @@
   },
   {
    "origen": 60,
-   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2026",
+   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
    "destino": 214,
    "destino_nombre": "LEY General de Salud",
    "menciones": 3,
@@ -64723,12 +64756,7 @@
     {
      "articulo": "SEXTO",
      "tipo": "transitorio",
-     "pagina_pdf": 34
-    },
-    {
-     "articulo": "DÉCIMO CUARTO",
-     "tipo": "transitorio",
-     "pagina_pdf": 37
+     "pagina_pdf": 41
     }
    ]
   },
@@ -64933,41 +64961,17 @@
     {
      "articulo": "DÉCIMO",
      "tipo": "transitorio",
-     "pagina_pdf": 34
+     "pagina_pdf": 37
     },
     {
      "articulo": "OCTAVO",
      "tipo": "transitorio",
-     "pagina_pdf": 35
+     "pagina_pdf": 38
     },
     {
      "articulo": "SEGUNDO",
      "tipo": "transitorio",
-     "pagina_pdf": 35
-    }
-   ]
-  },
-  {
-   "origen": 64,
-   "origen_nombre": "LEY de Inversión Extranjera",
-   "destino": 152,
-   "destino_nombre": "LEY Federal de Procedimiento Administrativo",
-   "menciones": 3,
-   "articulos": [
-    {
-     "articulo": "DECIMO PRIMERO",
-     "tipo": "transitorio",
-     "pagina_pdf": 20
-    },
-    {
-     "articulo": "CUARTO",
-     "tipo": "transitorio",
-     "pagina_pdf": 35
-    },
-    {
-     "articulo": "SEGUNDO",
-     "tipo": "transitorio",
-     "pagina_pdf": 36
+     "pagina_pdf": 38
     }
    ]
   },
@@ -64981,17 +64985,17 @@
     {
      "articulo": "DECIMO PRIMERO",
      "tipo": "transitorio",
-     "pagina_pdf": 20
+     "pagina_pdf": 23
     },
     {
      "articulo": "CUARTO",
      "tipo": "transitorio",
-     "pagina_pdf": 35
+     "pagina_pdf": 38
     },
     {
      "articulo": "PRIMERO",
      "tipo": "transitorio",
-     "pagina_pdf": 36
+     "pagina_pdf": 39
     }
    ]
   },
@@ -65005,12 +65009,12 @@
     {
      "articulo": "SEXTO",
      "tipo": "transitorio",
-     "pagina_pdf": 25
+     "pagina_pdf": 28
     },
     {
      "articulo": "DÉCIMO CUARTO",
      "tipo": "transitorio",
-     "pagina_pdf": 32
+     "pagina_pdf": 35
     }
    ]
   },
@@ -65024,17 +65028,17 @@
     {
      "articulo": "CUARTO",
      "tipo": "transitorio",
-     "pagina_pdf": 23
+     "pagina_pdf": 26
     },
     {
      "articulo": "TERCERO",
      "tipo": "transitorio",
-     "pagina_pdf": 25
+     "pagina_pdf": 28
     },
     {
      "articulo": "SEXTO",
      "tipo": "transitorio",
-     "pagina_pdf": 25
+     "pagina_pdf": 28
     }
    ]
   },
@@ -65048,17 +65052,17 @@
     {
      "articulo": "TERCERO",
      "tipo": "transitorio",
-     "pagina_pdf": 23
+     "pagina_pdf": 26
     },
     {
      "articulo": "CUARTO",
      "tipo": "transitorio",
-     "pagina_pdf": 23
+     "pagina_pdf": 26
     },
     {
      "articulo": "SÉPTIMO",
      "tipo": "transitorio",
-     "pagina_pdf": 24
+     "pagina_pdf": 27
     }
    ]
   },
@@ -65072,17 +65076,17 @@
     {
      "articulo": "DÉCIMO",
      "tipo": "transitorio",
-     "pagina_pdf": 34
+     "pagina_pdf": 37
     },
     {
      "articulo": "OCTAVO",
      "tipo": "transitorio",
-     "pagina_pdf": 35
+     "pagina_pdf": 38
     },
     {
      "articulo": "SEGUNDO",
      "tipo": "transitorio",
-     "pagina_pdf": 35
+     "pagina_pdf": 38
     }
    ]
   },
@@ -65096,17 +65100,17 @@
     {
      "articulo": "DÉCIMO",
      "tipo": "transitorio",
-     "pagina_pdf": 34
+     "pagina_pdf": 37
     },
     {
      "articulo": "OCTAVO",
      "tipo": "transitorio",
-     "pagina_pdf": 35
+     "pagina_pdf": 38
     },
     {
      "articulo": "TERCERO",
      "tipo": "transitorio",
-     "pagina_pdf": 35
+     "pagina_pdf": 38
     }
    ]
   },
@@ -68183,6 +68187,30 @@
    ]
   },
   {
+   "origen": 155,
+   "origen_nombre": "LEY Federal de Protección a la Propiedad Industrial",
+   "destino": 10,
+   "destino_nombre": "CÓDIGO Penal Federal",
+   "menciones": 3,
+   "articulos": [
+    {
+     "articulo": "406",
+     "tipo": "cuerpo",
+     "pagina_pdf": 106
+    },
+    {
+     "articulo": "SEGUNDO",
+     "tipo": "transitorio",
+     "pagina_pdf": 108
+    },
+    {
+     "articulo": "QUINTO",
+     "tipo": "transitorio",
+     "pagina_pdf": 116
+    }
+   ]
+  },
+  {
    "origen": 156,
    "origen_nombre": "LEY Federal de Protección al Consumidor",
    "destino": 348,
@@ -70153,12 +70181,12 @@
     {
      "articulo": "NOVENO",
      "tipo": "transitorio",
-     "pagina_pdf": 26
+     "pagina_pdf": 27
     },
     {
      "articulo": "SEGUNDO",
      "tipo": "transitorio",
-     "pagina_pdf": 26
+     "pagina_pdf": 27
     }
    ]
   },
@@ -70177,12 +70205,12 @@
     {
      "articulo": "NOVENO",
      "tipo": "transitorio",
-     "pagina_pdf": 26
+     "pagina_pdf": 27
     },
     {
      "articulo": "SEGUNDO",
      "tipo": "transitorio",
-     "pagina_pdf": 26
+     "pagina_pdf": 27
     }
    ]
   },
@@ -70201,12 +70229,12 @@
     {
      "articulo": "NOVENO",
      "tipo": "transitorio",
-     "pagina_pdf": 26
+     "pagina_pdf": 27
     },
     {
      "articulo": "TERCERO",
      "tipo": "transitorio",
-     "pagina_pdf": 26
+     "pagina_pdf": 27
     }
    ]
   },
@@ -74858,12 +74886,12 @@
     {
      "articulo": "187",
      "tipo": "transitorio",
-     "pagina_pdf": 197
+     "pagina_pdf": 198
     },
     {
      "articulo": "DECIMO SEGUNDO",
      "tipo": "transitorio",
-     "pagina_pdf": 212
+     "pagina_pdf": 213
     }
    ]
   },
@@ -74877,12 +74905,12 @@
     {
      "articulo": "SÉPTIMO",
      "tipo": "transitorio",
-     "pagina_pdf": 204
+     "pagina_pdf": 205
     },
     {
      "articulo": "DÉCIMO NOVENO",
      "tipo": "transitorio",
-     "pagina_pdf": 210
+     "pagina_pdf": 211
     }
    ]
   },
@@ -74901,7 +74929,7 @@
     {
      "articulo": "SEXTO",
      "tipo": "transitorio",
-     "pagina_pdf": 218
+     "pagina_pdf": 219
     }
    ]
   },
@@ -74915,12 +74943,12 @@
     {
      "articulo": "UNICO",
      "tipo": "transitorio",
-     "pagina_pdf": 165
+     "pagina_pdf": 166
     },
     {
      "articulo": "TERCERO",
      "tipo": "transitorio",
-     "pagina_pdf": 168
+     "pagina_pdf": 169
     }
    ]
   },
@@ -74934,12 +74962,12 @@
     {
      "articulo": "187",
      "tipo": "transitorio",
-     "pagina_pdf": 197
+     "pagina_pdf": 198
     },
     {
      "articulo": "DECIMO SEGUNDO",
      "tipo": "transitorio",
-     "pagina_pdf": 212
+     "pagina_pdf": 213
     }
    ]
   },
@@ -76812,7 +76840,7 @@
   },
   {
    "origen": 60,
-   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2026",
+   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
    "destino": 44,
    "destino_nombre": "LEY de Disciplina Financiera de las Entidades Federativas y los Municipios",
    "menciones": 2,
@@ -76823,15 +76851,15 @@
      "pagina_pdf": 9
     },
     {
-     "articulo": "DÉCIMO CUARTO",
+     "articulo": "SEXTO",
      "tipo": "transitorio",
-     "pagina_pdf": 37
+     "pagina_pdf": 41
     }
    ]
   },
   {
    "origen": 60,
-   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2026",
+   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
    "destino": 134,
    "destino_nombre": "LEY en Materia de Telecomunicaciones y Radiodifusión",
    "menciones": 2,
@@ -76844,13 +76872,13 @@
     {
      "articulo": "16",
      "tipo": "cuerpo",
-     "pagina_pdf": 16
+     "pagina_pdf": 17
     }
    ]
   },
   {
    "origen": 60,
-   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2026",
+   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
    "destino": 126,
    "destino_nombre": "LEY del Servicio de Administración Tributaria",
    "menciones": 2,
@@ -76858,18 +76886,18 @@
     {
      "articulo": "26",
      "tipo": "cuerpo",
-     "pagina_pdf": 30
+     "pagina_pdf": 37
     },
     {
      "articulo": "28",
      "tipo": "cuerpo",
-     "pagina_pdf": 30
+     "pagina_pdf": 37
     }
    ]
   },
   {
    "origen": 60,
-   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2026",
+   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
    "destino": 139,
    "destino_nombre": "LEY Federal de Competencia Económica",
    "menciones": 2,
@@ -76882,13 +76910,13 @@
     {
      "articulo": "16",
      "tipo": "cuerpo",
-     "pagina_pdf": 16
+     "pagina_pdf": 17
     }
    ]
   },
   {
    "origen": 60,
-   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2026",
+   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
    "destino": 103,
    "destino_nombre": "LEY de Tesorería de la Federación",
    "menciones": 2,
@@ -76896,32 +76924,32 @@
     {
      "articulo": "16",
      "tipo": "cuerpo",
-     "pagina_pdf": 16
+     "pagina_pdf": 17
     }
    ]
   },
   {
    "origen": 60,
-   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2026",
-   "destino": 307,
-   "destino_nombre": "LEY Sobre el Contrato de Seguro",
+   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
+   "destino": 172,
+   "destino_nombre": "LEY Federal del Trabajo",
    "menciones": 2,
    "articulos": [
     {
-     "articulo": "25",
+     "articulo": "13",
      "tipo": "cuerpo",
-     "pagina_pdf": 25
+     "pagina_pdf": 10
     },
     {
-     "articulo": "VIGÉSIMO OCTAVO",
+     "articulo": "SEXTO",
      "tipo": "transitorio",
-     "pagina_pdf": 46
+     "pagina_pdf": 41
     }
    ]
   },
   {
    "origen": 60,
-   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2026",
+   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
    "destino": 220,
    "destino_nombre": "LEY General de Víctimas",
    "menciones": 2,
@@ -76940,15 +76968,15 @@
   },
   {
    "origen": 60,
-   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2026",
+   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
    "destino": 10,
    "destino_nombre": "CÓDIGO Penal Federal",
    "menciones": 2,
    "articulos": [
     {
-     "articulo": "DÉCIMO CUARTO",
+     "articulo": "SEXTO",
      "tipo": "transitorio",
-     "pagina_pdf": 37
+     "pagina_pdf": 41
     }
    ]
   },
@@ -77322,12 +77350,12 @@
     {
      "articulo": "CUARTO",
      "tipo": "transitorio",
-     "pagina_pdf": 35
+     "pagina_pdf": 38
     },
     {
      "articulo": "PRIMERO",
      "tipo": "transitorio",
-     "pagina_pdf": 36
+     "pagina_pdf": 39
     }
    ]
   },
@@ -77341,12 +77369,12 @@
     {
      "articulo": "ÚNICO",
      "tipo": "transitorio",
-     "pagina_pdf": 22
+     "pagina_pdf": 25
     },
     {
      "articulo": "QUINCUAGÉSIMO",
      "tipo": "transitorio",
-     "pagina_pdf": 38
+     "pagina_pdf": 41
     }
    ]
   },
@@ -77360,12 +77388,12 @@
     {
      "articulo": "CUARTO",
      "tipo": "transitorio",
-     "pagina_pdf": 35
+     "pagina_pdf": 38
     },
     {
      "articulo": "PRIMERO",
      "tipo": "transitorio",
-     "pagina_pdf": 36
+     "pagina_pdf": 39
     }
    ]
   },
@@ -77379,12 +77407,12 @@
     {
      "articulo": "DÉCIMO",
      "tipo": "transitorio",
-     "pagina_pdf": 34
+     "pagina_pdf": 37
     },
     {
      "articulo": "OCTAVO",
      "tipo": "transitorio",
-     "pagina_pdf": 35
+     "pagina_pdf": 38
     }
    ]
   },
@@ -77398,12 +77426,12 @@
     {
      "articulo": "39",
      "tipo": "cuerpo",
-     "pagina_pdf": 15
+     "pagina_pdf": 17
     },
     {
      "articulo": "ÚNICO",
      "tipo": "transitorio",
-     "pagina_pdf": 22
+     "pagina_pdf": 25
     }
    ]
   },
@@ -77417,7 +77445,7 @@
     {
      "articulo": "SEGUNDO",
      "tipo": "transitorio",
-     "pagina_pdf": 35
+     "pagina_pdf": 38
     }
    ]
   },
@@ -77431,12 +77459,12 @@
     {
      "articulo": "DÉCIMO",
      "tipo": "transitorio",
-     "pagina_pdf": 34
+     "pagina_pdf": 37
     },
     {
      "articulo": "OCTAVO",
      "tipo": "transitorio",
-     "pagina_pdf": 35
+     "pagina_pdf": 38
     }
    ]
   },
@@ -77450,12 +77478,12 @@
     {
      "articulo": "DECIMO SEXTO",
      "tipo": "transitorio",
-     "pagina_pdf": 32
+     "pagina_pdf": 35
     },
     {
      "articulo": "CUARTO",
      "tipo": "transitorio",
-     "pagina_pdf": 33
+     "pagina_pdf": 36
     }
    ]
   },
@@ -77469,12 +77497,12 @@
     {
      "articulo": "CUARTO",
      "tipo": "transitorio",
-     "pagina_pdf": 35
+     "pagina_pdf": 38
     },
     {
      "articulo": "PRIMERO",
      "tipo": "transitorio",
-     "pagina_pdf": 36
+     "pagina_pdf": 39
     }
    ]
   },
@@ -77488,12 +77516,12 @@
     {
      "articulo": "QUINTO",
      "tipo": "transitorio",
-     "pagina_pdf": 17
+     "pagina_pdf": 20
     },
     {
      "articulo": "ÚNICO",
      "tipo": "transitorio",
-     "pagina_pdf": 22
+     "pagina_pdf": 25
     }
    ]
   },
@@ -77507,12 +77535,12 @@
     {
      "articulo": "DÉCIMO",
      "tipo": "transitorio",
-     "pagina_pdf": 34
+     "pagina_pdf": 37
     },
     {
      "articulo": "OCTAVO",
      "tipo": "transitorio",
-     "pagina_pdf": 35
+     "pagina_pdf": 38
     }
    ]
   },
@@ -81311,7 +81339,7 @@
     {
      "articulo": "CUARTO",
      "tipo": "transitorio",
-     "pagina_pdf": 110
+     "pagina_pdf": 111
     }
    ]
   },
@@ -81330,7 +81358,7 @@
     {
      "articulo": "407",
      "tipo": "cuerpo",
-     "pagina_pdf": 106
+     "pagina_pdf": 107
     }
    ]
   },
@@ -84523,7 +84551,7 @@
     {
      "articulo": "ÚNICO",
      "tipo": "transitorio",
-     "pagina_pdf": 34
+     "pagina_pdf": 35
     }
    ]
   },
@@ -84542,7 +84570,7 @@
     {
      "articulo": "NOVENO",
      "tipo": "transitorio",
-     "pagina_pdf": 26
+     "pagina_pdf": 27
     }
    ]
   },
@@ -84570,7 +84598,7 @@
     {
      "articulo": "SEGUNDO",
      "tipo": "transitorio",
-     "pagina_pdf": 26
+     "pagina_pdf": 27
     }
    ]
   },
@@ -84589,7 +84617,7 @@
     {
      "articulo": "NOVENO",
      "tipo": "transitorio",
-     "pagina_pdf": 26
+     "pagina_pdf": 27
     }
    ]
   },
@@ -84603,12 +84631,12 @@
     {
      "articulo": "ÚNICO",
      "tipo": "transitorio",
-     "pagina_pdf": 42
+     "pagina_pdf": 43
     },
     {
      "articulo": "SEGUNDO",
      "tipo": "transitorio",
-     "pagina_pdf": 43
+     "pagina_pdf": 44
     }
    ]
   },
@@ -84627,7 +84655,7 @@
     {
      "articulo": "NOVENO",
      "tipo": "transitorio",
-     "pagina_pdf": 26
+     "pagina_pdf": 27
     }
    ]
   },
@@ -93154,7 +93182,7 @@
     {
      "articulo": "SÉPTIMO",
      "tipo": "transitorio",
-     "pagina_pdf": 204
+     "pagina_pdf": 205
     }
    ]
   },
@@ -93168,7 +93196,7 @@
     {
      "articulo": "SÉPTIMO",
      "tipo": "transitorio",
-     "pagina_pdf": 204
+     "pagina_pdf": 205
     }
    ]
   },
@@ -93196,7 +93224,7 @@
     {
      "articulo": "SÉPTIMO",
      "tipo": "transitorio",
-     "pagina_pdf": 204
+     "pagina_pdf": 205
     }
    ]
   },
@@ -93210,7 +93238,7 @@
     {
      "articulo": "DÉCIMO",
      "tipo": "transitorio",
-     "pagina_pdf": 208
+     "pagina_pdf": 209
     }
    ]
   },
@@ -93224,7 +93252,7 @@
     {
      "articulo": "SÉPTIMO",
      "tipo": "transitorio",
-     "pagina_pdf": 204
+     "pagina_pdf": 205
     }
    ]
   },
@@ -93252,7 +93280,7 @@
     {
      "articulo": "VIGÉSIMO",
      "tipo": "transitorio",
-     "pagina_pdf": 210
+     "pagina_pdf": 211
     }
    ]
   },
@@ -93266,7 +93294,7 @@
     {
      "articulo": "PRIMERO",
      "tipo": "transitorio",
-     "pagina_pdf": 162
+     "pagina_pdf": 163
     }
    ]
   },
@@ -93280,7 +93308,7 @@
     {
      "articulo": "SÉPTIMO",
      "tipo": "transitorio",
-     "pagina_pdf": 204
+     "pagina_pdf": 205
     }
    ]
   },
@@ -93294,7 +93322,7 @@
     {
      "articulo": "SÉPTIMO",
      "tipo": "transitorio",
-     "pagina_pdf": 204
+     "pagina_pdf": 205
     }
    ]
   },
@@ -93308,7 +93336,7 @@
     {
      "articulo": "SEGUNDO",
      "tipo": "transitorio",
-     "pagina_pdf": 168
+     "pagina_pdf": 169
     }
    ]
   },
@@ -93322,7 +93350,7 @@
     {
      "articulo": "SÉPTIMO",
      "tipo": "transitorio",
-     "pagina_pdf": 204
+     "pagina_pdf": 205
     }
    ]
   },
@@ -93336,7 +93364,7 @@
     {
      "articulo": "SEGUNDO",
      "tipo": "transitorio",
-     "pagina_pdf": 168
+     "pagina_pdf": 169
     }
    ]
   },
@@ -93350,7 +93378,7 @@
     {
      "articulo": "SÉPTIMO",
      "tipo": "transitorio",
-     "pagina_pdf": 204
+     "pagina_pdf": 205
     }
    ]
   },
@@ -98628,7 +98656,35 @@
   },
   {
    "origen": 60,
-   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2026",
+   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
+   "destino": 275,
+   "destino_nombre": "LEY para el Fomento de la Inversión en Infraestructura Estratégica para el Desarrollo con Bienestar",
+   "menciones": 1,
+   "articulos": [
+    {
+     "articulo": "16",
+     "tipo": "cuerpo",
+     "pagina_pdf": 17
+    }
+   ]
+  },
+  {
+   "origen": 60,
+   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
+   "destino": 229,
+   "destino_nombre": "LEY General en materia de Humanidades, Ciencias, Tecnologías e Innovación",
+   "menciones": 1,
+   "articulos": [
+    {
+     "articulo": "14",
+     "tipo": "cuerpo",
+     "pagina_pdf": 13
+    }
+   ]
+  },
+  {
+   "origen": 60,
+   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
    "destino": 15,
    "destino_nombre": "LEY de Adquisiciones, Arrendamientos y Servicios del Sector Público",
    "menciones": 1,
@@ -98642,7 +98698,7 @@
   },
   {
    "origen": 60,
-   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2026",
+   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
    "destino": 285,
    "destino_nombre": "LEY para Regular las Instituciones de Tecnología Financiera",
    "menciones": 1,
@@ -98650,27 +98706,27 @@
     {
      "articulo": "25",
      "tipo": "cuerpo",
-     "pagina_pdf": 25
+     "pagina_pdf": 26
     }
    ]
   },
   {
    "origen": 60,
-   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2026",
+   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
    "destino": 72,
    "destino_nombre": "LEY de la Empresa Pública del Estado, Petróleos Mexicanos",
    "menciones": 1,
    "articulos": [
     {
-     "articulo": "DÉCIMO CUARTO",
+     "articulo": "SEXTO",
      "tipo": "transitorio",
-     "pagina_pdf": 37
+     "pagina_pdf": 41
     }
    ]
   },
   {
    "origen": 60,
-   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2026",
+   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
    "destino": 249,
    "destino_nombre": "LEY Orgánica de la Administración Pública Federal",
    "menciones": 1,
@@ -98678,13 +98734,13 @@
     {
      "articulo": "33",
      "tipo": "cuerpo",
-     "pagina_pdf": 33
+     "pagina_pdf": 40
     }
    ]
   },
   {
    "origen": 60,
-   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2026",
+   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
    "destino": 149,
    "destino_nombre": "LEY Federal de los Derechos del Contribuyente",
    "menciones": 1,
@@ -98692,27 +98748,13 @@
     {
      "articulo": "28",
      "tipo": "cuerpo",
-     "pagina_pdf": 30
+     "pagina_pdf": 37
     }
    ]
   },
   {
    "origen": 60,
-   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2026",
-   "destino": 63,
-   "destino_nombre": "LEY de Instituciones de Seguros y de Fianzas",
-   "menciones": 1,
-   "articulos": [
-    {
-     "articulo": "VIGÉSIMO OCTAVO",
-     "tipo": "transitorio",
-     "pagina_pdf": 46
-    }
-   ]
-  },
-  {
-   "origen": 60,
-   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2026",
+   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
    "destino": 55,
    "destino_nombre": "LEY de Fomento para la Lectura y el Libro",
    "menciones": 1,
@@ -98720,13 +98762,13 @@
     {
      "articulo": "25",
      "tipo": "cuerpo",
-     "pagina_pdf": 25
+     "pagina_pdf": 26
     }
    ]
   },
   {
    "origen": 60,
-   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2026",
+   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
    "destino": 191,
    "destino_nombre": "LEY General de Contabilidad Gubernamental",
    "menciones": 1,
@@ -98734,41 +98776,13 @@
     {
      "articulo": "TERCERO",
      "tipo": "transitorio",
-     "pagina_pdf": 34
+     "pagina_pdf": 41
     }
    ]
   },
   {
    "origen": 60,
-   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2026",
-   "destino": 61,
-   "destino_nombre": "LEY de Ingresos sobre Hidrocarburos",
-   "menciones": 1,
-   "articulos": [
-    {
-     "articulo": "21",
-     "tipo": "cuerpo",
-     "pagina_pdf": 24
-    }
-   ]
-  },
-  {
-   "origen": 60,
-   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2026",
-   "destino": 169,
-   "destino_nombre": "LEY Federal del Derecho de Autor",
-   "menciones": 1,
-   "articulos": [
-    {
-     "articulo": "1",
-     "tipo": "cuerpo",
-     "pagina_pdf": 1
-    }
-   ]
-  },
-  {
-   "origen": 60,
-   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2026",
+   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
    "destino": 147,
    "destino_nombre": "LEY Federal de Juegos y Sorteos",
    "menciones": 1,
@@ -98782,7 +98796,21 @@
   },
   {
    "origen": 60,
-   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2026",
+   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
+   "destino": 307,
+   "destino_nombre": "LEY Sobre el Contrato de Seguro",
+   "menciones": 1,
+   "articulos": [
+    {
+     "articulo": "25",
+     "tipo": "cuerpo",
+     "pagina_pdf": 26
+    }
+   ]
+  },
+  {
+   "origen": 60,
+   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
    "destino": 82,
    "destino_nombre": "LEY de Minería",
    "menciones": 1,
@@ -98790,13 +98818,13 @@
     {
      "articulo": "20",
      "tipo": "cuerpo",
-     "pagina_pdf": 19
+     "pagina_pdf": 20
     }
    ]
   },
   {
    "origen": 60,
-   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2026",
+   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
    "destino": 95,
    "destino_nombre": "LEY de Puertos",
    "menciones": 1,
@@ -98810,15 +98838,15 @@
   },
   {
    "origen": 60,
-   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2026",
+   "origen_nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
    "destino": 13,
    "destino_nombre": "LEY Aduanera",
    "menciones": 1,
    "articulos": [
     {
-     "articulo": "DÉCIMO CUARTO",
+     "articulo": "SEXTO",
      "tipo": "transitorio",
-     "pagina_pdf": 37
+     "pagina_pdf": 41
     }
    ]
   },
@@ -99546,7 +99574,7 @@
     {
      "articulo": "ÚNICO",
      "tipo": "transitorio",
-     "pagina_pdf": 22
+     "pagina_pdf": 25
     }
    ]
   },
@@ -99560,7 +99588,7 @@
     {
      "articulo": "ÚNICO",
      "tipo": "transitorio",
-     "pagina_pdf": 22
+     "pagina_pdf": 25
     }
    ]
   },
@@ -99574,7 +99602,7 @@
     {
      "articulo": "ÚNICO",
      "tipo": "transitorio",
-     "pagina_pdf": 22
+     "pagina_pdf": 25
     }
    ]
   },
@@ -99588,7 +99616,7 @@
     {
      "articulo": "ÚNICO",
      "tipo": "transitorio",
-     "pagina_pdf": 22
+     "pagina_pdf": 25
     }
    ]
   },
@@ -99602,7 +99630,7 @@
     {
      "articulo": "DÉCIMO TERCERO",
      "tipo": "transitorio",
-     "pagina_pdf": 32
+     "pagina_pdf": 35
     }
    ]
   },
@@ -99616,7 +99644,7 @@
     {
      "articulo": "ÚNICO",
      "tipo": "transitorio",
-     "pagina_pdf": 22
+     "pagina_pdf": 25
     }
    ]
   },
@@ -99630,7 +99658,7 @@
     {
      "articulo": "TERCERO",
      "tipo": "transitorio",
-     "pagina_pdf": 54
+     "pagina_pdf": 57
     }
    ]
   },
@@ -99644,7 +99672,7 @@
     {
      "articulo": "ÚNICO",
      "tipo": "transitorio",
-     "pagina_pdf": 22
+     "pagina_pdf": 25
     }
    ]
   },
@@ -99658,7 +99686,7 @@
     {
      "articulo": "QUINCUAGÉSIMO",
      "tipo": "transitorio",
-     "pagina_pdf": 38
+     "pagina_pdf": 41
     }
    ]
   },
@@ -99672,7 +99700,7 @@
     {
      "articulo": "ÚNICO",
      "tipo": "transitorio",
-     "pagina_pdf": 22
+     "pagina_pdf": 25
     }
    ]
   },
@@ -99686,7 +99714,7 @@
     {
      "articulo": "TERCERO",
      "tipo": "transitorio",
-     "pagina_pdf": 15
+     "pagina_pdf": 18
     }
    ]
   },
@@ -99700,7 +99728,7 @@
     {
      "articulo": "ÚNICO",
      "tipo": "transitorio",
-     "pagina_pdf": 22
+     "pagina_pdf": 25
     }
    ]
   },
@@ -99714,7 +99742,7 @@
     {
      "articulo": "DECIMO PRIMERO",
      "tipo": "transitorio",
-     "pagina_pdf": 16
+     "pagina_pdf": 19
     }
    ]
   },
@@ -99728,7 +99756,7 @@
     {
      "articulo": "TRIGÉSIMO SÉPTIMO",
      "tipo": "transitorio",
-     "pagina_pdf": 51
+     "pagina_pdf": 54
     }
    ]
   },
@@ -99742,7 +99770,7 @@
     {
      "articulo": "VIGÉSIMO PRIMERO",
      "tipo": "transitorio",
-     "pagina_pdf": 48
+     "pagina_pdf": 51
     }
    ]
   },
@@ -99756,7 +99784,7 @@
     {
      "articulo": "ÚNICO",
      "tipo": "transitorio",
-     "pagina_pdf": 22
+     "pagina_pdf": 25
     }
    ]
   },
@@ -99770,7 +99798,7 @@
     {
      "articulo": "CUADRAGÉSIMO QUINTO",
      "tipo": "transitorio",
-     "pagina_pdf": 52
+     "pagina_pdf": 55
     }
    ]
   },
@@ -99784,7 +99812,7 @@
     {
      "articulo": "ÚNICO",
      "tipo": "transitorio",
-     "pagina_pdf": 22
+     "pagina_pdf": 25
     }
    ]
   },
@@ -99798,7 +99826,7 @@
     {
      "articulo": "ÚNICO",
      "tipo": "transitorio",
-     "pagina_pdf": 22
+     "pagina_pdf": 25
     }
    ]
   },
@@ -99812,7 +99840,7 @@
     {
      "articulo": "SEXTO",
      "tipo": "transitorio",
-     "pagina_pdf": 25
+     "pagina_pdf": 28
     }
    ]
   },
@@ -99826,7 +99854,7 @@
     {
      "articulo": "ÚNICO",
      "tipo": "transitorio",
-     "pagina_pdf": 22
+     "pagina_pdf": 25
     }
    ]
   },
@@ -99840,7 +99868,7 @@
     {
      "articulo": "QUINCUAGÉSIMO",
      "tipo": "transitorio",
-     "pagina_pdf": 38
+     "pagina_pdf": 41
     }
    ]
   },
@@ -99854,7 +99882,7 @@
     {
      "articulo": "SEXTO",
      "tipo": "transitorio",
-     "pagina_pdf": 25
+     "pagina_pdf": 28
     }
    ]
   },
@@ -99868,7 +99896,7 @@
     {
      "articulo": "ÚNICO",
      "tipo": "transitorio",
-     "pagina_pdf": 22
+     "pagina_pdf": 25
     }
    ]
   },
@@ -99882,7 +99910,7 @@
     {
      "articulo": "ÚNICO",
      "tipo": "transitorio",
-     "pagina_pdf": 22
+     "pagina_pdf": 25
     }
    ]
   },
@@ -99896,7 +99924,7 @@
     {
      "articulo": "ÚNICO",
      "tipo": "transitorio",
-     "pagina_pdf": 22
+     "pagina_pdf": 25
     }
    ]
   },
@@ -99910,7 +99938,7 @@
     {
      "articulo": "ÚNICO",
      "tipo": "transitorio",
-     "pagina_pdf": 22
+     "pagina_pdf": 25
     }
    ]
   },
@@ -99924,7 +99952,7 @@
     {
      "articulo": "ÚNICO",
      "tipo": "transitorio",
-     "pagina_pdf": 22
+     "pagina_pdf": 25
     }
    ]
   },
@@ -114996,7 +115024,7 @@
     {
      "articulo": "CUARTO",
      "tipo": "transitorio",
-     "pagina_pdf": 110
+     "pagina_pdf": 111
     }
    ]
   },
@@ -115010,7 +115038,7 @@
     {
      "articulo": "CUARTO",
      "tipo": "transitorio",
-     "pagina_pdf": 110
+     "pagina_pdf": 111
     }
    ]
   },
@@ -115038,7 +115066,7 @@
     {
      "articulo": "TERCERO",
      "tipo": "transitorio",
-     "pagina_pdf": 112
+     "pagina_pdf": 113
     }
    ]
   },
@@ -115052,7 +115080,7 @@
     {
      "articulo": "SÉPTIMO",
      "tipo": "transitorio",
-     "pagina_pdf": 112
+     "pagina_pdf": 113
     }
    ]
   },
@@ -115066,7 +115094,7 @@
     {
      "articulo": "CUARTO",
      "tipo": "transitorio",
-     "pagina_pdf": 110
+     "pagina_pdf": 111
     }
    ]
   },
@@ -115080,7 +115108,7 @@
     {
      "articulo": "CUARTO",
      "tipo": "transitorio",
-     "pagina_pdf": 110
+     "pagina_pdf": 111
     }
    ]
   },
@@ -115094,7 +115122,7 @@
     {
      "articulo": "CUARTO",
      "tipo": "transitorio",
-     "pagina_pdf": 110
+     "pagina_pdf": 111
     }
    ]
   },
@@ -115150,7 +115178,7 @@
     {
      "articulo": "CUARTO",
      "tipo": "transitorio",
-     "pagina_pdf": 110
+     "pagina_pdf": 111
     }
    ]
   },
@@ -115164,7 +115192,7 @@
     {
      "articulo": "CUARTO",
      "tipo": "transitorio",
-     "pagina_pdf": 110
+     "pagina_pdf": 111
     }
    ]
   },
@@ -115178,7 +115206,7 @@
     {
      "articulo": "CUARTO",
      "tipo": "transitorio",
-     "pagina_pdf": 110
+     "pagina_pdf": 111
     }
    ]
   },
@@ -115192,21 +115220,7 @@
     {
      "articulo": "CUARTO",
      "tipo": "transitorio",
-     "pagina_pdf": 110
-    }
-   ]
-  },
-  {
-   "origen": 155,
-   "origen_nombre": "LEY Federal de Protección a la Propiedad Industrial",
-   "destino": 10,
-   "destino_nombre": "CÓDIGO Penal Federal",
-   "menciones": 1,
-   "articulos": [
-    {
-     "articulo": "SEGUNDO",
-     "tipo": "transitorio",
-     "pagina_pdf": 106
+     "pagina_pdf": 111
     }
    ]
   },
@@ -115220,7 +115234,7 @@
     {
      "articulo": "CUARTO",
      "tipo": "transitorio",
-     "pagina_pdf": 110
+     "pagina_pdf": 111
     }
    ]
   },
@@ -115234,7 +115248,7 @@
     {
      "articulo": "CUARTO",
      "tipo": "transitorio",
-     "pagina_pdf": 110
+     "pagina_pdf": 111
     }
    ]
   },
@@ -115248,7 +115262,7 @@
     {
      "articulo": "CUARTO",
      "tipo": "transitorio",
-     "pagina_pdf": 110
+     "pagina_pdf": 111
     }
    ]
   },
@@ -115262,7 +115276,7 @@
     {
      "articulo": "CUARTO",
      "tipo": "transitorio",
-     "pagina_pdf": 110
+     "pagina_pdf": 111
     }
    ]
   },
@@ -126636,7 +126650,7 @@
     {
      "articulo": "CUARTO",
      "tipo": "transitorio",
-     "pagina_pdf": 45
+     "pagina_pdf": 46
     }
    ]
   },
@@ -126650,7 +126664,7 @@
     {
      "articulo": "CUARTO",
      "tipo": "transitorio",
-     "pagina_pdf": 39
+     "pagina_pdf": 40
     }
    ]
   },
@@ -126678,7 +126692,7 @@
     {
      "articulo": "CUARTO",
      "tipo": "transitorio",
-     "pagina_pdf": 39
+     "pagina_pdf": 40
     }
    ]
   },
