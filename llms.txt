@@ -1,0 +1,15 @@
+# Biblioteca Legislativa (México)
+
+> Legislación mexicana en Markdown con trazabilidad de página, validada e indexada por artículo: Federal (447 ordenamientos), Sinaloa (151), Nayarit (141) y normatividad del IEEN de Nayarit (60). Fuentes oficiales; originales verificables por SHA-256.
+
+Antes de consultar, lee las reglas de lectura del acervo: el texto vigente se resuelve con `<Entidad>/indices/rutas.json` (el enlace `actual/` no se resuelve por HTTP).
+
+## Reglas
+- [Skill de consulta](https://raw.githubusercontent.com/enriquedilo/biblioteca-legislativa/main/skill/biblioteca-legislativa/SKILL.md): cómo leer, citar y qué falta
+- [README](https://raw.githubusercontent.com/enriquedilo/biblioteca-legislativa/main/README.md)
+
+## Índices de rutas por entidad
+- [Federal](https://raw.githubusercontent.com/enriquedilo/biblioteca-legislativa/main/Federal/indices/rutas.json)
+- [Sinaloa](https://raw.githubusercontent.com/enriquedilo/biblioteca-legislativa/main/Sinaloa/indices/rutas.json)
+- [Nayarit](https://raw.githubusercontent.com/enriquedilo/biblioteca-legislativa/main/Nayarit/indices/rutas.json)
+- [IEEN](https://raw.githubusercontent.com/enriquedilo/biblioteca-legislativa/main/IEEN/indices/rutas.json)

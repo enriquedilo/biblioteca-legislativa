@@ -1,15 +1,26 @@
 # Biblioteca Legislativa
 
-Acervo consultable de legislación mexicana —**federal**, de **Sinaloa** y de
-**Nayarit**— descargada de los sitios oficiales, convertida a Markdown con
+Acervo consultable de legislación mexicana —**federal**, de **Sinaloa**, de
+**Nayarit** y la normatividad del **Instituto Estatal Electoral de Nayarit
+(IEEN)**— descargada de los sitios oficiales, convertida a Markdown con
 trazabilidad de página, validada e indexada a nivel de artículo.
 
-| Acervo | Ordenamientos | Artículos de cuerpo | Transitorios | Notas de reforma |
-|---|---:|---:|---:|---:|
-| Federal | 447 | 58,794 | 15,698 | 35,344 |
-| Sinaloa | 151 | 18,911 | 3,036 | 4,733 |
-| Nayarit | 141 | 17,125 | 2,518 | 5,458 |
-| **Total** | **737** | **94,661** | **21,238** | **45,526** |
+> **¿Eres un asistente de IA (Claude, ChatGPT, Codex u otro)?** Antes de
+> consultar, lee completo [`skill/biblioteca-legislativa/SKILL.md`](skill/biblioteca-legislativa/SKILL.md):
+> son las reglas para leer bien este acervo (cómo resolver rutas, citar página,
+> no confundir IEEN con Nayarit y qué ordenamientos no tienen texto). Sin ellas
+> es fácil concluir que una ley «no está» cuando sí está. Personas: la misma
+> skill se puede instalar en su asistente; ver [`skill/LEEME.md`](skill/LEEME.md).
+
+| Acervo | Ordenamientos | Artículos de cuerpo | Transitorios | Secciones | Notas de reforma |
+|---|---:|---:|---:|---:|---:|
+| Federal | 447 | 58,813 | 18,037 | — | 35,403 |
+| Sinaloa | 151 | 18,912 | 3,268 | — | 4,752 |
+| Nayarit | 141 | 17,144 | 2,527 | — | 5,477 |
+| IEEN | 60 | 2,182 | 88 | 264 | 76 |
+| **Total** | **799** | **97,051** | **23,920** | **264** | **45,708** |
+
+Cifras al 8 de diciembre de 2026, tomadas de `<Acervo>/indices/articulado_resumen.json`.
 
 - **Federal**: compilación de leyes federales vigentes de la Cámara de
   Diputados. 447 de los 453 ordenamientos catalogados: la Constitución, 9
@@ -20,6 +31,11 @@ trazabilidad de página, validada e indexada a nivel de artículo.
 - **Nayarit**: 141 ordenamientos del Congreso del Estado (Códigos,
   Constitución, Leyes, Leyes Orgánicas, Marco Jurídico del Congreso y Marco
   Jurídico Municipal). Incluye el ID 78 abrogado para trabajo histórico; el ID 140 contiene la ley sustituta y ambas metadata están relacionadas.
+- **IEEN**: 60 de los 64 documentos de normatividad del Instituto: normatividad
+  electoral (reglamentos y lineamientos, IDs 9 a 51) e interna (estatuto,
+  manuales, procedimientos, protocolos, IDs 101 a 121). Las leyes del Congreso de
+  Nayarit que el Instituto también lista se consultan en el acervo de Nayarit.
+  Convenciones en [`IEEN/LEEME.md`](IEEN/LEEME.md).
 
 ## Lo que no está, y por qué
 
@@ -41,6 +57,12 @@ originales se conservan con su SHA-256 y su URL en
 | 416 | Reglamento de la LGS en Materia de Investigación para la Salud (1987) |
 | 444 | Reglamento de la Ley Federal de Ganadería (1955) |
 | 446 | Reglamento del artículo 5º constitucional (1945) |
+
+**IEEN, 4 documentos.** El 45 (reglas procesales de procedimientos
+sancionadores 2025) y el 104 (manual de operación de la Oficialía de Partes) son
+escaneos sin texto; el 48 (criterios de validez o nulidad del voto) y el 106
+(manual de contabilidad gubernamental) pierden texto normativo en páginas
+interiores. Su URL pública está en `IEEN/catalogo/normatividad.json`.
 
 Un ordenamiento ausente es un hueco visible; uno con el texto alterado es una
 cita falsa esperando a que alguien la use. Por eso se prefirió dejarlos fuera.
@@ -71,7 +93,7 @@ con `<Acervo>/indices/rutas.json`, que trae por ordenamiento el id, el nombre y
 la ruta ya resuelta del texto, la metadata y la validación; o con
 `<Acervo>/ordenamientos/<id>/actual.json`, que declara el hash de la versión
 vigente. Antes de concluir que una ley no está, compruébala en `rutas.json`:
-los únicos seis ordenamientos sin texto son los de la tabla anterior.
+los únicos sin texto son los seis federales y los cuatro del IEEN de la sección anterior.
 
 Los identificadores son de catálogo, propios de cada acervo, y no son números de
 decreto: el ID 70 de Sinaloa, el de Nayarit y el federal son ordenamientos
@@ -108,6 +130,7 @@ deliberadamente (ver `.gitignore`):
       python3 bin/indices.py todo --entidad Federal
       python3 bin/indices.py todo --entidad Sinaloa
       python3 bin/indices.py todo --entidad Nayarit
+      python3 bin/indices.py todo --entidad IEEN
 
 ## Regla de acervo
 
@@ -146,7 +169,7 @@ Tres ordenamientos federales exigen advertencia expresa al citarlos:
 
 `bin/vigilancia.py` revisa cada lunes los tres catálogos oficiales —los dos
 Congresos y la Cámara de Diputados— y compara contra el SHA-256 archivado de
-cada uno de los 736 ordenamientos; el flujo de GitHub Actions
+cada ordenamiento (el IEEN todavía no se vigila); el flujo de GitHub Actions
 (`.github/workflows/vigilancia.yml`) abre un issue cuando detecta cambios y
 deja constancia de la corrida en `vigilancia/ultima_corrida.json`.
 
@@ -164,3 +187,4 @@ fecha o un banner en la portada no son un alta ni una baja de ordenamiento.
 - Federal: [Leyes Federales Vigentes, Cámara de Diputados](https://www.diputados.gob.mx/LeyesBiblio/index.htm)
 - Sinaloa: [Leyes Estatales del Congreso](https://www.congresosinaloa.gob.mx/leyes-estatales/) · [Gaceta](https://gaceta.congresosinaloa.gob.mx/#/leyes)
 - Nayarit: [Legislación Estatal del Congreso](https://congresonayarit.gob.mx/legislacion-estatal/)
+- IEEN: [Normatividad del Instituto Estatal Electoral de Nayarit](https://ieenayarit.org/)
