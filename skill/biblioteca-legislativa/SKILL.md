@@ -1,17 +1,8 @@
 ---
 name: "biblioteca-legislativa"
-description: "Consulta las bibliotecas legislativas del usuario (Sinaloa, Nayarit, Federal y la normatividad del IEEN de Nayarit), en su Mac o desde el repositorio de GitHub cuando la Mac no esté disponible: localiza leyes, reglamentos, lineamientos, artículos, transitorios, aranceles, fórmulas e historial de reformas por artículo, y responde qué ordenamientos regulan una materia, con entidad, fuente, vigencia y fecha."
+description: "Consulta las bibliotecas legislativas (Sinaloa, Nayarit, Federal y la normatividad del IEEN de Nayarit), desde el repositorio público de GitHub o desde un clon local: localiza leyes, reglamentos, lineamientos, artículos, transitorios, aranceles, fórmulas e historial de reformas por artículo, y responde qué ordenamientos regulan una materia, con entidad, fuente, vigencia y fecha."
 ---
-
-<!--
-COPIA PUBLICADA. Generada el 13 de noviembre de 2026 a partir de la skill
-instalada en la cuenta de Claude de su autor. No se edita a mano: cualquier
-cambio se hace en la skill y se vuelve a publicar aquí.
-
-Diferencias respecto de la skill instalada, y solo estas: se sustituyeron las
-rutas absolutas del equipo de su autor por una descripción equivalente. El
-resto del texto es idéntico.
--->
+<!-- COPIA PUBLICADA. Generada con skill/build.sh desde skill/fuente/SKILL.md. No se edita a mano: los cambios se hacen en la fuente y se vuelve a generar. Esta versión no contiene rutas de ningún equipo. -->
 
 # Consultar las bibliotecas legislativas
 
@@ -25,7 +16,7 @@ la carpeta `Biblioteca_Legislativa` del equipo del usuario (su ruta absoluta var
 
 La carpeta compartida puede aparecer montada con otra ruta. Búscala por `Sinaloa/INDICE.md`, `Nayarit/INDICE.md`, `Federal/INDICE.md` o `IEEN/INDICE.md` dentro de la carpeta que el usuario haya autorizado. No busques en tareas ajenas. Este skill no concede permisos ni transporta los documentos.
 
-Los originales PDF y Word de **Sinaloa y Nayarit** están en esa misma carpeta. Los originales **federales** no: viven en una carpeta de trabajo aparte de la conversión federal, en `Federal/ordenamientos/<id>/actual/original.pdf` dentro de ella. Si necesitas cotejar un original federal y esa carpeta no está autorizada, dilo y pídela; no respondas sin él. Los originales del **IEEN** también quedan fuera de Git, pero su PDF es público: `metadata.json` guarda la URL del Instituto y el SHA-256, así que un cotejo se puede hacer descargando de la fuente.
+Los originales PDF y Word **no están en Git** (ni en GitHub). Cada `metadata.json` guarda la URL oficial y el SHA-256 de cada original, así que cualquier cotejo se puede hacer descargando de la fuente y comprobando el hash. Hay además un respaldo histórico de originales como *Release* del repositorio (`originales-2026-12-06`). Si una respuesta exige el original y no puedes obtenerlo, dilo; no respondas sin él.
 
 **2. El repositorio en GitHub**, cuando la Mac no esté conectada o la carpeta no esté autorizada:
 
@@ -138,9 +129,9 @@ Lo que sí se advierte es lo concreto, y solo cuando afecta al texto citado:
 
 - **`estado_vigencia` en `rutas.json`.** Cuando un ordenamiento lo trae, respeta lo que dice. **Nayarit 78, Ley de Justicia Alternativa, está abrogada**: el Congreso la movió a su carpeta de ordenamientos abrogados y la sustituye la **Ley de Mecanismos Alternativos de Solución de Controversias, Nayarit 140**. Si la consulta toca la materia, responde con la 140 y menciona la 78 solo como antecedente, nunca como derecho vigente. Su texto se conserva para trabajo histórico.
 - **La base de búsqueda no sabe nada de vigencia.** La tabla `leyes` de `biblioteca.db` no tiene columna de estado, y `rutas.json` solo expone `estado_vigencia`, que en Federal no existe: `abrogacion_programada`, `vigencia_recuperada` y `vigencia_anual` viven únicamente en `metadata.json`. Un resultado de FTS de la Nayarit 78 abrogada se ve igual que el de una ley vigente. Antes de citar lo que devolvió una consulta transversal, lee la metadata del ordenamiento.
-- **Federal 203 y 281**: sus portadas imprimen la invalidez del decreto que expidió la respectiva ley, pero ese hecho no está en `rutas.json` ni en la base: el preámbulo queda fuera de la fila indexada del primer artículo. Lee la portada del `texto.md` antes de citarlas, y cuida la semejanza de nombre entre la 203 y la 223.
 - **Texto anulado que no se ve.** El acervo guarda texto plano y **el tachado es formato del PDF que no sobrevive a la conversión**. Cuando una compilación tacha lo que una sentencia dejó sin efectos, en el `texto.md` ese pasaje se lee igual que el vigente y la nota que lo explica suele estar al final, sin decir cuál es. Caso conocido: **IEEN 27**, Lineamientos dirigidos a los partidos políticos, página 14, sentencia del Tribunal Estatal Electoral en el recurso TEE-AP-09/2019. Si el `texto.md` o el `validacion.json` mencionan texto tachado, sin efectos, invalidez o sentencia, **adviertelo antes de citar y manda al PDF**, explicando por qué: no es cautela genérica, es que el texto plano no distingue lo anulado de lo vigente.
 - **Ley General del Sistema de Medios de Impugnación en Materia Electoral (ID 223)**: **no está abrogada**. Su `metadata.json` trae `vigencia_recuperada` porque la SCJN invalidó el decreto de 2023 que la abrogaba. Nunca la cites como abrogada.
+- **Federal 203 y 281**: sus portadas imprimen la invalidez del decreto que expidió la respectiva ley, pero ese hecho no está en `rutas.json` ni en la base: el preámbulo queda fuera de la fila indexada del primer artículo. Lee la portada del `texto.md` antes de citarlas, y cuida la semejanza de nombre entre la 203 y la 223.
 - **Código Federal de Procedimientos Civiles (ID 5)**: trae `abrogacion_programada` —abrogado por el decreto que expide el Código Nacional de Procedimientos Civiles y Familiares, con vigencia a más tardar al 1 de abril de 2027—. Adviértelo siempre que lo cites.
 - **Ley de Ingresos federal (ID 60) y LIGIE (ID 78 federal), y en Nayarit la Ley de Ingresos del Estado (ID 141) y el Presupuesto de Egresos del Estado (ID 142)**: `vigencia_anual`. Comprueba el ejercicio antes de citarlas.
 - Un artículo con **declaratoria de invalidez de la SCJN**, o una versión con una incidencia en `validacion.json` que toque el pasaje citado.
