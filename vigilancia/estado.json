@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T19:49:54.905965+00:00",
+ "actualizado": "2026-12-08T03:31:15.461649+00:00",
  "ordenamientos": {
   "Sinaloa/1": {
    "id": 1,
@@ -125,8 +125,7 @@
      "last_modified": "Wed, 02 Dec 2026 00:52:34 GMT",
      "content_length": 1070334
     },
-    "sha256": "d605522386ec8fecc8a3b7efe6cfe519f99294a214fd280ed85920e61e26b625",
-    "bytes": 1070334
+    "sha256": "d605522386ec8fecc8a3b7efe6cfe519f99294a214fd280ed85920e61e26b625"
    },
    "word": {
     "firma": {
@@ -134,8 +133,7 @@
      "last_modified": "Wed, 02 Dec 2026 00:52:34 GMT",
      "content_length": 675840
     },
-    "sha256": "05a633d8aea2928e9bfbee184b3df53403e8f1d4c657097d65c157285d9ffc19",
-    "bytes": 675840
+    "sha256": "05a633d8aea2928e9bfbee184b3df53403e8f1d4c657097d65c157285d9ffc19"
    }
   },
   "Sinaloa/9": {
@@ -148,8 +146,7 @@
      "last_modified": "Wed, 02 Dec 2026 00:50:25 GMT",
      "content_length": 1290730
     },
-    "sha256": "f58590a30910b07938123976e4885fb92017832f750579c8b5972e1e5c8215dc",
-    "bytes": 1290730
+    "sha256": "f58590a30910b07938123976e4885fb92017832f750579c8b5972e1e5c8215dc"
    },
    "word": {
     "firma": {
@@ -157,8 +154,7 @@
      "last_modified": "Wed, 02 Dec 2026 00:50:25 GMT",
      "content_length": 782848
     },
-    "sha256": "30a2b1cbc88c9e52dbdb11353789a6d0e64d15cdf891e4a07680edf15684c537",
-    "bytes": 782848
+    "sha256": "30a2b1cbc88c9e52dbdb11353789a6d0e64d15cdf891e4a07680edf15684c537"
    }
   },
   "Sinaloa/10": {
@@ -470,18 +466,12 @@
    "entidad": "Sinaloa",
    "nombre": "Ley de Cultura Física y Deporte",
    "pdf": {
-    "firma": {
-     "etag": "W/\"5764a-319542814",
-     "last_modified": "Mon, 05 Jan 2026 21:11:34 GMT",
-     "content_length": 357962
-    }
+    "firma": null,
+    "error": "URLError"
    },
    "word": {
-    "firma": {
-     "etag": "W/\"13353-1362042013",
-     "last_modified": "Mon, 05 Jan 2026 21:11:34 GMT",
-     "content_length": 78675
-    }
+    "firma": null,
+    "error": "URLError"
    }
   },
   "Sinaloa/27": {
@@ -489,18 +479,12 @@
    "entidad": "Sinaloa",
    "nombre": "Ley de Desarrollo Forestal Sustentable",
    "pdf": {
-    "firma": {
-     "etag": "W/\"560d4-1936647418",
-     "last_modified": "Wed, 18 Sep 2019 21:09:11 GMT",
-     "content_length": 352468
-    }
+    "firma": null,
+    "error": "URLError"
    },
    "word": {
-    "firma": {
-     "etag": "W/\"11f89-525166611",
-     "last_modified": "Wed, 23 Oct 2019 18:41:44 GMT",
-     "content_length": 73609
-    }
+    "firma": null,
+    "error": "host_inaccesible"
    }
   },
   "Sinaloa/28": {
@@ -2791,17 +2775,21 @@
    "nombre": "Código Penal para el Estado de Nayarit",
    "pdf": {
     "firma": {
-     "etag": "69b9c3a7-1782fb",
-     "last_modified": "Tue, 17 Mar 2026 21:12:07 GMT",
-     "content_length": 1540859
-    }
+     "etag": "6afcf078-18cd44",
+     "last_modified": "Wed, 18 Nov 2026 00:25:28 GMT",
+     "content_length": 1625412
+    },
+    "sha256": "b8374f3c1ee517babf0b1da01c2dd0eb03da3f4ba16f8753833c50a2de0039d9",
+    "bytes": 1625412
    },
    "word": {
     "firma": {
-     "etag": "5e08c-64d3ec757e000",
-     "last_modified": "Tue, 17 Mar 2026 21:11:28 GMT",
-     "content_length": 385164
-    }
+     "etag": "8c127-660820bcf2aed",
+     "last_modified": "Wed, 18 Nov 2026 00:25:20 GMT",
+     "content_length": 573735
+    },
+    "sha256": "e40ee7201a19264abe4139b9f1a4177dccd6cd6250c06a4e11bd828e5308391d",
+    "bytes": 573735
    }
   },
   "Nayarit/5": {
@@ -3399,17 +3387,21 @@
    "nombre": "Ley de Cultura Física y Deporte para el Estado de Nayarit",
    "pdf": {
     "firma": {
-     "etag": "6af79265-da6f3",
-     "last_modified": "Fri, 13 Nov 2026 22:42:45 GMT",
-     "content_length": 894707
-    }
+     "etag": "6afcefed-90161",
+     "last_modified": "Wed, 18 Nov 2026 00:23:09 GMT",
+     "content_length": 590177
+    },
+    "sha256": "24b190376081e3ed8bd2ed052d3a3e77870614ae7bf21781ac02344c3d7d3fee",
+    "bytes": 590177
    },
    "word": {
     "firma": {
-     "etag": "696fd411-a8600",
-     "last_modified": "Tue, 20 Jan 2026 19:14:25 GMT",
-     "content_length": 689664
-    }
+     "etag": "7fd30-66082039a3070",
+     "last_modified": "Wed, 18 Nov 2026 00:23:02 GMT",
+     "content_length": 523568
+    },
+    "sha256": "a9d1414d97160dac83b2fbc8a3ea9ef5b949a220c90eec887bfa82475a8f70ec",
+    "bytes": 523568
    }
   },
   "Nayarit/37": {
@@ -5567,8 +5559,7 @@
      "last_modified": "Wed, 25 Nov 2026 00:24:23 GMT",
      "content_length": 2816341
     },
-    "sha256": "5ac5887ce9eb08e502214e4f61aba614b40bf184607449e859d58c896b229025",
-    "bytes": 2816341
+    "sha256": "5ac5887ce9eb08e502214e4f61aba614b40bf184607449e859d58c896b229025"
    },
    "word": {
     "firma": {
@@ -5576,8 +5567,7 @@
      "last_modified": "Wed, 25 Nov 2026 00:23:58 GMT",
      "content_length": 1496064
     },
-    "sha256": "346be4c7828732e5ab3ca2dea26c7a05850e19e9b861305d1fc6331bfb1efcff",
-    "bytes": 1496064
+    "sha256": "346be4c7828732e5ab3ca2dea26c7a05850e19e9b861305d1fc6331bfb1efcff"
    }
   },
   "Federal/11": {
@@ -7551,8 +7541,7 @@
      "last_modified": "Tue, 01 Dec 2026 20:40:01 GMT",
      "content_length": 3352912
     },
-    "sha256": "dc210b58a6d6b1f326a66127f16d5e64b68e3f9ab4ea91ca3161165a0e5a1944",
-    "bytes": 3352912
+    "sha256": "dc210b58a6d6b1f326a66127f16d5e64b68e3f9ab4ea91ca3161165a0e5a1944"
    },
    "word": {
     "firma": {
@@ -7560,8 +7549,7 @@
      "last_modified": "Tue, 01 Dec 2026 20:03:59 GMT",
      "content_length": 2452992
     },
-    "sha256": "26e0d5a32b97ba02e6d6cfd31cff20483f05545c016b03e25af6a39dcdb0c024",
-    "bytes": 2452992
+    "sha256": "26e0d5a32b97ba02e6d6cfd31cff20483f05545c016b03e25af6a39dcdb0c024"
    }
   },
   "Federal/115": {
@@ -8125,8 +8113,7 @@
      "last_modified": "Thu, 03 Dec 2026 03:20:54 GMT",
      "content_length": 5184473
     },
-    "sha256": "62ca5a1ad36c23db33d855a1c99cc012fb33c726c37531100441e7681373a2ea",
-    "bytes": 5184473
+    "sha256": "62ca5a1ad36c23db33d855a1c99cc012fb33c726c37531100441e7681373a2ea"
    },
    "word": {
     "firma": {
@@ -8134,8 +8121,7 @@
      "last_modified": "Thu, 03 Dec 2026 03:20:13 GMT",
      "content_length": 3191808
     },
-    "sha256": "abb00174a6a156ae6aa5ce65307c4c8332eec47b2c41579291087f4910ef6b58",
-    "bytes": 3191808
+    "sha256": "abb00174a6a156ae6aa5ce65307c4c8332eec47b2c41579291087f4910ef6b58"
    }
   },
   "Federal/145": {
@@ -14278,7 +14264,7 @@
     "https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/ordenamientos_abrogados/tribunal_de_justicia_administrativa_de_nayarit_ley_organica_del_abrogada.docx",
     "https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/ordenamientos_abrogados/tribunal_de_justicia_administrativa_de_nayarit_ley_organica_del_abrogada.pdf"
    ],
-   "cobertura": 0.986
+   "cobertura": 1.0
   },
   "Federal": {
    "sha256_enlaces": "20f9e55ae558d9d8c85ff2d85c2875e6fc09b8e9632fb9d37ccaf06cb91a727a",
