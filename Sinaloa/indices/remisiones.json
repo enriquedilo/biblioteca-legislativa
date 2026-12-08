@@ -1,6 +1,6 @@
 {
- "generado": "2026-11-17T00:26:04.550825+00:00",
- "aristas": 774,
+ "generado": "2026-12-08T16:16:32.117487+00:00",
+ "aristas": 773,
  "nota": "Mencion nominal de un ordenamiento de la biblioteca dentro del texto de otro. Es deteccion lexica: no distingue remision normativa de cita incidental.",
  "remisiones": [
   {
@@ -1360,7 +1360,7 @@
     {
      "articulo": "TERCERO",
      "tipo": "transitorio",
-     "pagina_pdf": 66
+     "pagina_pdf": 67
     },
     {
      "articulo": "SEXTO",
@@ -2356,7 +2356,7 @@
      "pagina_pdf": 41
     },
     {
-     "articulo": "67 BIS",
+     "articulo": "67 BIS I",
      "tipo": "cuerpo",
      "pagina_pdf": 42
     }
@@ -3627,7 +3627,7 @@
    "origen": 6,
    "origen_nombre": "Código Fiscal Municipal",
    "destino": 42,
-   "destino_nombre": "Ley de Gobierno Municipal del Estado de Sinaloa",
+   "destino_nombre": "Ley de Gobierno Municipal",
    "menciones": 4,
    "articulos": [
     {
@@ -7194,7 +7194,7 @@
    "origen": 76,
    "origen_nombre": "Ley de Residuos",
    "destino": 42,
-   "destino_nombre": "Ley de Gobierno Municipal del Estado de Sinaloa",
+   "destino_nombre": "Ley de Gobierno Municipal",
    "menciones": 2,
    "articulos": [
     {
@@ -8887,20 +8887,6 @@
   {
    "origen": 10,
    "origen_nombre": "Ley Ambiental para el Desarrollo Sustentable",
-   "destino": 42,
-   "destino_nombre": "Ley de Gobierno Municipal del Estado de Sinaloa",
-   "menciones": 1,
-   "articulos": [
-    {
-     "articulo": "14",
-     "tipo": "cuerpo",
-     "pagina_pdf": 18
-    }
-   ]
-  },
-  {
-   "origen": 10,
-   "origen_nombre": "Ley Ambiental para el Desarrollo Sustentable",
    "destino": 9,
    "destino_nombre": "Constitución Política del Estado de Sinaloa",
    "menciones": 1,
@@ -8923,6 +8909,20 @@
      "articulo": "10",
      "tipo": "cuerpo",
      "pagina_pdf": 13
+    }
+   ]
+  },
+  {
+   "origen": 10,
+   "origen_nombre": "Ley Ambiental para el Desarrollo Sustentable",
+   "destino": 42,
+   "destino_nombre": "Ley de Gobierno Municipal",
+   "menciones": 1,
+   "articulos": [
+    {
+     "articulo": "14",
+     "tipo": "cuerpo",
+     "pagina_pdf": 18
     }
    ]
   },
@@ -10154,7 +10154,7 @@
     {
      "articulo": "TERCERO",
      "tipo": "transitorio",
-     "pagina_pdf": 65
+     "pagina_pdf": 66
     }
    ]
   },
@@ -10182,7 +10182,7 @@
     {
      "articulo": "TERCERO",
      "tipo": "transitorio",
-     "pagina_pdf": 65
+     "pagina_pdf": 66
     }
    ]
   },
@@ -10196,21 +10196,7 @@
     {
      "articulo": "TERCERO",
      "tipo": "transitorio",
-     "pagina_pdf": 65
-    }
-   ]
-  },
-  {
-   "origen": 42,
-   "origen_nombre": "Ley de Gobierno Municipal",
-   "destino": 4,
-   "destino_nombre": "Código Familiar",
-   "menciones": 1,
-   "articulos": [
-    {
-     "articulo": "17",
-     "tipo": "cuerpo",
-     "pagina_pdf": 4
+     "pagina_pdf": 66
     }
    ]
   },
@@ -10224,7 +10210,7 @@
     {
      "articulo": "TERCERO",
      "tipo": "transitorio",
-     "pagina_pdf": 65
+     "pagina_pdf": 66
     }
    ]
   },
@@ -11995,20 +11981,6 @@
   {
    "origen": 77,
    "origen_nombre": "Ley de Responsabilidades Administrativas",
-   "destino": 42,
-   "destino_nombre": "Ley de Gobierno Municipal del Estado de Sinaloa",
-   "menciones": 1,
-   "articulos": [
-    {
-     "articulo": "3",
-     "tipo": "cuerpo",
-     "pagina_pdf": 1
-    }
-   ]
-  },
-  {
-   "origen": 77,
-   "origen_nombre": "Ley de Responsabilidades Administrativas",
    "destino": 93,
    "destino_nombre": "Ley Orgánica de la Administración Pública",
    "menciones": 1,
@@ -12045,6 +12017,20 @@
      "articulo": "118",
      "tipo": "cuerpo",
      "pagina_pdf": 37
+    }
+   ]
+  },
+  {
+   "origen": 77,
+   "origen_nombre": "Ley de Responsabilidades Administrativas",
+   "destino": 42,
+   "destino_nombre": "Ley de Gobierno Municipal",
+   "menciones": 1,
+   "articulos": [
+    {
+     "articulo": "3",
+     "tipo": "cuerpo",
+     "pagina_pdf": 1
     }
    ]
   },
