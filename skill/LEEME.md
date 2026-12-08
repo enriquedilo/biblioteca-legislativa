@@ -1,32 +1,47 @@
-# Skill de consulta — para compartir
+# Skill de consulta
 
 `biblioteca-legislativa/SKILL.md` contiene las reglas de consulta de este
-acervo, listas para usarse en un asistente que soporte skills.
+acervo —Sinaloa, Nayarit, Federal e IEEN—, listas para usarse en cualquier
+asistente que soporte skills (Claude, ChatGPT/Codex u otro).
 
-Está escrito para **cualquier persona**: usa únicamente el repositorio público,
-no depende de la computadora de nadie y no contiene rutas locales. Quien lo
-instale puede consultar la biblioteca desde donde sea.
+## Para usar la biblioteca
 
-## Cómo usarlo
+Basta con dos cosas:
 
-Copia el contenido de `biblioteca-legislativa/SKILL.md` y guárdalo como skill en
-tu asistente. El nombre y la descripción salen del propio archivo.
+1. Un asistente que pueda leer GitHub (el repositorio es público).
+2. Esta skill: descarga `biblioteca-legislativa/SKILL.md` y guárdala como skill
+   en tu asistente. El nombre y la descripción salen del propio archivo.
+
+Conectar el repositorio sin la skill no basta: la skill explica cómo resolver
+las rutas (`rutas.json`), cómo citar página, y las trampas del acervo (IEEN no
+es Nayarit, entradas que no son artículos, ordenamientos sin texto).
+
+La skill **no** necesita actualizarse cuando se reforma una ley: lee la versión
+vigente directamente del repositorio. Solo cambia cuando cambia la estructura
+del acervo.
 
 ## Qué esperar
 
-Funciona para localizar disposiciones, investigar qué ordenamientos regulan una
-materia y comparar entre los tres acervos —federal, Sinaloa y Nayarit—, siempre
-con cita de acervo, artículo y página.
+Localiza disposiciones, investiga qué ordenamientos regulan una materia y
+compara entre acervos, siempre con cita de acervo, artículo y página.
 
 No incluye los PDF y Word originales: quedaron fuera del repositorio para
-mantenerlo ligero. Si una conclusión exige cotejar contra el original, el skill
-está instruido para decirlo en vez de responder sin él. Cada `metadata.json`
-conserva el SHA-256 y la URL de origen, así que cualquiera puede descargar el
-archivo del Congreso y verificar que corresponde.
-
-Seis reglamentos federales antiguos no tienen texto en el acervo: son PDF
-escaneados cuya conversión no superó el control de conservación. El skill está
-instruido para decirlo en vez de responder por ellos.
+mantenerlo ligero. Cada `metadata.json` conserva el SHA-256 y la URL de origen,
+así que cualquiera puede descargar el archivo oficial y verificarlo. Seis
+reglamentos federales antiguos y cuatro documentos del IEEN no tienen texto
+(escaneos o conversiones que no superaron el control de conservación); la skill
+lo dice en vez de responder por ellos.
 
 El acervo refleja la compilación oficial a la fecha de descarga que registra
 cada `metadata.json`, no el estado del día.
+
+## Mantenimiento de la skill (fuente única)
+
+- La **única** que se edita es `fuente/SKILL.md` (lleva marcadores `{{...}}`).
+- `./skill/build.sh` genera:
+  - `biblioteca-legislativa/SKILL.md`, la copia pública (se versiona);
+  - `dist/biblioteca-legislativa-claude.zip`, con rutas de la Mac, para subirla
+    en claude.ai → Ajustes → Skills (reemplaza la anterior);
+  - la copia de Codex, instalada en `~/.codex/skills/biblioteca-legislativa-local/`.
+- Las rutas locales salen de la ubicación del repo; no se versiona ninguna.
+- `build.sh` avisa si las cifras de la skill ya no coinciden con `rutas.json`.
