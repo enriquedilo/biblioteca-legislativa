@@ -43,6 +43,5 @@ cada `metadata.json`, no el estado del día.
   - `dist/biblioteca-legislativa-claude.zip`, con rutas de la Mac, para subirla
     en claude.ai → Ajustes → Skills (reemplaza la anterior);
   - la copia de Codex, instalada en `~/.codex/skills/biblioteca-legislativa-local/`.
-- Las rutas locales salen de la ubicación del repo y de `skill/local.env`
-  (`FED_WORK=<carpeta de trabajo federal>`), que Git ignora.
+- Las rutas locales salen de la ubicación del repo; no se versiona ninguna.
 - `build.sh` avisa si las cifras de la skill ya no coinciden con `rutas.json`.

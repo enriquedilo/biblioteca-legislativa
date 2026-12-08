@@ -153,7 +153,7 @@ Identifica la página con el comentario `<!-- PAGINA_PDF: n -->` inmediatamente 
 
 Las compilaciones traen erratas de imprenta que el acervo conserva tal cual: «Artículos 135» en plural (LFDA, ID 169), «Artículo. 88» con punto (Reglamento de la Ley Aduanera, ID 317), «. Artículo 40» con punto suelto (Reglamento de la LF de Cinematografía, ID 377), «P.O. 3 DE SDEPTIEMBRE DE 2026» en la Constitución de Nayarit. No las corrijas en la cita literal; si el usuario las va a reproducir en un documento formal, señálalas.
 
-Consulta `original.pdf` o el Word cuando la validación advierta una omisión o el texto sea dudoso; recuerda que esos archivos solo están en la Mac, salvo los del IEEN, que se pueden volver a descargar de la URL que guarda su `metadata.json`. Las correcciones documentadas del Markdown pueden diferir deliberadamente de la compilación original: revisa sus referencias antes de revertirlas o descartarlas.
+Consulta `original.pdf` o el Word cuando la validación advierta una omisión o el texto sea dudoso; recuerda que esos archivos están en la Mac, junto al texto de cada versión, y no en el repositorio; desde GitHub se pueden volver a descargar de la URL que guarda cada `metadata.json` y verificar con su SHA-256. Las correcciones documentadas del Markdown pueden diferir deliberadamente de la compilación original: revisa sus referencias antes de revertirlas o descartarlas.
 
 ## Historial de reformas
 

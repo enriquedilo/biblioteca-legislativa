@@ -7,8 +7,8 @@ Salidas:
   claude   -> skill/dist/claude/biblioteca-legislativa/  + .zip para subir en claude.ai
   codex    -> ~/.codex/skills/biblioteca-legislativa-local/SKILL.md (se instala directo)
 
-Las rutas de la Mac no se versionan: salen de la ubicación del propio repo y
-de skill/local.env (ignorado por Git), con FED_WORK=<carpeta de trabajo federal>.
+Las rutas de la Mac no se versionan: salen de la ubicación del propio repo
+(o de BIBLIOTECA_RAIZ).
 """
 import json, os, re, sys, zipfile
 from pathlib import Path
@@ -38,14 +38,7 @@ PUBLICA = {
 }
 
 def local(nombre, quien):
-    env = {}
-    f = SK / 'local.env'
-    if f.exists():
-        for l in f.read_text().splitlines():
-            if '=' in l and not l.strip().startswith('#'):
-                k, v = l.split('=', 1); env[k.strip()] = v.strip().strip('"')
     raiz = os.environ.get('BIBLIOTECA_RAIZ', str(ROOT))
-    fed = env.get('FED_WORK')
     tramo = raiz.split('/Codex/', 1)[1] if '/Codex/' in raiz else None
     d = dict(PUBLICA)
     d.update({
@@ -57,19 +50,13 @@ def local(nombre, quien):
                                '`Federal/INDICE.md` o `IEEN/INDICE.md` dentro de la carpeta que el usuario haya autorizado'
                                + ('; si compartió `Codex`, utiliza el tramo `%s`' % tramo if tramo else '')
                                + '. No busques en tareas ajenas. Este skill no concede permisos ni transporta los documentos.'),
-        'ORIGINALES': ('Los originales PDF y Word de **Sinaloa y Nayarit** están en esa misma carpeta, dentro de cada versión. **Federales**: '
-                       'las versiones convertidas desde diciembre de 2026 también tienen su original en la carpeta de la versión, en esta '
-                       'biblioteca; las anteriores lo tienen en la carpeta de trabajo de la conversión federal'
-                       + (', `%s/Federal/ordenamientos/<id>/versiones/<hash>/original.pdf`' % fed if fed else '')
-                       + '. Toma siempre el `<hash>` del `actual.json` de esta biblioteca (no el `actual/` de la carpeta de trabajo, que puede '
-                       'apuntar a una versión anterior) y busca primero aquí. Si necesitas un original y la carpeta no está autorizada, dilo y '
-                       'pídela; no respondas sin él. Los originales del **IEEN** también quedan fuera de Git, pero su PDF es público: '
-                       '`metadata.json` guarda la URL del Instituto y el SHA-256, así que un cotejo se puede hacer descargando de la fuente. '
-                       'Respaldo general: `~/Documents/Respaldo_Biblioteca_Originales/` y el Release `originales-2026-12-06` del repositorio.'),
+        'ORIGINALES': ('Los originales PDF y Word de **las cuatro entidades** están en esa misma carpeta, junto al texto: '
+                       '`<Entidad>/ordenamientos/<id>/actual/original.pdf` (y `original.doc`, `.docx` o `.rtf`). No están en Git: si '
+                       'consultas desde el repositorio, cada `metadata.json` guarda la URL oficial y el SHA-256 para descargarlo y '
+                       'verificarlo. Si necesitas un original y no puedes obtenerlo, dilo; no respondas sin él. Respaldo: '
+                       '`~/Documents/Respaldo_Biblioteca_Originales/` y el Release `originales-2026-12-06` del repositorio.'),
         'HERRAMIENTAS': 'Las herramientas de mantenimiento están en `bin/`. En la Mac hay además `pruebas/PRUEBA_01`: no es la biblioteca.',
     })
-    if not fed:
-        print('aviso: skill/local.env sin FED_WORK; la copia local no nombra la carpeta de trabajo federal', file=sys.stderr)
     return d
 
 def render(v):
