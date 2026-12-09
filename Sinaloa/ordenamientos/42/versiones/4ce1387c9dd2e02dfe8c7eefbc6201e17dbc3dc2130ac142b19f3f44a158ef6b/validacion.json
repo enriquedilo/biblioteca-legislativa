@@ -299,5 +299,40 @@
       "motivo": "El conversor de Sinaloa (bin/biblioteca.py) no genera ultima_reforma estructurada, decreto_numero, po_publicacion, reformas ni abroga; la versión anterior sí los tenía (pase de metadatos aparte). ultima_reforma queda como texto impreso.",
       "version_anterior": "3d93c0dac7666ff9d6f9fb9798ddc605c818f5c0f972cf66eb7dda41ca5f83c0"
     }
-  ]
+  ],
+  "metadatos_normativos": {
+    "estado": "completo",
+    "incidencias": [],
+    "evidencia": {
+      "decreto_numero": {
+        "pagina": 1,
+        "texto": "DECRETO NÚMERO: 716"
+      },
+      "po_publicacion": {
+        "pagina": 1,
+        "texto": "Publicada en el P.O. No. 142 de 26 de noviembre de 2001"
+      },
+      "ultima_reforma": {
+        "pagina": 1,
+        "texto": "Última reforma publicada en el P.O. No. 143, del 30 de noviembre de 2026."
+      },
+      "abroga": [
+        {
+          "pagina": null,
+          "texto": "Se abroga la Ley Orgánica Municipal del Estado de Sinaloa expedida por el Congreso del Estado mediante Decreto de fecha 23 de mayo de 1984, publicada en el Periódico Oficial \"El Estado de Sinaloa\" número 63 Bis de fecha 25 de mayo de 1984, así como sus reformas y adiciones publicadas en ese mismo medio."
+        }
+      ]
+    },
+    "extractor": "bin/sinaloa_metadatos.py",
+    "heredado_de_version_anterior": {
+      "version": "3d93c0dac7666ff9d6f9fb9798ddc605c818f5c0f972cf66eb7dda41ca5f83c0",
+      "campos": [
+        "decreto_numero",
+        "po_publicacion",
+        "abroga"
+      ],
+      "criterio": "Campos que no cambian con una reforma, tomados de la versión cotejada anterior tras comprobar que siguen impresos."
+    },
+    "fecha_extraccion": "2026-12-09T21:00:13.542146+00:00"
+  }
 }
