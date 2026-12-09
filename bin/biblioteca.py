@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Biblioteca local: originales inmutables y conversiones auditables."""
+import sys; sys.path.insert(0, __import__("os").path.dirname(__import__("os").path.abspath(__file__)))
 import argparse, datetime, hashlib, io, json, re, subprocess, tempfile, urllib.request, zipfile, os
 from pathlib import Path
 from xml.etree import ElementTree as ET
@@ -45,6 +46,13 @@ def convert(text):
             block=('### '+m[1]+'\n\n'+m[2]) if m else '## '+block
         lines.append(block)
     return '\n\n'.join(lines)+'\n'
+def promover(folder, version, nombre, status):
+    """Apunta actual.json y el enlace `actual` a la versión nueva (PENDIENTES 7.6)."""
+    savejson(folder/'actual.json',{'version':version,'nombre':nombre,'validacion':status,'conversor':3})
+    link=folder/'actual'; temp=folder/'actual.tmp'
+    if temp.is_symlink() or temp.exists(): temp.unlink()
+    temp.symlink_to('versiones/'+version, target_is_directory=True); os.replace(temp,link)
+    assert os.readlink(link)=='versiones/'+version
 def run(ids, catalog=None):
     now=datetime.datetime.now(datetime.timezone.utc).isoformat()
     fresh=catalog is None
@@ -94,12 +102,19 @@ def run(ids, catalog=None):
             validation={'texto_conservado':preserved,'paginas_pdf':len(pages),'paginas_sin_texto':[i+1 for i,p in enumerate(pages) if len(p.strip())<20], 'articulos_word':a,'articulos_pdf':b,'solo_pdf':missing,'solo_word':extra,'transitorios_word':len(re.findall(r'(?i)transitorios?',wordtext)), 'transitorios_pdf':len(re.findall(r'(?i)transitorios?',pdftext)), 'alcance':'Control mecánico; requiere cotejo visual y no certifica vigencia jurídica.'}
             status='pendiente de cotejo visual' if preserved and not missing and not extra else 'requiere revisión'
             evidence=[line.strip() for line in text[:12000].splitlines() if re.search(r'(?i)(última reforma|últimas reformas|texto vigente|publicado en)',line)]
-            reform=re.search(r'(?i)última reforma[^\n]*(?:\n[^\n]+)?',text[:2000])
-            meta={'id':row['id'],'nombre_catalogo':row['ley'],'nombre_oficial':None,'nombre_oficial_pendiente_de_cotejo':True,'fuente':BASE+'/#/leyes','urls':urls,'fecha_descarga':now,'fecha_catalogo_sin_interpretar':row.get('fecha'),'ultima_reforma':reform[0].strip() if reform else None,'evidencia_encabezado':evidence,'hash_sha256':hashes,'version':version,'origen_markdown':'PDF; conserva numeración impresa, notas y páginas','estatus':'Incluido en catálogo de Leyes Estatales; vigencia jurídica no verificada','validacion':status}
-            (dest/'texto.md').write_text('# '+row['ley']+'\n\n> Transcripción del original del Congreso. Consulta metadata.json y validacion.json.\n\n'+md,encoding='utf-8')
+            from sinaloa_metadatos import para_version_nueva
+            previa=None
+            if current.exists():
+                pm=folder/'versiones'/json.loads(current.read_text())['version']/'metadata.json'
+                if pm.exists(): previa=json.loads(pm.read_text())
+            campos,normativos=para_version_nueva(pdftext,row['ley'],previa)
+            validation['metadatos_normativos']=dict(normativos,fecha_extraccion=now)
+            meta={'id':row['id'],'nombre_catalogo':row['ley'],'fuente':BASE+'/#/leyes','urls':urls,'fecha_descarga':now,'fecha_catalogo_sin_interpretar':row.get('fecha'),'evidencia_encabezado':evidence,'hash_sha256':hashes,'version':version,'origen_markdown':'PDF; conserva numeración impresa, notas y páginas','estatus':'Incluido en catálogo de Leyes Estatales; vigencia jurídica no verificada','validacion':status,'fecha_revision_conversion':now,'conversor':'bin/biblioteca.py v3 (metadatos: bin/sinaloa_metadatos.py)'}
+            meta.update(campos)
+            (dest/'texto.md').write_text('# '+(campos['nombre_oficial'] or row['ley'])+'\n\n> Transcripción del original del Congreso. Consulta metadata.json y validacion.json.\n\n'+md,encoding='utf-8')
             savejson(dest/'metadata.json',meta); savejson(dest/'validacion.json',validation)
             if not preserved: raise ValueError('La conversión alteró texto; versión no promovida')
-            savejson(current,{'version':version,'nombre':row['ley'],'validacion':status,'conversor':2})
+            promover(folder,version,campos['nombre_oficial'] or row['ley'],status)
             results.append({'id':row['id'],'resultado':status,'paginas':len(pages),'articulos_word':len(a),'articulos_pdf':len(b),'solo_pdf':missing,'solo_word':extra})
         except Exception as e:
             results.append({'id':row['id'],'resultado':'ERROR','detalle':str(e)})

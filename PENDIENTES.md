@@ -400,7 +400,7 @@ blanco. `.gitignore` repite `original.rtf` y `original.txt`.
 **Generar los conteos desde los índices en vez de escribirlos a mano**, y
 separar la información vigente de los reportes históricos.
 
-### 7.6 El conversor de Sinaloa no actualiza el enlace `actual` `[16-nov-2026]`
+### 7.6 El conversor de Sinaloa no actualiza el enlace `actual` `[16-nov-2026]` — RESUELTO 9-dic-2026 (`promover()` en `bin/biblioteca.py`; metadatos con `bin/sinaloa_metadatos.py`)
 
 `bin/biblioteca.py` escribe `actual.json` y la carpeta de la versión, pero no
 toca el enlace simbólico `actual`. Al reconvertir Sinaloa 66 el 16 de noviembre,
