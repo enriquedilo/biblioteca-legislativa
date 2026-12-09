@@ -2,14 +2,14 @@
  "id": 114,
  "nombre": "LEY del Impuesto sobre la Renta",
  "nombre_oficial": "LEY DEL IMPUESTO SOBRE LA RENTA",
- "version": "b538053e638d6f84161b025485b37b210173e9de4d616caac1ae6ff99a911c8b",
+ "version": "bee0796d71547a2660e164060624a08693ed411be9c837839bdccfcba9c00991",
  "ruta_texto": "Federal/ordenamientos/114/actual/texto.md",
- "generado": "2026-12-07T19:53:28.455672+00:00",
+ "generado": "2026-12-08T16:13:06.260002+00:00",
  "conteo": {
-  "cuerpo": 236,
-  "transitorios": 33,
+  "cuerpo": 242,
+  "transitorios": 37,
   "secciones": 0,
-  "notas_de_reforma": 237
+  "notas_de_reforma": 277
  },
  "articulos": [
   {
@@ -408,26 +408,45 @@
    "tipo": "cuerpo",
    "pagina_pdf": 28,
    "linea_inicio": 759,
-   "linea_fin": 832,
-   "caracteres": 13403,
-   "reformas": []
+   "linea_fin": 834,
+   "caracteres": 13968,
+   "reformas": [
+    {
+     "tipo": "adicion",
+     "ambito": "parrafo",
+     "decreto": null,
+     "po_numero": null,
+     "fecha": "2026-11-13",
+     "diario": "DOF",
+     "nota": "Párrafo adicionado DOF 13-11-2026"
+    },
+    {
+     "tipo": "reforma",
+     "ambito": "parrafo",
+     "decreto": null,
+     "po_numero": null,
+     "fecha": "2026-11-13",
+     "diario": "DOF",
+     "nota": "Párrafo reformado DOF 13-11-2026"
+    }
+   ]
   },
   {
    "articulo": "23",
    "tipo": "cuerpo",
    "pagina_pdf": 31,
-   "linea_inicio": 833,
-   "linea_fin": 854,
-   "caracteres": 3015,
+   "linea_inicio": 835,
+   "linea_fin": 858,
+   "caracteres": 3016,
    "reformas": []
   },
   {
    "articulo": "24",
    "tipo": "cuerpo",
    "pagina_pdf": 32,
-   "linea_inicio": 855,
-   "linea_fin": 924,
-   "caracteres": 8970,
+   "linea_inicio": 859,
+   "linea_fin": 936,
+   "caracteres": 9153,
    "reformas": [
     {
      "tipo": "reforma",
@@ -470,28 +489,38 @@
   {
    "articulo": "25",
    "tipo": "cuerpo",
-   "pagina_pdf": 34,
-   "linea_inicio": 925,
-   "linea_fin": 956,
-   "caracteres": 2821,
-   "reformas": []
+   "pagina_pdf": 35,
+   "linea_inicio": 937,
+   "linea_fin": 970,
+   "caracteres": 3297,
+   "reformas": [
+    {
+     "tipo": "adicion",
+     "ambito": "parrafo",
+     "decreto": null,
+     "po_numero": null,
+     "fecha": "2026-11-13",
+     "diario": "DOF",
+     "nota": "Párrafo adicionado DOF 13-11-2026"
+    }
+   ]
   },
   {
    "articulo": "26",
    "tipo": "cuerpo",
-   "pagina_pdf": 35,
-   "linea_inicio": 957,
-   "linea_fin": 974,
-   "caracteres": 2980,
+   "pagina_pdf": 36,
+   "linea_inicio": 971,
+   "linea_fin": 982,
+   "caracteres": 2798,
    "reformas": []
   },
   {
    "articulo": "27",
    "tipo": "cuerpo",
    "pagina_pdf": 36,
-   "linea_inicio": 975,
-   "linea_fin": 1176,
-   "caracteres": 29492,
+   "linea_inicio": 983,
+   "linea_fin": 1188,
+   "caracteres": 30065,
    "reformas": [
     {
      "tipo": "derogacion",
@@ -518,7 +547,16 @@
      "po_numero": null,
      "fecha": "2019-12-09",
      "diario": "DOF",
-     "nota": "Párrafo reformado DOF 09-12-2019"
+     "nota": "Párrafo reformado DOF 09-12-2019, 13-11-2026"
+    },
+    {
+     "tipo": "reforma",
+     "ambito": "parrafo",
+     "decreto": null,
+     "po_numero": null,
+     "fecha": "2026-11-13",
+     "diario": "DOF",
+     "nota": "Párrafo reformado DOF 09-12-2019, 13-11-2026"
     },
     {
      "tipo": "adicion",
@@ -582,6 +620,15 @@
      "fecha": "2021-11-12",
      "diario": "DOF",
      "nota": "Párrafo adicionado DOF 12-11-2021"
+    },
+    {
+     "tipo": "adicion",
+     "ambito": "parrafo",
+     "decreto": null,
+     "po_numero": null,
+     "fecha": "2026-11-13",
+     "diario": "DOF",
+     "nota": "Párrafo adicionado DOF 13-11-2026"
     }
    ]
   },
@@ -589,9 +636,9 @@
    "articulo": "28",
    "tipo": "cuerpo",
    "pagina_pdf": 44,
-   "linea_inicio": 1177,
-   "linea_fin": 1422,
-   "caracteres": 39126,
+   "linea_inicio": 1189,
+   "linea_fin": 1446,
+   "caracteres": 39344,
    "reformas": [
     {
      "tipo": "reforma",
@@ -648,6 +695,15 @@
      "nota": "Fracción derogada DOF 09-12-2019"
     },
     {
+     "tipo": "reforma",
+     "ambito": "parrafo",
+     "decreto": null,
+     "po_numero": null,
+     "fecha": "2026-11-13",
+     "diario": "DOF",
+     "nota": "Párrafo reformado DOF 13-11-2026"
+    },
+    {
      "tipo": "adicion",
      "ambito": "fraccion",
      "decreto": null,
@@ -670,9 +726,9 @@
   {
    "articulo": "29",
    "tipo": "cuerpo",
-   "pagina_pdf": 54,
-   "linea_inicio": 1423,
-   "linea_fin": 1450,
+   "pagina_pdf": 55,
+   "linea_inicio": 1447,
+   "linea_fin": 1474,
    "caracteres": 4077,
    "reformas": [
     {
@@ -698,19 +754,19 @@
   {
    "articulo": "30",
    "tipo": "cuerpo",
-   "pagina_pdf": 55,
-   "linea_inicio": 1451,
-   "linea_fin": 1488,
-   "caracteres": 7245,
+   "pagina_pdf": 56,
+   "linea_inicio": 1475,
+   "linea_fin": 1504,
+   "caracteres": 7062,
    "reformas": []
   },
   {
    "articulo": "31",
    "tipo": "cuerpo",
    "pagina_pdf": 57,
-   "linea_inicio": 1489,
-   "linea_fin": 1518,
-   "caracteres": 4668,
+   "linea_inicio": 1505,
+   "linea_fin": 1540,
+   "caracteres": 4850,
    "reformas": [
     {
      "tipo": "reforma",
@@ -726,10 +782,10 @@
   {
    "articulo": "32",
    "tipo": "cuerpo",
-   "pagina_pdf": 58,
-   "linea_inicio": 1519,
-   "linea_fin": 1540,
-   "caracteres": 2634,
+   "pagina_pdf": 59,
+   "linea_inicio": 1541,
+   "linea_fin": 1554,
+   "caracteres": 2451,
    "reformas": [
     {
      "tipo": "adicion",
@@ -755,18 +811,18 @@
    "articulo": "33",
    "tipo": "cuerpo",
    "pagina_pdf": 59,
-   "linea_inicio": 1541,
-   "linea_fin": 1554,
-   "caracteres": 1039,
+   "linea_inicio": 1555,
+   "linea_fin": 1574,
+   "caracteres": 1221,
    "reformas": []
   },
   {
    "articulo": "34",
    "tipo": "cuerpo",
-   "pagina_pdf": 59,
-   "linea_inicio": 1555,
-   "linea_fin": 1636,
-   "caracteres": 5844,
+   "pagina_pdf": 60,
+   "linea_inicio": 1575,
+   "linea_fin": 1658,
+   "caracteres": 5845,
    "reformas": [
     {
      "tipo": "reforma",
@@ -800,9 +856,9 @@
   {
    "articulo": "35",
    "tipo": "cuerpo",
-   "pagina_pdf": 61,
-   "linea_inicio": 1637,
-   "linea_fin": 1676,
+   "pagina_pdf": 62,
+   "linea_inicio": 1659,
+   "linea_fin": 1698,
    "caracteres": 2936,
    "reformas": [
     {
@@ -819,10 +875,10 @@
   {
    "articulo": "36",
    "tipo": "cuerpo",
-   "pagina_pdf": 62,
-   "linea_inicio": 1677,
-   "linea_fin": 1710,
-   "caracteres": 4547,
+   "pagina_pdf": 63,
+   "linea_inicio": 1699,
+   "linea_fin": 1730,
+   "caracteres": 4309,
    "reformas": [
     {
      "tipo": "reforma",
@@ -847,55 +903,55 @@
   {
    "articulo": "37",
    "tipo": "cuerpo",
-   "pagina_pdf": 63,
-   "linea_inicio": 1711,
-   "linea_fin": 1734,
+   "pagina_pdf": 64,
+   "linea_inicio": 1731,
+   "linea_fin": 1754,
    "caracteres": 2604,
    "reformas": []
   },
   {
    "articulo": "38",
    "tipo": "cuerpo",
-   "pagina_pdf": 64,
-   "linea_inicio": 1735,
-   "linea_fin": 1748,
+   "pagina_pdf": 65,
+   "linea_inicio": 1755,
+   "linea_fin": 1768,
    "caracteres": 1152,
    "reformas": []
   },
   {
    "articulo": "39",
    "tipo": "cuerpo",
-   "pagina_pdf": 64,
-   "linea_inicio": 1749,
-   "linea_fin": 1786,
-   "caracteres": 3028,
+   "pagina_pdf": 65,
+   "linea_inicio": 1769,
+   "linea_fin": 1804,
+   "caracteres": 3027,
    "reformas": []
   },
   {
    "articulo": "40",
    "tipo": "cuerpo",
-   "pagina_pdf": 65,
-   "linea_inicio": 1787,
-   "linea_fin": 1796,
-   "caracteres": 655,
+   "pagina_pdf": 66,
+   "linea_inicio": 1805,
+   "linea_fin": 1808,
+   "caracteres": 473,
    "reformas": []
   },
   {
    "articulo": "41",
    "tipo": "cuerpo",
    "pagina_pdf": 66,
-   "linea_inicio": 1797,
-   "linea_fin": 1818,
-   "caracteres": 2161,
+   "linea_inicio": 1809,
+   "linea_fin": 1836,
+   "caracteres": 2343,
    "reformas": []
   },
   {
    "articulo": "42",
    "tipo": "cuerpo",
-   "pagina_pdf": 66,
-   "linea_inicio": 1819,
-   "linea_fin": 1838,
-   "caracteres": 1743,
+   "pagina_pdf": 67,
+   "linea_inicio": 1837,
+   "linea_fin": 1850,
+   "caracteres": 1561,
    "reformas": [
     {
      "tipo": "reforma",
@@ -912,8 +968,8 @@
    "articulo": "43",
    "tipo": "cuerpo",
    "pagina_pdf": 67,
-   "linea_inicio": 1839,
-   "linea_fin": 1846,
+   "linea_inicio": 1851,
+   "linea_fin": 1858,
    "caracteres": 442,
    "reformas": []
   },
@@ -921,17 +977,17 @@
    "articulo": "44",
    "tipo": "cuerpo",
    "pagina_pdf": 67,
-   "linea_inicio": 1847,
-   "linea_fin": 1864,
-   "caracteres": 1669,
+   "linea_inicio": 1859,
+   "linea_fin": 1882,
+   "caracteres": 1851,
    "reformas": []
   },
   {
    "articulo": "45",
    "tipo": "cuerpo",
-   "pagina_pdf": 67,
-   "linea_inicio": 1865,
-   "linea_fin": 1898,
+   "pagina_pdf": 68,
+   "linea_inicio": 1883,
+   "linea_fin": 1916,
    "caracteres": 3832,
    "reformas": [
     {
@@ -948,10 +1004,10 @@
   {
    "articulo": "46",
    "tipo": "cuerpo",
-   "pagina_pdf": 68,
-   "linea_inicio": 1899,
-   "linea_fin": 1926,
-   "caracteres": 2917,
+   "pagina_pdf": 69,
+   "linea_inicio": 1917,
+   "linea_fin": 1942,
+   "caracteres": 2916,
    "reformas": [
     {
      "tipo": "reforma",
@@ -967,37 +1023,37 @@
   {
    "articulo": "47",
    "tipo": "cuerpo",
-   "pagina_pdf": 69,
-   "linea_inicio": 1927,
-   "linea_fin": 1932,
+   "pagina_pdf": 70,
+   "linea_inicio": 1943,
+   "linea_fin": 1948,
    "caracteres": 518,
    "reformas": []
   },
   {
    "articulo": "48",
    "tipo": "cuerpo",
-   "pagina_pdf": 69,
-   "linea_inicio": 1933,
-   "linea_fin": 1952,
-   "caracteres": 1978,
+   "pagina_pdf": 70,
+   "linea_inicio": 1949,
+   "linea_fin": 1962,
+   "caracteres": 1796,
    "reformas": []
   },
   {
    "articulo": "49",
    "tipo": "cuerpo",
    "pagina_pdf": 70,
-   "linea_inicio": 1953,
-   "linea_fin": 1958,
-   "caracteres": 699,
+   "linea_inicio": 1963,
+   "linea_fin": 1976,
+   "caracteres": 882,
    "reformas": []
   },
   {
    "articulo": "50",
    "tipo": "cuerpo",
-   "pagina_pdf": 70,
-   "linea_inicio": 1959,
-   "linea_fin": 1974,
-   "caracteres": 1983,
+   "pagina_pdf": 71,
+   "linea_inicio": 1977,
+   "linea_fin": 1986,
+   "caracteres": 1801,
    "reformas": [
     {
      "tipo": "reforma",
@@ -1023,8 +1079,8 @@
    "articulo": "51",
    "tipo": "cuerpo",
    "pagina_pdf": 71,
-   "linea_inicio": 1975,
-   "linea_fin": 1978,
+   "linea_inicio": 1987,
+   "linea_fin": 1990,
    "caracteres": 647,
    "reformas": []
   },
@@ -1032,27 +1088,27 @@
    "articulo": "52",
    "tipo": "cuerpo",
    "pagina_pdf": 71,
-   "linea_inicio": 1979,
-   "linea_fin": 1990,
-   "caracteres": 768,
+   "linea_inicio": 1991,
+   "linea_fin": 2008,
+   "caracteres": 950,
    "reformas": []
   },
   {
    "articulo": "53",
    "tipo": "cuerpo",
-   "pagina_pdf": 71,
-   "linea_inicio": 1991,
-   "linea_fin": 1994,
+   "pagina_pdf": 72,
+   "linea_inicio": 2009,
+   "linea_fin": 2012,
    "caracteres": 1054,
    "reformas": []
   },
   {
    "articulo": "54",
    "tipo": "cuerpo",
-   "pagina_pdf": 71,
-   "linea_inicio": 1995,
-   "linea_fin": 2048,
-   "caracteres": 5170,
+   "pagina_pdf": 72,
+   "linea_inicio": 2013,
+   "linea_fin": 2060,
+   "caracteres": 4988,
    "reformas": [
     {
      "tipo": "reforma",
@@ -1069,9 +1125,9 @@
    "articulo": "55",
    "tipo": "cuerpo",
    "pagina_pdf": 73,
-   "linea_inicio": 2049,
-   "linea_fin": 2070,
-   "caracteres": 3388,
+   "linea_inicio": 2061,
+   "linea_fin": 2084,
+   "caracteres": 3389,
    "reformas": [
     {
      "tipo": "reforma",
@@ -1097,8 +1153,8 @@
    "articulo": "56",
    "tipo": "cuerpo",
    "pagina_pdf": 74,
-   "linea_inicio": 2071,
-   "linea_fin": 2078,
+   "linea_inicio": 2085,
+   "linea_fin": 2092,
    "caracteres": 1021,
    "reformas": [
     {
@@ -1116,9 +1172,9 @@
    "articulo": "57",
    "tipo": "cuerpo",
    "pagina_pdf": 74,
-   "linea_inicio": 2079,
-   "linea_fin": 2102,
-   "caracteres": 3094,
+   "linea_inicio": 2093,
+   "linea_fin": 2118,
+   "caracteres": 3095,
    "reformas": [
     {
      "tipo": "reforma",
@@ -1144,9 +1200,9 @@
    "articulo": "58",
    "tipo": "cuerpo",
    "pagina_pdf": 75,
-   "linea_inicio": 2103,
-   "linea_fin": 2138,
-   "caracteres": 4452,
+   "linea_inicio": 2119,
+   "linea_fin": 2160,
+   "caracteres": 4676,
    "reformas": [
     {
      "tipo": "reforma",
@@ -1165,26 +1221,55 @@
      "fecha": "2021-11-12",
      "diario": "DOF",
      "nota": "Párrafo adicionado DOF 12-11-2021"
+    },
+    {
+     "tipo": "derogacion",
+     "ambito": "capitulo",
+     "decreto": null,
+     "po_numero": null,
+     "fecha": "2026-11-13",
+     "diario": "DOF",
+     "nota": "CAPÍTULO VI DEL RÉGIMEN OPCIONAL PARA GRUPOS DE SOCIEDADES Derogado Capítulo derogado DOF 13-11-2026"
     }
    ]
   },
   {
    "articulo": "59",
    "tipo": "cuerpo",
-   "pagina_pdf": 76,
-   "linea_inicio": 2139,
-   "linea_fin": 2148,
-   "caracteres": 1074,
-   "reformas": []
+   "pagina_pdf": 77,
+   "linea_inicio": 2161,
+   "linea_fin": 2164,
+   "caracteres": 60,
+   "reformas": [
+    {
+     "tipo": "derogacion",
+     "ambito": "articulo",
+     "decreto": null,
+     "po_numero": null,
+     "fecha": "2026-11-13",
+     "diario": "DOF",
+     "nota": "Artículo derogado DOF 13-11-2026"
+    }
+   ]
   },
   {
    "articulo": "60",
    "tipo": "cuerpo",
-   "pagina_pdf": 76,
-   "linea_inicio": 2149,
+   "pagina_pdf": 77,
+   "linea_inicio": 2165,
    "linea_fin": 2168,
-   "caracteres": 1359,
-   "reformas": []
+   "caracteres": 60,
+   "reformas": [
+    {
+     "tipo": "derogacion",
+     "ambito": "articulo",
+     "decreto": null,
+     "po_numero": null,
+     "fecha": "2026-11-13",
+     "diario": "DOF",
+     "nota": "Artículo derogado DOF 13-11-2026"
+    }
+   ]
   },
   {
    "articulo": "61",
@@ -1192,25 +1277,35 @@
    "pagina_pdf": 77,
    "linea_inicio": 2169,
    "linea_fin": 2172,
-   "caracteres": 475,
-   "reformas": []
+   "caracteres": 60,
+   "reformas": [
+    {
+     "tipo": "derogacion",
+     "ambito": "articulo",
+     "decreto": null,
+     "po_numero": null,
+     "fecha": "2026-11-13",
+     "diario": "DOF",
+     "nota": "Artículo derogado DOF 13-11-2026"
+    }
+   ]
   },
   {
    "articulo": "62",
    "tipo": "cuerpo",
    "pagina_pdf": 77,
    "linea_inicio": 2173,
-   "linea_fin": 2196,
-   "caracteres": 1281,
+   "linea_fin": 2176,
+   "caracteres": 86,
    "reformas": [
     {
      "tipo": "reforma",
-     "ambito": "fraccion",
+     "ambito": "articulo",
      "decreto": null,
      "po_numero": null,
      "fecha": "2015-11-18",
      "diario": "DOF",
-     "nota": "Fracción reformada DOF 18-11-2015"
+     "nota": "Artículo reformado DOF 18-11-2015"
     }
    ]
   },
@@ -1218,89 +1313,179 @@
    "articulo": "63",
    "tipo": "cuerpo",
    "pagina_pdf": 77,
-   "linea_inicio": 2197,
-   "linea_fin": 2216,
-   "caracteres": 1284,
-   "reformas": []
+   "linea_inicio": 2177,
+   "linea_fin": 2180,
+   "caracteres": 60,
+   "reformas": [
+    {
+     "tipo": "derogacion",
+     "ambito": "articulo",
+     "decreto": null,
+     "po_numero": null,
+     "fecha": "2026-11-13",
+     "diario": "DOF",
+     "nota": "Artículo derogado DOF 13-11-2026"
+    }
+   ]
   },
   {
    "articulo": "64",
    "tipo": "cuerpo",
-   "pagina_pdf": 78,
-   "linea_inicio": 2217,
-   "linea_fin": 2260,
-   "caracteres": 4120,
-   "reformas": []
+   "pagina_pdf": 77,
+   "linea_inicio": 2181,
+   "linea_fin": 2184,
+   "caracteres": 60,
+   "reformas": [
+    {
+     "tipo": "derogacion",
+     "ambito": "articulo",
+     "decreto": null,
+     "po_numero": null,
+     "fecha": "2026-11-13",
+     "diario": "DOF",
+     "nota": "Artículo derogado DOF 13-11-2026"
+    }
+   ]
   },
   {
    "articulo": "65",
    "tipo": "cuerpo",
-   "pagina_pdf": 79,
-   "linea_inicio": 2261,
-   "linea_fin": 2286,
-   "caracteres": 2293,
-   "reformas": []
+   "pagina_pdf": 77,
+   "linea_inicio": 2185,
+   "linea_fin": 2188,
+   "caracteres": 60,
+   "reformas": [
+    {
+     "tipo": "derogacion",
+     "ambito": "articulo",
+     "decreto": null,
+     "po_numero": null,
+     "fecha": "2026-11-13",
+     "diario": "DOF",
+     "nota": "Artículo derogado DOF 13-11-2026"
+    }
+   ]
   },
   {
    "articulo": "66",
    "tipo": "cuerpo",
-   "pagina_pdf": 80,
-   "linea_inicio": 2287,
-   "linea_fin": 2302,
-   "caracteres": 2578,
-   "reformas": []
+   "pagina_pdf": 77,
+   "linea_inicio": 2189,
+   "linea_fin": 2192,
+   "caracteres": 60,
+   "reformas": [
+    {
+     "tipo": "derogacion",
+     "ambito": "articulo",
+     "decreto": null,
+     "po_numero": null,
+     "fecha": "2026-11-13",
+     "diario": "DOF",
+     "nota": "Artículo derogado DOF 13-11-2026"
+    }
+   ]
   },
   {
    "articulo": "67",
    "tipo": "cuerpo",
-   "pagina_pdf": 80,
-   "linea_inicio": 2303,
-   "linea_fin": 2308,
-   "caracteres": 600,
-   "reformas": []
+   "pagina_pdf": 77,
+   "linea_inicio": 2193,
+   "linea_fin": 2196,
+   "caracteres": 60,
+   "reformas": [
+    {
+     "tipo": "derogacion",
+     "ambito": "articulo",
+     "decreto": null,
+     "po_numero": null,
+     "fecha": "2026-11-13",
+     "diario": "DOF",
+     "nota": "Artículo derogado DOF 13-11-2026"
+    }
+   ]
   },
   {
    "articulo": "68",
    "tipo": "cuerpo",
-   "pagina_pdf": 80,
-   "linea_inicio": 2309,
-   "linea_fin": 2326,
-   "caracteres": 2036,
-   "reformas": []
+   "pagina_pdf": 77,
+   "linea_inicio": 2197,
+   "linea_fin": 2200,
+   "caracteres": 60,
+   "reformas": [
+    {
+     "tipo": "derogacion",
+     "ambito": "articulo",
+     "decreto": null,
+     "po_numero": null,
+     "fecha": "2026-11-13",
+     "diario": "DOF",
+     "nota": "Artículo derogado DOF 13-11-2026"
+    }
+   ]
   },
   {
    "articulo": "69",
    "tipo": "cuerpo",
-   "pagina_pdf": 81,
-   "linea_inicio": 2327,
-   "linea_fin": 2352,
-   "caracteres": 3383,
-   "reformas": []
+   "pagina_pdf": 77,
+   "linea_inicio": 2201,
+   "linea_fin": 2204,
+   "caracteres": 60,
+   "reformas": [
+    {
+     "tipo": "derogacion",
+     "ambito": "articulo",
+     "decreto": null,
+     "po_numero": null,
+     "fecha": "2026-11-13",
+     "diario": "DOF",
+     "nota": "Artículo derogado DOF 13-11-2026"
+    }
+   ]
   },
   {
    "articulo": "70",
    "tipo": "cuerpo",
-   "pagina_pdf": 82,
-   "linea_inicio": 2353,
-   "linea_fin": 2412,
-   "caracteres": 7546,
-   "reformas": []
+   "pagina_pdf": 77,
+   "linea_inicio": 2205,
+   "linea_fin": 2208,
+   "caracteres": 60,
+   "reformas": [
+    {
+     "tipo": "derogacion",
+     "ambito": "articulo",
+     "decreto": null,
+     "po_numero": null,
+     "fecha": "2026-11-13",
+     "diario": "DOF",
+     "nota": "Artículo derogado DOF 13-11-2026"
+    }
+   ]
   },
   {
    "articulo": "71",
    "tipo": "cuerpo",
-   "pagina_pdf": 84,
-   "linea_inicio": 2413,
-   "linea_fin": 2432,
-   "caracteres": 1615,
-   "reformas": []
+   "pagina_pdf": 77,
+   "linea_inicio": 2209,
+   "linea_fin": 2216,
+   "caracteres": 97,
+   "reformas": [
+    {
+     "tipo": "derogacion",
+     "ambito": "articulo",
+     "decreto": null,
+     "po_numero": null,
+     "fecha": "2026-11-13",
+     "diario": "DOF",
+     "nota": "Artículo derogado DOF 13-11-2026"
+    }
+   ]
   },
   {
    "articulo": "72",
    "tipo": "cuerpo",
-   "pagina_pdf": 84,
-   "linea_inicio": 2433,
-   "linea_fin": 2480,
+   "pagina_pdf": 77,
+   "linea_inicio": 2217,
+   "linea_fin": 2264,
    "caracteres": 7097,
    "reformas": [
     {
@@ -1326,19 +1511,19 @@
   {
    "articulo": "73",
    "tipo": "cuerpo",
-   "pagina_pdf": 86,
-   "linea_inicio": 2481,
-   "linea_fin": 2510,
-   "caracteres": 3610,
+   "pagina_pdf": 79,
+   "linea_inicio": 2265,
+   "linea_fin": 2296,
+   "caracteres": 3611,
    "reformas": []
   },
   {
    "articulo": "74",
    "tipo": "cuerpo",
-   "pagina_pdf": 87,
-   "linea_inicio": 2511,
-   "linea_fin": 2584,
-   "caracteres": 9865,
+   "pagina_pdf": 80,
+   "linea_inicio": 2297,
+   "linea_fin": 2358,
+   "caracteres": 9609,
    "reformas": [
     {
      "tipo": "derogacion",
@@ -1372,10 +1557,10 @@
   {
    "articulo": "74 A",
    "tipo": "cuerpo",
-   "pagina_pdf": 90,
-   "linea_inicio": 2585,
-   "linea_fin": 2588,
-   "caracteres": 91,
+   "pagina_pdf": 82,
+   "linea_inicio": 2359,
+   "linea_fin": 2368,
+   "caracteres": 273,
    "reformas": [
     {
      "tipo": "adicion",
@@ -1391,10 +1576,10 @@
   {
    "articulo": "74 B",
    "tipo": "cuerpo",
-   "pagina_pdf": 90,
-   "linea_inicio": 2589,
-   "linea_fin": 2606,
-   "caracteres": 3423,
+   "pagina_pdf": 83,
+   "linea_inicio": 2369,
+   "linea_fin": 2380,
+   "caracteres": 3241,
    "reformas": [
     {
      "tipo": "adicion",
@@ -1410,18 +1595,18 @@
   {
    "articulo": "75",
    "tipo": "cuerpo",
-   "pagina_pdf": 91,
-   "linea_inicio": 2607,
-   "linea_fin": 2622,
-   "caracteres": 1235,
+   "pagina_pdf": 83,
+   "linea_inicio": 2381,
+   "linea_fin": 2402,
+   "caracteres": 1417,
    "reformas": []
   },
   {
    "articulo": "76",
    "tipo": "cuerpo",
-   "pagina_pdf": 91,
-   "linea_inicio": 2623,
-   "linea_fin": 2740,
+   "pagina_pdf": 84,
+   "linea_inicio": 2403,
+   "linea_fin": 2520,
    "caracteres": 13857,
    "reformas": [
     {
@@ -1465,9 +1650,9 @@
   {
    "articulo": "76 A",
    "tipo": "cuerpo",
-   "pagina_pdf": 95,
-   "linea_inicio": 2741,
-   "linea_fin": 2802,
+   "pagina_pdf": 88,
+   "linea_inicio": 2521,
+   "linea_fin": 2582,
    "caracteres": 6249,
    "reformas": [
     {
@@ -1502,11 +1687,20 @@
   {
    "articulo": "77",
    "tipo": "cuerpo",
-   "pagina_pdf": 97,
-   "linea_inicio": 2803,
-   "linea_fin": 2856,
-   "caracteres": 6750,
+   "pagina_pdf": 90,
+   "linea_inicio": 2583,
+   "linea_fin": 2626,
+   "caracteres": 6859,
    "reformas": [
+    {
+     "tipo": "reforma",
+     "ambito": "fraccion",
+     "decreto": null,
+     "po_numero": null,
+     "fecha": "2026-11-13",
+     "diario": "DOF",
+     "nota": "Fracción reformada DOF 13-11-2026"
+    },
     {
      "tipo": "reforma",
      "ambito": "parrafo",
@@ -1515,16 +1709,25 @@
      "fecha": "2021-11-12",
      "diario": "DOF",
      "nota": "Párrafo con fracciones reformado DOF 12-11-2021"
+    },
+    {
+     "tipo": "reforma",
+     "ambito": "parrafo",
+     "decreto": null,
+     "po_numero": null,
+     "fecha": "2026-11-13",
+     "diario": "DOF",
+     "nota": "Párrafo reformado DOF 13-11-2026"
     }
    ]
   },
   {
    "articulo": "77 A",
    "tipo": "cuerpo",
-   "pagina_pdf": 99,
-   "linea_inicio": 2857,
-   "linea_fin": 2882,
-   "caracteres": 4354,
+   "pagina_pdf": 91,
+   "linea_inicio": 2627,
+   "linea_fin": 2654,
+   "caracteres": 4355,
    "reformas": [
     {
      "tipo": "adicion",
@@ -1540,10 +1743,10 @@
   {
    "articulo": "78",
    "tipo": "cuerpo",
-   "pagina_pdf": 100,
-   "linea_inicio": 2883,
-   "linea_fin": 2962,
-   "caracteres": 14722,
+   "pagina_pdf": 92,
+   "linea_inicio": 2655,
+   "linea_fin": 2742,
+   "caracteres": 15643,
    "reformas": [
     {
      "tipo": "reforma",
@@ -1553,16 +1756,148 @@
      "fecha": "2015-11-18",
      "diario": "DOF",
      "nota": "Párrafo reformado DOF 18-11-2015"
+    },
+    {
+     "tipo": "reforma",
+     "ambito": "parrafo",
+     "decreto": null,
+     "po_numero": null,
+     "fecha": "2026-11-13",
+     "diario": "DOF",
+     "nota": "Párrafo reformado DOF 13-11-2026"
+    },
+    {
+     "tipo": "adicion",
+     "ambito": "capitulo",
+     "decreto": null,
+     "po_numero": null,
+     "fecha": "2026-11-13",
+     "diario": "DOF",
+     "nota": "Capítulo adicionado DOF 13-11-2026"
+    }
+   ]
+  },
+  {
+   "articulo": "78 A",
+   "tipo": "cuerpo",
+   "pagina_pdf": 96,
+   "linea_inicio": 2743,
+   "linea_fin": 2748,
+   "caracteres": 772,
+   "reformas": [
+    {
+     "tipo": "adicion",
+     "ambito": "articulo",
+     "decreto": null,
+     "po_numero": null,
+     "fecha": "2026-11-13",
+     "diario": "DOF",
+     "nota": "Artículo adicionado DOF 13-11-2026"
+    }
+   ]
+  },
+  {
+   "articulo": "78 B",
+   "tipo": "cuerpo",
+   "pagina_pdf": 96,
+   "linea_inicio": 2749,
+   "linea_fin": 2782,
+   "caracteres": 3451,
+   "reformas": [
+    {
+     "tipo": "adicion",
+     "ambito": "articulo",
+     "decreto": null,
+     "po_numero": null,
+     "fecha": "2026-11-13",
+     "diario": "DOF",
+     "nota": "Artículo adicionado DOF 13-11-2026"
+    }
+   ]
+  },
+  {
+   "articulo": "78 C",
+   "tipo": "cuerpo",
+   "pagina_pdf": 97,
+   "linea_inicio": 2783,
+   "linea_fin": 2794,
+   "caracteres": 1155,
+   "reformas": [
+    {
+     "tipo": "adicion",
+     "ambito": "articulo",
+     "decreto": null,
+     "po_numero": null,
+     "fecha": "2026-11-13",
+     "diario": "DOF",
+     "nota": "Artículo adicionado DOF 13-11-2026"
+    }
+   ]
+  },
+  {
+   "articulo": "78 D",
+   "tipo": "cuerpo",
+   "pagina_pdf": 98,
+   "linea_inicio": 2795,
+   "linea_fin": 2798,
+   "caracteres": 894,
+   "reformas": [
+    {
+     "tipo": "adicion",
+     "ambito": "articulo",
+     "decreto": null,
+     "po_numero": null,
+     "fecha": "2026-11-13",
+     "diario": "DOF",
+     "nota": "Artículo adicionado DOF 13-11-2026"
+    }
+   ]
+  },
+  {
+   "articulo": "78 E",
+   "tipo": "cuerpo",
+   "pagina_pdf": 98,
+   "linea_inicio": 2799,
+   "linea_fin": 2834,
+   "caracteres": 3517,
+   "reformas": [
+    {
+     "tipo": "adicion",
+     "ambito": "articulo",
+     "decreto": null,
+     "po_numero": null,
+     "fecha": "2026-11-13",
+     "diario": "DOF",
+     "nota": "Artículo adicionado DOF 13-11-2026"
+    }
+   ]
+  },
+  {
+   "articulo": "78 F",
+   "tipo": "cuerpo",
+   "pagina_pdf": 99,
+   "linea_inicio": 2835,
+   "linea_fin": 2842,
+   "caracteres": 317,
+   "reformas": [
+    {
+     "tipo": "adicion",
+     "ambito": "articulo",
+     "decreto": null,
+     "po_numero": null,
+     "fecha": "2026-11-13",
+     "diario": "DOF",
+     "nota": "Artículo adicionado DOF 13-11-2026"
     }
    ]
   },
   {
    "articulo": "79",
    "tipo": "cuerpo",
-   "pagina_pdf": 103,
-   "linea_inicio": 2963,
-   "linea_fin": 3096,
-   "caracteres": 12056,
+   "pagina_pdf": 99,
+   "linea_inicio": 2843,
+   "linea_fin": 2976,
+   "caracteres": 12055,
    "reformas": [
     {
      "tipo": "reforma",
@@ -1623,10 +1958,10 @@
   {
    "articulo": "80",
    "tipo": "cuerpo",
-   "pagina_pdf": 107,
-   "linea_inicio": 3097,
-   "linea_fin": 3120,
-   "caracteres": 4568,
+   "pagina_pdf": 103,
+   "linea_inicio": 2977,
+   "linea_fin": 3002,
+   "caracteres": 4569,
    "reformas": [
     {
      "tipo": "reforma",
@@ -1660,9 +1995,9 @@
   {
    "articulo": "81",
    "tipo": "cuerpo",
-   "pagina_pdf": 108,
-   "linea_inicio": 3121,
-   "linea_fin": 3126,
+   "pagina_pdf": 104,
+   "linea_inicio": 3003,
+   "linea_fin": 3008,
    "caracteres": 1117,
    "reformas": [
     {
@@ -1679,10 +2014,10 @@
   {
    "articulo": "82",
    "tipo": "cuerpo",
-   "pagina_pdf": 108,
-   "linea_inicio": 3127,
-   "linea_fin": 3210,
-   "caracteres": 10117,
+   "pagina_pdf": 104,
+   "linea_inicio": 3009,
+   "linea_fin": 3090,
+   "caracteres": 10116,
    "reformas": [
     {
      "tipo": "reforma",
@@ -1734,9 +2069,9 @@
   {
    "articulo": "82 BIS",
    "tipo": "cuerpo",
-   "pagina_pdf": 111,
-   "linea_inicio": 3211,
-   "linea_fin": 3216,
+   "pagina_pdf": 107,
+   "linea_inicio": 3091,
+   "linea_fin": 3096,
    "caracteres": 1217,
    "reformas": [
     {
@@ -1753,10 +2088,10 @@
   {
    "articulo": "82 TER",
    "tipo": "cuerpo",
-   "pagina_pdf": 111,
-   "linea_inicio": 3217,
-   "linea_fin": 3228,
-   "caracteres": 277,
+   "pagina_pdf": 107,
+   "linea_inicio": 3097,
+   "linea_fin": 3100,
+   "caracteres": 93,
    "reformas": [
     {
      "tipo": "adicion",
@@ -1772,10 +2107,10 @@
   {
    "articulo": "82 QUÁTER",
    "tipo": "cuerpo",
-   "pagina_pdf": 112,
-   "linea_inicio": 3229,
-   "linea_fin": 3268,
-   "caracteres": 4003,
+   "pagina_pdf": 107,
+   "linea_inicio": 3101,
+   "linea_fin": 3144,
+   "caracteres": 4185,
    "reformas": [
     {
      "tipo": "adicion",
@@ -1791,18 +2126,18 @@
   {
    "articulo": "83",
    "tipo": "cuerpo",
-   "pagina_pdf": 113,
-   "linea_inicio": 3269,
-   "linea_fin": 3278,
+   "pagina_pdf": 109,
+   "linea_inicio": 3145,
+   "linea_fin": 3154,
    "caracteres": 848,
    "reformas": []
   },
   {
    "articulo": "84",
    "tipo": "cuerpo",
-   "pagina_pdf": 113,
-   "linea_inicio": 3279,
-   "linea_fin": 3282,
+   "pagina_pdf": 109,
+   "linea_inicio": 3155,
+   "linea_fin": 3158,
    "caracteres": 61,
    "reformas": [
     {
@@ -1819,9 +2154,9 @@
   {
    "articulo": "85",
    "tipo": "cuerpo",
-   "pagina_pdf": 113,
-   "linea_inicio": 3283,
-   "linea_fin": 3288,
+   "pagina_pdf": 109,
+   "linea_inicio": 3159,
+   "linea_fin": 3164,
    "caracteres": 819,
    "reformas": [
     {
@@ -1838,10 +2173,10 @@
   {
    "articulo": "86",
    "tipo": "cuerpo",
-   "pagina_pdf": 113,
-   "linea_inicio": 3289,
-   "linea_fin": 3330,
-   "caracteres": 4891,
+   "pagina_pdf": 109,
+   "linea_inicio": 3165,
+   "linea_fin": 3204,
+   "caracteres": 4890,
    "reformas": [
     {
      "tipo": "reforma",
@@ -1875,10 +2210,10 @@
   {
    "articulo": "87",
    "tipo": "cuerpo",
-   "pagina_pdf": 115,
-   "linea_inicio": 3331,
-   "linea_fin": 3368,
-   "caracteres": 6893,
+   "pagina_pdf": 111,
+   "linea_inicio": 3205,
+   "linea_fin": 3240,
+   "caracteres": 6892,
    "reformas": [
     {
      "tipo": "reforma",
@@ -1894,10 +2229,10 @@
   {
    "articulo": "88",
    "tipo": "cuerpo",
-   "pagina_pdf": 116,
-   "linea_inicio": 3369,
-   "linea_fin": 3408,
-   "caracteres": 5941,
+   "pagina_pdf": 112,
+   "linea_inicio": 3241,
+   "linea_fin": 3278,
+   "caracteres": 5940,
    "reformas": [
     {
      "tipo": "reforma",
@@ -1913,9 +2248,9 @@
   {
    "articulo": "89",
    "tipo": "cuerpo",
-   "pagina_pdf": 118,
-   "linea_inicio": 3409,
-   "linea_fin": 3424,
+   "pagina_pdf": 114,
+   "linea_inicio": 3279,
+   "linea_fin": 3294,
    "caracteres": 1818,
    "reformas": [
     {
@@ -1941,10 +2276,10 @@
   {
    "articulo": "90",
    "tipo": "cuerpo",
-   "pagina_pdf": 118,
-   "linea_inicio": 3425,
-   "linea_fin": 3464,
-   "caracteres": 6503,
+   "pagina_pdf": 114,
+   "linea_inicio": 3295,
+   "linea_fin": 3332,
+   "caracteres": 6502,
    "reformas": [
     {
      "tipo": "adicion",
@@ -1969,28 +2304,28 @@
   {
    "articulo": "91",
    "tipo": "cuerpo",
-   "pagina_pdf": 120,
-   "linea_inicio": 3465,
-   "linea_fin": 3492,
+   "pagina_pdf": 116,
+   "linea_inicio": 3333,
+   "linea_fin": 3360,
    "caracteres": 4033,
    "reformas": []
   },
   {
    "articulo": "92",
    "tipo": "cuerpo",
-   "pagina_pdf": 121,
-   "linea_inicio": 3493,
-   "linea_fin": 3504,
+   "pagina_pdf": 117,
+   "linea_inicio": 3361,
+   "linea_fin": 3372,
    "caracteres": 1205,
    "reformas": []
   },
   {
    "articulo": "93",
    "tipo": "cuerpo",
-   "pagina_pdf": 121,
-   "linea_inicio": 3505,
-   "linea_fin": 3682,
-   "caracteres": 23035,
+   "pagina_pdf": 117,
+   "linea_inicio": 3373,
+   "linea_fin": 3546,
+   "caracteres": 23033,
    "reformas": [
     {
      "tipo": "reforma",
@@ -2006,10 +2341,10 @@
   {
    "articulo": "94",
    "tipo": "cuerpo",
-   "pagina_pdf": 127,
-   "linea_inicio": 3683,
-   "linea_fin": 3732,
-   "caracteres": 6742,
+   "pagina_pdf": 123,
+   "linea_inicio": 3547,
+   "linea_fin": 3594,
+   "caracteres": 6741,
    "reformas": [
     {
      "tipo": "adicion",
@@ -2025,28 +2360,28 @@
   {
    "articulo": "95",
    "tipo": "cuerpo",
-   "pagina_pdf": 129,
-   "linea_inicio": 3733,
-   "linea_fin": 3748,
-   "caracteres": 1549,
+   "pagina_pdf": 125,
+   "linea_inicio": 3595,
+   "linea_fin": 3604,
+   "caracteres": 1366,
    "reformas": []
   },
   {
    "articulo": "96",
    "tipo": "cuerpo",
-   "pagina_pdf": 130,
-   "linea_inicio": 3749,
-   "linea_fin": 3774,
-   "caracteres": 3364,
+   "pagina_pdf": 125,
+   "linea_inicio": 3605,
+   "linea_fin": 3636,
+   "caracteres": 3547,
    "reformas": []
   },
   {
    "articulo": "96 BIS",
    "tipo": "cuerpo",
-   "pagina_pdf": 131,
-   "linea_inicio": 3775,
-   "linea_fin": 3798,
-   "caracteres": 2482,
+   "pagina_pdf": 127,
+   "linea_inicio": 3637,
+   "linea_fin": 3652,
+   "caracteres": 2298,
    "reformas": [
     {
      "tipo": "adicion",
@@ -2062,90 +2397,90 @@
   {
    "articulo": "97",
    "tipo": "cuerpo",
-   "pagina_pdf": 132,
-   "linea_inicio": 3799,
-   "linea_fin": 3820,
-   "caracteres": 2943,
+   "pagina_pdf": 127,
+   "linea_inicio": 3653,
+   "linea_fin": 3682,
+   "caracteres": 3127,
    "reformas": []
   },
   {
    "articulo": "98",
    "tipo": "cuerpo",
-   "pagina_pdf": 132,
-   "linea_inicio": 3821,
-   "linea_fin": 3850,
-   "caracteres": 2147,
+   "pagina_pdf": 128,
+   "linea_inicio": 3683,
+   "linea_fin": 3710,
+   "caracteres": 2146,
    "reformas": []
   },
   {
    "articulo": "99",
    "tipo": "cuerpo",
-   "pagina_pdf": 133,
-   "linea_inicio": 3851,
-   "linea_fin": 3888,
-   "caracteres": 2994,
+   "pagina_pdf": 129,
+   "linea_inicio": 3711,
+   "linea_fin": 3746,
+   "caracteres": 2993,
    "reformas": []
   },
   {
    "articulo": "100",
    "tipo": "cuerpo",
-   "pagina_pdf": 134,
-   "linea_inicio": 3889,
-   "linea_fin": 3902,
+   "pagina_pdf": 130,
+   "linea_inicio": 3747,
+   "linea_fin": 3760,
    "caracteres": 1108,
    "reformas": []
   },
   {
    "articulo": "101",
    "tipo": "cuerpo",
-   "pagina_pdf": 134,
-   "linea_inicio": 3903,
-   "linea_fin": 3950,
-   "caracteres": 4871,
+   "pagina_pdf": 130,
+   "linea_inicio": 3761,
+   "linea_fin": 3810,
+   "caracteres": 4872,
    "reformas": []
   },
   {
    "articulo": "102",
    "tipo": "cuerpo",
-   "pagina_pdf": 136,
-   "linea_inicio": 3951,
-   "linea_fin": 3960,
+   "pagina_pdf": 132,
+   "linea_inicio": 3811,
+   "linea_fin": 3820,
    "caracteres": 1469,
    "reformas": []
   },
   {
    "articulo": "103",
    "tipo": "cuerpo",
-   "pagina_pdf": 136,
-   "linea_inicio": 3961,
-   "linea_fin": 3992,
-   "caracteres": 2420,
+   "pagina_pdf": 132,
+   "linea_inicio": 3821,
+   "linea_fin": 3854,
+   "caracteres": 2421,
    "reformas": []
   },
   {
    "articulo": "104",
    "tipo": "cuerpo",
-   "pagina_pdf": 137,
-   "linea_inicio": 3993,
-   "linea_fin": 3998,
+   "pagina_pdf": 133,
+   "linea_inicio": 3855,
+   "linea_fin": 3860,
    "caracteres": 798,
    "reformas": []
   },
   {
    "articulo": "105",
    "tipo": "cuerpo",
-   "pagina_pdf": 137,
-   "linea_inicio": 3999,
-   "linea_fin": 4034,
-   "caracteres": 4186,
+   "pagina_pdf": 133,
+   "linea_inicio": 3861,
+   "linea_fin": 3894,
+   "caracteres": 4185,
    "reformas": []
   },
   {
    "articulo": "106",
    "tipo": "cuerpo",
-   "pagina_pdf": 138,
-   "linea_inicio": 4035,
-   "linea_fin": 4056,
+   "pagina_pdf": 134,
+   "linea_inicio": 3895,
+   "linea_fin": 3916,
    "caracteres": 3657,
    "reformas": [
     {
@@ -2171,36 +2506,36 @@
   {
    "articulo": "107",
    "tipo": "cuerpo",
-   "pagina_pdf": 139,
-   "linea_inicio": 4057,
-   "linea_fin": 4062,
+   "pagina_pdf": 135,
+   "linea_inicio": 3917,
+   "linea_fin": 3922,
    "caracteres": 935,
    "reformas": []
   },
   {
    "articulo": "108",
    "tipo": "cuerpo",
-   "pagina_pdf": 139,
-   "linea_inicio": 4063,
-   "linea_fin": 4074,
-   "caracteres": 901,
+   "pagina_pdf": 135,
+   "linea_inicio": 3923,
+   "linea_fin": 3926,
+   "caracteres": 717,
    "reformas": []
   },
   {
    "articulo": "109",
    "tipo": "cuerpo",
-   "pagina_pdf": 140,
-   "linea_inicio": 4075,
-   "linea_fin": 4106,
-   "caracteres": 4467,
+   "pagina_pdf": 135,
+   "linea_inicio": 3927,
+   "linea_fin": 3966,
+   "caracteres": 4651,
    "reformas": []
   },
   {
    "articulo": "110",
    "tipo": "cuerpo",
-   "pagina_pdf": 141,
-   "linea_inicio": 4107,
-   "linea_fin": 4150,
+   "pagina_pdf": 137,
+   "linea_inicio": 3967,
+   "linea_fin": 4010,
    "caracteres": 3769,
    "reformas": [
     {
@@ -2235,9 +2570,9 @@
   {
    "articulo": "111",
    "tipo": "cuerpo",
-   "pagina_pdf": 142,
-   "linea_inicio": 4151,
-   "linea_fin": 4154,
+   "pagina_pdf": 138,
+   "linea_inicio": 4011,
+   "linea_fin": 4014,
    "caracteres": 112,
    "reformas": [
     {
@@ -2272,9 +2607,9 @@
   {
    "articulo": "112",
    "tipo": "cuerpo",
-   "pagina_pdf": 142,
-   "linea_inicio": 4155,
-   "linea_fin": 4158,
+   "pagina_pdf": 138,
+   "linea_inicio": 4015,
+   "linea_fin": 4018,
    "caracteres": 88,
    "reformas": [
     {
@@ -2291,9 +2626,9 @@
   {
    "articulo": "113",
    "tipo": "cuerpo",
-   "pagina_pdf": 142,
-   "linea_inicio": 4159,
-   "linea_fin": 4164,
+   "pagina_pdf": 138,
+   "linea_inicio": 4019,
+   "linea_fin": 4024,
    "caracteres": 304,
    "reformas": [
     {
@@ -2319,10 +2654,10 @@
   {
    "articulo": "113 A",
    "tipo": "cuerpo",
-   "pagina_pdf": 142,
-   "linea_inicio": 4165,
-   "linea_fin": 4188,
-   "caracteres": 3082,
+   "pagina_pdf": 138,
+   "linea_inicio": 4025,
+   "linea_fin": 4046,
+   "caracteres": 3081,
    "reformas": [
     {
      "tipo": "reforma",
@@ -2347,9 +2682,9 @@
   {
    "articulo": "113 B",
    "tipo": "cuerpo",
-   "pagina_pdf": 143,
-   "linea_inicio": 4189,
-   "linea_fin": 4220,
+   "pagina_pdf": 139,
+   "linea_inicio": 4047,
+   "linea_fin": 4078,
    "caracteres": 4484,
    "reformas": [
     {
@@ -2366,9 +2701,9 @@
   {
    "articulo": "113 C",
    "tipo": "cuerpo",
-   "pagina_pdf": 144,
-   "linea_inicio": 4221,
-   "linea_fin": 4244,
+   "pagina_pdf": 140,
+   "linea_inicio": 4079,
+   "linea_fin": 4102,
    "caracteres": 2552,
    "reformas": [
     {
@@ -2385,9 +2720,9 @@
   {
    "articulo": "113 D",
    "tipo": "cuerpo",
-   "pagina_pdf": 145,
-   "linea_inicio": 4245,
-   "linea_fin": 4256,
+   "pagina_pdf": 141,
+   "linea_inicio": 4103,
+   "linea_fin": 4114,
    "caracteres": 1387,
    "reformas": [
     {
@@ -2413,11 +2748,20 @@
   {
    "articulo": "113 E",
    "tipo": "cuerpo",
-   "pagina_pdf": 145,
-   "linea_inicio": 4257,
-   "linea_fin": 4302,
-   "caracteres": 5693,
+   "pagina_pdf": 141,
+   "linea_inicio": 4115,
+   "linea_fin": 4162,
+   "caracteres": 5663,
    "reformas": [
+    {
+     "tipo": "reforma",
+     "ambito": "parrafo",
+     "decreto": null,
+     "po_numero": null,
+     "fecha": "2026-11-13",
+     "diario": "DOF",
+     "nota": "Párrafo reformado DOF 13-11-2026"
+    },
     {
      "tipo": "adicion",
      "ambito": "articulo",
@@ -2432,10 +2776,10 @@
   {
    "articulo": "113 F",
    "tipo": "cuerpo",
-   "pagina_pdf": 147,
-   "linea_inicio": 4303,
-   "linea_fin": 4314,
-   "caracteres": 1395,
+   "pagina_pdf": 143,
+   "linea_inicio": 4163,
+   "linea_fin": 4174,
+   "caracteres": 1426,
    "reformas": [
     {
      "tipo": "adicion",
@@ -2451,9 +2795,9 @@
   {
    "articulo": "113 G",
    "tipo": "cuerpo",
-   "pagina_pdf": 147,
-   "linea_inicio": 4315,
-   "linea_fin": 4346,
+   "pagina_pdf": 143,
+   "linea_inicio": 4175,
+   "linea_fin": 4206,
    "caracteres": 3660,
    "reformas": [
     {
@@ -2470,11 +2814,20 @@
   {
    "articulo": "113 H",
    "tipo": "cuerpo",
-   "pagina_pdf": 148,
-   "linea_inicio": 4347,
-   "linea_fin": 4364,
-   "caracteres": 1005,
+   "pagina_pdf": 144,
+   "linea_inicio": 4207,
+   "linea_fin": 4224,
+   "caracteres": 1028,
    "reformas": [
+    {
+     "tipo": "reforma",
+     "ambito": "fraccion",
+     "decreto": null,
+     "po_numero": null,
+     "fecha": "2026-11-13",
+     "diario": "DOF",
+     "nota": "Fracción reformada DOF 13-11-2026"
+    },
     {
      "tipo": "adicion",
      "ambito": "articulo",
@@ -2489,9 +2842,9 @@
   {
    "articulo": "113 I",
    "tipo": "cuerpo",
-   "pagina_pdf": 149,
-   "linea_inicio": 4365,
-   "linea_fin": 4372,
+   "pagina_pdf": 145,
+   "linea_inicio": 4225,
+   "linea_fin": 4232,
    "caracteres": 982,
    "reformas": [
     {
@@ -2508,9 +2861,9 @@
   {
    "articulo": "113 J",
    "tipo": "cuerpo",
-   "pagina_pdf": 149,
-   "linea_inicio": 4373,
-   "linea_fin": 4382,
+   "pagina_pdf": 145,
+   "linea_inicio": 4233,
+   "linea_fin": 4242,
    "caracteres": 939,
    "reformas": [
     {
@@ -2527,28 +2880,28 @@
   {
    "articulo": "114",
    "tipo": "cuerpo",
-   "pagina_pdf": 149,
-   "linea_inicio": 4383,
-   "linea_fin": 4398,
-   "caracteres": 723,
+   "pagina_pdf": 145,
+   "linea_inicio": 4243,
+   "linea_fin": 4252,
+   "caracteres": 540,
    "reformas": []
   },
   {
    "articulo": "115",
    "tipo": "cuerpo",
-   "pagina_pdf": 150,
-   "linea_inicio": 4399,
-   "linea_fin": 4424,
-   "caracteres": 3255,
+   "pagina_pdf": 145,
+   "linea_inicio": 4253,
+   "linea_fin": 4284,
+   "caracteres": 3438,
    "reformas": []
   },
   {
    "articulo": "116",
    "tipo": "cuerpo",
-   "pagina_pdf": 150,
-   "linea_inicio": 4425,
-   "linea_fin": 4446,
-   "caracteres": 3050,
+   "pagina_pdf": 146,
+   "linea_inicio": 4285,
+   "linea_fin": 4304,
+   "caracteres": 3049,
    "reformas": [
     {
      "tipo": "reforma",
@@ -2573,19 +2926,19 @@
   {
    "articulo": "117",
    "tipo": "cuerpo",
-   "pagina_pdf": 151,
-   "linea_inicio": 4447,
-   "linea_fin": 4460,
-   "caracteres": 1432,
+   "pagina_pdf": 147,
+   "linea_inicio": 4305,
+   "linea_fin": 4312,
+   "caracteres": 1249,
    "reformas": []
   },
   {
    "articulo": "118",
    "tipo": "cuerpo",
-   "pagina_pdf": 152,
-   "linea_inicio": 4461,
-   "linea_fin": 4490,
-   "caracteres": 2529,
+   "pagina_pdf": 147,
+   "linea_inicio": 4313,
+   "linea_fin": 4348,
+   "caracteres": 2712,
    "reformas": [
     {
      "tipo": "reforma",
@@ -2619,55 +2972,55 @@
   {
    "articulo": "119",
    "tipo": "cuerpo",
-   "pagina_pdf": 152,
-   "linea_inicio": 4491,
-   "linea_fin": 4506,
-   "caracteres": 1034,
+   "pagina_pdf": 148,
+   "linea_inicio": 4349,
+   "linea_fin": 4366,
+   "caracteres": 1035,
    "reformas": []
   },
   {
    "articulo": "120",
    "tipo": "cuerpo",
-   "pagina_pdf": 153,
-   "linea_inicio": 4507,
-   "linea_fin": 4532,
-   "caracteres": 2952,
+   "pagina_pdf": 149,
+   "linea_inicio": 4367,
+   "linea_fin": 4386,
+   "caracteres": 2769,
    "reformas": []
   },
   {
    "articulo": "121",
    "tipo": "cuerpo",
-   "pagina_pdf": 154,
-   "linea_inicio": 4533,
-   "linea_fin": 4550,
-   "caracteres": 2496,
+   "pagina_pdf": 149,
+   "linea_inicio": 4387,
+   "linea_fin": 4410,
+   "caracteres": 2679,
    "reformas": []
   },
   {
    "articulo": "122",
    "tipo": "cuerpo",
-   "pagina_pdf": 154,
-   "linea_inicio": 4551,
-   "linea_fin": 4570,
-   "caracteres": 2388,
+   "pagina_pdf": 150,
+   "linea_inicio": 4411,
+   "linea_fin": 4428,
+   "caracteres": 2387,
    "reformas": []
   },
   {
    "articulo": "123",
    "tipo": "cuerpo",
-   "pagina_pdf": 155,
-   "linea_inicio": 4571,
-   "linea_fin": 4574,
+   "pagina_pdf": 151,
+   "linea_inicio": 4429,
+   "linea_fin": 4432,
    "caracteres": 352,
    "reformas": []
   },
   {
    "articulo": "124",
    "tipo": "cuerpo",
-   "pagina_pdf": 155,
-   "linea_inicio": 4575,
-   "linea_fin": 4600,
-   "caracteres": 3750,
+   "pagina_pdf": 151,
+   "linea_inicio": 4433,
+   "linea_fin": 4460,
+   "caracteres": 3751,
    "reformas": [
     {
      "tipo": "reforma",
@@ -2683,19 +3036,19 @@
   {
    "articulo": "125",
    "tipo": "cuerpo",
-   "pagina_pdf": 156,
-   "linea_inicio": 4601,
-   "linea_fin": 4606,
+   "pagina_pdf": 152,
+   "linea_inicio": 4461,
+   "linea_fin": 4466,
    "caracteres": 958,
    "reformas": []
   },
   {
    "articulo": "126",
    "tipo": "cuerpo",
-   "pagina_pdf": 156,
-   "linea_inicio": 4607,
-   "linea_fin": 4630,
-   "caracteres": 5551,
+   "pagina_pdf": 152,
+   "linea_inicio": 4467,
+   "linea_fin": 4488,
+   "caracteres": 5550,
    "reformas": [
     {
      "tipo": "reforma",
@@ -2720,145 +3073,145 @@
   {
    "articulo": "127",
    "tipo": "cuerpo",
-   "pagina_pdf": 157,
-   "linea_inicio": 4631,
-   "linea_fin": 4648,
+   "pagina_pdf": 153,
+   "linea_inicio": 4489,
+   "linea_fin": 4506,
    "caracteres": 2095,
    "reformas": []
   },
   {
    "articulo": "128",
    "tipo": "cuerpo",
-   "pagina_pdf": 158,
-   "linea_inicio": 4649,
-   "linea_fin": 4658,
+   "pagina_pdf": 154,
+   "linea_inicio": 4507,
+   "linea_fin": 4516,
    "caracteres": 950,
    "reformas": []
   },
   {
    "articulo": "129",
    "tipo": "cuerpo",
-   "pagina_pdf": 158,
-   "linea_inicio": 4659,
-   "linea_fin": 4756,
+   "pagina_pdf": 154,
+   "linea_inicio": 4517,
+   "linea_fin": 4614,
    "caracteres": 17385,
    "reformas": []
   },
   {
    "articulo": "130",
    "tipo": "cuerpo",
-   "pagina_pdf": 162,
-   "linea_inicio": 4757,
-   "linea_fin": 4778,
+   "pagina_pdf": 158,
+   "linea_inicio": 4615,
+   "linea_fin": 4636,
    "caracteres": 1114,
    "reformas": []
   },
   {
    "articulo": "131",
    "tipo": "cuerpo",
-   "pagina_pdf": 163,
-   "linea_inicio": 4779,
-   "linea_fin": 4790,
+   "pagina_pdf": 159,
+   "linea_inicio": 4637,
+   "linea_fin": 4648,
    "caracteres": 541,
    "reformas": []
   },
   {
    "articulo": "132",
    "tipo": "cuerpo",
-   "pagina_pdf": 163,
-   "linea_inicio": 4791,
-   "linea_fin": 4800,
+   "pagina_pdf": 159,
+   "linea_inicio": 4649,
+   "linea_fin": 4658,
    "caracteres": 1612,
    "reformas": []
   },
   {
    "articulo": "133",
    "tipo": "cuerpo",
-   "pagina_pdf": 163,
-   "linea_inicio": 4801,
-   "linea_fin": 4840,
-   "caracteres": 5467,
+   "pagina_pdf": 159,
+   "linea_inicio": 4659,
+   "linea_fin": 4696,
+   "caracteres": 5466,
    "reformas": []
   },
   {
    "articulo": "134",
    "tipo": "cuerpo",
-   "pagina_pdf": 165,
-   "linea_inicio": 4841,
-   "linea_fin": 4854,
+   "pagina_pdf": 161,
+   "linea_inicio": 4697,
+   "linea_fin": 4710,
    "caracteres": 2374,
    "reformas": []
   },
   {
    "articulo": "135",
    "tipo": "cuerpo",
-   "pagina_pdf": 165,
-   "linea_inicio": 4855,
-   "linea_fin": 4866,
-   "caracteres": 1030,
+   "pagina_pdf": 161,
+   "linea_inicio": 4711,
+   "linea_fin": 4716,
+   "caracteres": 847,
    "reformas": []
   },
   {
    "articulo": "136",
    "tipo": "cuerpo",
-   "pagina_pdf": 166,
-   "linea_inicio": 4867,
-   "linea_fin": 4884,
-   "caracteres": 981,
+   "pagina_pdf": 161,
+   "linea_inicio": 4717,
+   "linea_fin": 4740,
+   "caracteres": 1164,
    "reformas": []
   },
   {
    "articulo": "137",
    "tipo": "cuerpo",
-   "pagina_pdf": 166,
-   "linea_inicio": 4885,
-   "linea_fin": 4892,
+   "pagina_pdf": 162,
+   "linea_inicio": 4741,
+   "linea_fin": 4748,
    "caracteres": 562,
    "reformas": []
   },
   {
    "articulo": "138",
    "tipo": "cuerpo",
-   "pagina_pdf": 166,
-   "linea_inicio": 4893,
-   "linea_fin": 4910,
-   "caracteres": 2087,
+   "pagina_pdf": 162,
+   "linea_inicio": 4749,
+   "linea_fin": 4764,
+   "caracteres": 2086,
    "reformas": []
   },
   {
    "articulo": "139",
    "tipo": "cuerpo",
-   "pagina_pdf": 167,
-   "linea_inicio": 4911,
-   "linea_fin": 4924,
+   "pagina_pdf": 163,
+   "linea_inicio": 4765,
+   "linea_fin": 4778,
    "caracteres": 857,
    "reformas": []
   },
   {
    "articulo": "140",
    "tipo": "cuerpo",
-   "pagina_pdf": 167,
-   "linea_inicio": 4925,
-   "linea_fin": 4968,
-   "caracteres": 3341,
+   "pagina_pdf": 163,
+   "linea_inicio": 4779,
+   "linea_fin": 4820,
+   "caracteres": 3340,
    "reformas": []
   },
   {
    "articulo": "141",
    "tipo": "cuerpo",
-   "pagina_pdf": 168,
-   "linea_inicio": 4969,
-   "linea_fin": 4972,
+   "pagina_pdf": 164,
+   "linea_inicio": 4821,
+   "linea_fin": 4824,
    "caracteres": 653,
    "reformas": []
   },
   {
    "articulo": "142",
    "tipo": "cuerpo",
-   "pagina_pdf": 168,
-   "linea_inicio": 4973,
-   "linea_fin": 5046,
-   "caracteres": 8504,
+   "pagina_pdf": 164,
+   "linea_inicio": 4825,
+   "linea_fin": 4890,
+   "caracteres": 8320,
    "reformas": [
     {
      "tipo": "reforma",
@@ -2883,55 +3236,65 @@
   {
    "articulo": "143",
    "tipo": "cuerpo",
-   "pagina_pdf": 171,
-   "linea_inicio": 5047,
-   "linea_fin": 5084,
-   "caracteres": 4194,
+   "pagina_pdf": 166,
+   "linea_inicio": 4891,
+   "linea_fin": 4936,
+   "caracteres": 4378,
    "reformas": []
   },
   {
    "articulo": "144",
    "tipo": "cuerpo",
-   "pagina_pdf": 172,
-   "linea_inicio": 5085,
-   "linea_fin": 5092,
+   "pagina_pdf": 168,
+   "linea_inicio": 4937,
+   "linea_fin": 4944,
    "caracteres": 1755,
    "reformas": []
   },
   {
    "articulo": "145",
    "tipo": "cuerpo",
-   "pagina_pdf": 172,
-   "linea_inicio": 5093,
-   "linea_fin": 5132,
-   "caracteres": 6350,
+   "pagina_pdf": 168,
+   "linea_inicio": 4945,
+   "linea_fin": 4982,
+   "caracteres": 6349,
    "reformas": []
   },
   {
    "articulo": "146",
    "tipo": "cuerpo",
-   "pagina_pdf": 174,
-   "linea_inicio": 5133,
-   "linea_fin": 5160,
-   "caracteres": 4296,
+   "pagina_pdf": 170,
+   "linea_inicio": 4983,
+   "linea_fin": 5008,
+   "caracteres": 4295,
    "reformas": []
   },
   {
    "articulo": "147",
    "tipo": "cuerpo",
-   "pagina_pdf": 175,
-   "linea_inicio": 5161,
-   "linea_fin": 5230,
-   "caracteres": 9474,
-   "reformas": []
+   "pagina_pdf": 171,
+   "linea_inicio": 5009,
+   "linea_fin": 5078,
+   "caracteres": 9663,
+   "reformas": [
+    {
+     "tipo": "reforma",
+     "ambito": "parrafo",
+     "decreto": null,
+     "po_numero": null,
+     "fecha": "2026-11-13",
+     "diario": "DOF",
+     "nota": "Párrafo reformado DOF 13-11-2026"
+    }
+   ]
   },
   {
    "articulo": "148",
    "tipo": "cuerpo",
-   "pagina_pdf": 177,
-   "linea_inicio": 5231,
-   "linea_fin": 5290,
-   "caracteres": 7174,
+   "pagina_pdf": 173,
+   "linea_inicio": 5079,
+   "linea_fin": 5140,
+   "caracteres": 7175,
    "reformas": [
     {
      "tipo": "reforma",
@@ -2947,27 +3310,27 @@
   {
    "articulo": "149",
    "tipo": "cuerpo",
-   "pagina_pdf": 179,
-   "linea_inicio": 5291,
-   "linea_fin": 5322,
-   "caracteres": 2615,
+   "pagina_pdf": 175,
+   "linea_inicio": 5141,
+   "linea_fin": 5174,
+   "caracteres": 2616,
    "reformas": []
   },
   {
    "articulo": "150",
    "tipo": "cuerpo",
-   "pagina_pdf": 180,
-   "linea_inicio": 5323,
-   "linea_fin": 5338,
+   "pagina_pdf": 176,
+   "linea_inicio": 5175,
+   "linea_fin": 5190,
    "caracteres": 1745,
    "reformas": []
   },
   {
    "articulo": "151",
    "tipo": "cuerpo",
-   "pagina_pdf": 181,
-   "linea_inicio": 5339,
-   "linea_fin": 5424,
+   "pagina_pdf": 177,
+   "linea_inicio": 5191,
+   "linea_fin": 5276,
    "caracteres": 14478,
    "reformas": [
     {
@@ -3020,10 +3383,10 @@
   {
    "articulo": "152",
    "tipo": "cuerpo",
-   "pagina_pdf": 184,
-   "linea_inicio": 5425,
-   "linea_fin": 5460,
-   "caracteres": 3011,
+   "pagina_pdf": 180,
+   "linea_inicio": 5277,
+   "linea_fin": 5308,
+   "caracteres": 3009,
    "reformas": [
     {
      "tipo": "reforma",
@@ -3039,10 +3402,10 @@
   {
    "articulo": "153",
    "tipo": "cuerpo",
-   "pagina_pdf": 186,
-   "linea_inicio": 5461,
-   "linea_fin": 5496,
-   "caracteres": 6633,
+   "pagina_pdf": 182,
+   "linea_inicio": 5309,
+   "linea_fin": 5344,
+   "caracteres": 6688,
    "reformas": [
     {
      "tipo": "adicion",
@@ -3061,52 +3424,61 @@
      "fecha": "2021-11-12",
      "diario": "DOF",
      "nota": "Párrafo reformado DOF 12-11-2021"
+    },
+    {
+     "tipo": "reforma",
+     "ambito": "parrafo",
+     "decreto": null,
+     "po_numero": null,
+     "fecha": "2026-11-13",
+     "diario": "DOF",
+     "nota": "Párrafo reformado DOF 13-11-2026"
     }
    ]
   },
   {
    "articulo": "154",
    "tipo": "cuerpo",
-   "pagina_pdf": 187,
-   "linea_inicio": 5497,
-   "linea_fin": 5528,
+   "pagina_pdf": 183,
+   "linea_inicio": 5345,
+   "linea_fin": 5376,
    "caracteres": 3600,
    "reformas": []
   },
   {
    "articulo": "155",
    "tipo": "cuerpo",
-   "pagina_pdf": 188,
-   "linea_inicio": 5529,
-   "linea_fin": 5548,
+   "pagina_pdf": 184,
+   "linea_inicio": 5377,
+   "linea_fin": 5396,
    "caracteres": 2004,
    "reformas": []
   },
   {
    "articulo": "156",
    "tipo": "cuerpo",
-   "pagina_pdf": 189,
-   "linea_inicio": 5549,
-   "linea_fin": 5570,
+   "pagina_pdf": 185,
+   "linea_inicio": 5397,
+   "linea_fin": 5418,
    "caracteres": 3141,
    "reformas": []
   },
   {
    "articulo": "157",
    "tipo": "cuerpo",
-   "pagina_pdf": 190,
-   "linea_inicio": 5571,
-   "linea_fin": 5576,
+   "pagina_pdf": 186,
+   "linea_inicio": 5419,
+   "linea_fin": 5424,
    "caracteres": 602,
    "reformas": []
   },
   {
    "articulo": "158",
    "tipo": "cuerpo",
-   "pagina_pdf": 190,
-   "linea_inicio": 5577,
-   "linea_fin": 5602,
-   "caracteres": 3242,
+   "pagina_pdf": 186,
+   "linea_inicio": 5425,
+   "linea_fin": 5448,
+   "caracteres": 3241,
    "reformas": [
     {
      "tipo": "reforma",
@@ -3122,18 +3494,18 @@
   {
    "articulo": "159",
    "tipo": "cuerpo",
-   "pagina_pdf": 191,
-   "linea_inicio": 5603,
-   "linea_fin": 5636,
-   "caracteres": 4735,
+   "pagina_pdf": 187,
+   "linea_inicio": 5449,
+   "linea_fin": 5480,
+   "caracteres": 4734,
    "reformas": []
   },
   {
    "articulo": "160",
    "tipo": "cuerpo",
-   "pagina_pdf": 192,
-   "linea_inicio": 5637,
-   "linea_fin": 5660,
+   "pagina_pdf": 188,
+   "linea_inicio": 5481,
+   "linea_fin": 5504,
    "caracteres": 4608,
    "reformas": [
     {
@@ -3150,10 +3522,10 @@
   {
    "articulo": "161",
    "tipo": "cuerpo",
-   "pagina_pdf": 193,
-   "linea_inicio": 5661,
-   "linea_fin": 5742,
-   "caracteres": 17388,
+   "pagina_pdf": 189,
+   "linea_inicio": 5505,
+   "linea_fin": 5584,
+   "caracteres": 17387,
    "reformas": [
     {
      "tipo": "reforma",
@@ -3187,18 +3559,18 @@
   {
    "articulo": "162",
    "tipo": "cuerpo",
-   "pagina_pdf": 197,
-   "linea_inicio": 5743,
-   "linea_fin": 5752,
+   "pagina_pdf": 193,
+   "linea_inicio": 5585,
+   "linea_fin": 5594,
    "caracteres": 1690,
    "reformas": []
   },
   {
    "articulo": "163",
    "tipo": "cuerpo",
-   "pagina_pdf": 197,
-   "linea_inicio": 5753,
-   "linea_fin": 5812,
+   "pagina_pdf": 193,
+   "linea_inicio": 5595,
+   "linea_fin": 5654,
    "caracteres": 11341,
    "reformas": [
     {
@@ -3215,27 +3587,27 @@
   {
    "articulo": "164",
    "tipo": "cuerpo",
-   "pagina_pdf": 200,
-   "linea_inicio": 5813,
-   "linea_fin": 5850,
+   "pagina_pdf": 196,
+   "linea_inicio": 5655,
+   "linea_fin": 5692,
    "caracteres": 7106,
    "reformas": []
   },
   {
    "articulo": "165",
    "tipo": "cuerpo",
-   "pagina_pdf": 201,
-   "linea_inicio": 5851,
-   "linea_fin": 5862,
+   "pagina_pdf": 197,
+   "linea_inicio": 5693,
+   "linea_fin": 5704,
    "caracteres": 990,
    "reformas": []
   },
   {
    "articulo": "166",
    "tipo": "cuerpo",
-   "pagina_pdf": 202,
-   "linea_inicio": 5863,
-   "linea_fin": 5992,
+   "pagina_pdf": 198,
+   "linea_inicio": 5705,
+   "linea_fin": 5834,
    "caracteres": 18955,
    "reformas": [
     {
@@ -3279,9 +3651,9 @@
   {
    "articulo": "167",
    "tipo": "cuerpo",
-   "pagina_pdf": 207,
-   "linea_inicio": 5993,
-   "linea_fin": 6022,
+   "pagina_pdf": 203,
+   "linea_inicio": 5835,
+   "linea_fin": 5864,
    "caracteres": 4526,
    "reformas": [
     {
@@ -3307,36 +3679,36 @@
   {
    "articulo": "168",
    "tipo": "cuerpo",
-   "pagina_pdf": 208,
-   "linea_inicio": 6023,
-   "linea_fin": 6030,
+   "pagina_pdf": 204,
+   "linea_inicio": 5865,
+   "linea_fin": 5872,
    "caracteres": 1233,
    "reformas": []
   },
   {
    "articulo": "169",
    "tipo": "cuerpo",
-   "pagina_pdf": 208,
-   "linea_inicio": 6031,
-   "linea_fin": 6042,
+   "pagina_pdf": 204,
+   "linea_inicio": 5873,
+   "linea_fin": 5884,
    "caracteres": 1672,
    "reformas": []
   },
   {
    "articulo": "170",
    "tipo": "cuerpo",
-   "pagina_pdf": 208,
-   "linea_inicio": 6043,
-   "linea_fin": 6062,
+   "pagina_pdf": 204,
+   "linea_inicio": 5885,
+   "linea_fin": 5904,
    "caracteres": 3484,
    "reformas": []
   },
   {
    "articulo": "171",
    "tipo": "cuerpo",
-   "pagina_pdf": 209,
-   "linea_inicio": 6063,
-   "linea_fin": 6078,
+   "pagina_pdf": 205,
+   "linea_inicio": 5905,
+   "linea_fin": 5920,
    "caracteres": 2511,
    "reformas": [
     {
@@ -3353,9 +3725,9 @@
   {
    "articulo": "172",
    "tipo": "cuerpo",
-   "pagina_pdf": 210,
-   "linea_inicio": 6079,
-   "linea_fin": 6112,
+   "pagina_pdf": 206,
+   "linea_inicio": 5921,
+   "linea_fin": 5954,
    "caracteres": 5374,
    "reformas": [
     {
@@ -3372,18 +3744,18 @@
   {
    "articulo": "173",
    "tipo": "cuerpo",
-   "pagina_pdf": 211,
-   "linea_inicio": 6113,
-   "linea_fin": 6118,
+   "pagina_pdf": 207,
+   "linea_inicio": 5955,
+   "linea_fin": 5960,
    "caracteres": 542,
    "reformas": []
   },
   {
    "articulo": "174",
    "tipo": "cuerpo",
-   "pagina_pdf": 211,
-   "linea_inicio": 6119,
-   "linea_fin": 6140,
+   "pagina_pdf": 207,
+   "linea_inicio": 5961,
+   "linea_fin": 5982,
    "caracteres": 2930,
    "reformas": [
     {
@@ -3400,9 +3772,9 @@
   {
    "articulo": "175",
    "tipo": "cuerpo",
-   "pagina_pdf": 212,
-   "linea_inicio": 6141,
-   "linea_fin": 6174,
+   "pagina_pdf": 208,
+   "linea_inicio": 5983,
+   "linea_fin": 6016,
    "caracteres": 2025,
    "reformas": [
     {
@@ -3428,9 +3800,9 @@
   {
    "articulo": "176",
    "tipo": "cuerpo",
-   "pagina_pdf": 213,
-   "linea_inicio": 6175,
-   "linea_fin": 6268,
+   "pagina_pdf": 209,
+   "linea_inicio": 6017,
+   "linea_fin": 6110,
    "caracteres": 17010,
    "reformas": [
     {
@@ -3456,9 +3828,9 @@
   {
    "articulo": "177",
    "tipo": "cuerpo",
-   "pagina_pdf": 217,
-   "linea_inicio": 6269,
-   "linea_fin": 6356,
+   "pagina_pdf": 213,
+   "linea_inicio": 6111,
+   "linea_fin": 6198,
    "caracteres": 13730,
    "reformas": [
     {
@@ -3484,9 +3856,9 @@
   {
    "articulo": "178",
    "tipo": "cuerpo",
-   "pagina_pdf": 220,
-   "linea_inicio": 6357,
-   "linea_fin": 6378,
+   "pagina_pdf": 216,
+   "linea_inicio": 6199,
+   "linea_fin": 6220,
    "caracteres": 2780,
    "reformas": [
     {
@@ -3512,9 +3884,9 @@
   {
    "articulo": "179",
    "tipo": "cuerpo",
-   "pagina_pdf": 221,
-   "linea_inicio": 6379,
-   "linea_fin": 6428,
+   "pagina_pdf": 217,
+   "linea_inicio": 6221,
+   "linea_fin": 6270,
    "caracteres": 5457,
    "reformas": [
     {
@@ -3531,9 +3903,9 @@
   {
    "articulo": "180",
    "tipo": "cuerpo",
-   "pagina_pdf": 223,
-   "linea_inicio": 6429,
-   "linea_fin": 6472,
+   "pagina_pdf": 219,
+   "linea_inicio": 6271,
+   "linea_fin": 6314,
    "caracteres": 6673,
    "reformas": [
     {
@@ -3550,18 +3922,18 @@
   {
    "articulo": "181",
    "tipo": "cuerpo",
-   "pagina_pdf": 224,
-   "linea_inicio": 6473,
-   "linea_fin": 6508,
+   "pagina_pdf": 220,
+   "linea_inicio": 6315,
+   "linea_fin": 6350,
    "caracteres": 5581,
    "reformas": []
   },
   {
    "articulo": "182",
    "tipo": "cuerpo",
-   "pagina_pdf": 226,
-   "linea_inicio": 6509,
-   "linea_fin": 6592,
+   "pagina_pdf": 222,
+   "linea_inicio": 6351,
+   "linea_fin": 6434,
    "caracteres": 13588,
    "reformas": [
     {
@@ -3587,9 +3959,9 @@
   {
    "articulo": "183",
    "tipo": "cuerpo",
-   "pagina_pdf": 229,
-   "linea_inicio": 6593,
-   "linea_fin": 6616,
+   "pagina_pdf": 225,
+   "linea_inicio": 6435,
+   "linea_fin": 6458,
    "caracteres": 2736,
    "reformas": [
     {
@@ -3606,9 +3978,9 @@
   {
    "articulo": "183 BIS",
    "tipo": "cuerpo",
-   "pagina_pdf": 230,
-   "linea_inicio": 6617,
-   "linea_fin": 6642,
+   "pagina_pdf": 226,
+   "linea_inicio": 6459,
+   "linea_fin": 6484,
    "caracteres": 3168,
    "reformas": [
     {
@@ -3634,18 +4006,18 @@
   {
    "articulo": "184",
    "tipo": "cuerpo",
-   "pagina_pdf": 231,
-   "linea_inicio": 6643,
-   "linea_fin": 6654,
+   "pagina_pdf": 227,
+   "linea_inicio": 6485,
+   "linea_fin": 6496,
    "caracteres": 754,
    "reformas": []
   },
   {
    "articulo": "185",
    "tipo": "cuerpo",
-   "pagina_pdf": 231,
-   "linea_inicio": 6655,
-   "linea_fin": 6688,
+   "pagina_pdf": 227,
+   "linea_inicio": 6497,
+   "linea_fin": 6530,
    "caracteres": 5759,
    "reformas": [
     {
@@ -3689,9 +4061,9 @@
   {
    "articulo": "186",
    "tipo": "cuerpo",
-   "pagina_pdf": 233,
-   "linea_inicio": 6689,
-   "linea_fin": 6702,
+   "pagina_pdf": 229,
+   "linea_inicio": 6531,
+   "linea_fin": 6544,
    "caracteres": 1972,
    "reformas": [
     {
@@ -3708,9 +4080,9 @@
   {
    "articulo": "187",
    "tipo": "cuerpo",
-   "pagina_pdf": 233,
-   "linea_inicio": 6703,
-   "linea_fin": 6762,
+   "pagina_pdf": 229,
+   "linea_inicio": 6545,
+   "linea_fin": 6604,
    "caracteres": 4870,
    "reformas": [
     {
@@ -3754,9 +4126,9 @@
   {
    "articulo": "188",
    "tipo": "cuerpo",
-   "pagina_pdf": 235,
-   "linea_inicio": 6763,
-   "linea_fin": 6842,
+   "pagina_pdf": 231,
+   "linea_inicio": 6605,
+   "linea_fin": 6684,
    "caracteres": 12906,
    "reformas": [
     {
@@ -3773,9 +4145,9 @@
   {
    "articulo": "189",
    "tipo": "cuerpo",
-   "pagina_pdf": 238,
-   "linea_inicio": 6843,
-   "linea_fin": 6878,
+   "pagina_pdf": 234,
+   "linea_inicio": 6685,
+   "linea_fin": 6720,
    "caracteres": 4430,
    "reformas": [
     {
@@ -3810,9 +4182,9 @@
   {
    "articulo": "190",
    "tipo": "cuerpo",
-   "pagina_pdf": 239,
-   "linea_inicio": 6879,
-   "linea_fin": 6920,
+   "pagina_pdf": 235,
+   "linea_inicio": 6721,
+   "linea_fin": 6762,
    "caracteres": 4882,
    "reformas": [
     {
@@ -3847,18 +4219,18 @@
   {
    "articulo": "191",
    "tipo": "cuerpo",
-   "pagina_pdf": 241,
-   "linea_inicio": 6921,
-   "linea_fin": 6952,
+   "pagina_pdf": 237,
+   "linea_inicio": 6763,
+   "linea_fin": 6794,
    "caracteres": 3115,
    "reformas": []
   },
   {
    "articulo": "192",
    "tipo": "cuerpo",
-   "pagina_pdf": 242,
-   "linea_inicio": 6953,
-   "linea_fin": 6968,
+   "pagina_pdf": 238,
+   "linea_inicio": 6795,
+   "linea_fin": 6810,
    "caracteres": 1882,
    "reformas": [
     {
@@ -3875,27 +4247,27 @@
   {
    "articulo": "193",
    "tipo": "cuerpo",
-   "pagina_pdf": 242,
-   "linea_inicio": 6969,
-   "linea_fin": 7014,
+   "pagina_pdf": 238,
+   "linea_inicio": 6811,
+   "linea_fin": 6856,
    "caracteres": 6576,
    "reformas": []
   },
   {
    "articulo": "194",
    "tipo": "cuerpo",
-   "pagina_pdf": 244,
-   "linea_inicio": 7015,
-   "linea_fin": 7052,
+   "pagina_pdf": 240,
+   "linea_inicio": 6857,
+   "linea_fin": 6894,
    "caracteres": 4730,
    "reformas": []
   },
   {
    "articulo": "195",
    "tipo": "cuerpo",
-   "pagina_pdf": 245,
-   "linea_inicio": 7053,
-   "linea_fin": 7060,
+   "pagina_pdf": 241,
+   "linea_inicio": 6895,
+   "linea_fin": 6902,
    "caracteres": 569,
    "reformas": [
     {
@@ -3912,9 +4284,9 @@
   {
    "articulo": "196",
    "tipo": "cuerpo",
-   "pagina_pdf": 245,
-   "linea_inicio": 7061,
-   "linea_fin": 7064,
+   "pagina_pdf": 241,
+   "linea_inicio": 6903,
+   "linea_fin": 6906,
    "caracteres": 89,
    "reformas": [
     {
@@ -3931,9 +4303,9 @@
   {
    "articulo": "197",
    "tipo": "cuerpo",
-   "pagina_pdf": 245,
-   "linea_inicio": 7065,
-   "linea_fin": 7076,
+   "pagina_pdf": 241,
+   "linea_inicio": 6907,
+   "linea_fin": 6918,
    "caracteres": 273,
    "reformas": [
     {
@@ -3950,9 +4322,9 @@
   {
    "articulo": "198",
    "tipo": "cuerpo",
-   "pagina_pdf": 246,
-   "linea_inicio": 7077,
-   "linea_fin": 7080,
+   "pagina_pdf": 242,
+   "linea_inicio": 6919,
+   "linea_fin": 6922,
    "caracteres": 89,
    "reformas": [
     {
@@ -3969,9 +4341,9 @@
   {
    "articulo": "199",
    "tipo": "cuerpo",
-   "pagina_pdf": 246,
-   "linea_inicio": 7081,
-   "linea_fin": 7084,
+   "pagina_pdf": 242,
+   "linea_inicio": 6923,
+   "linea_fin": 6926,
    "caracteres": 89,
    "reformas": [
     {
@@ -3988,9 +4360,9 @@
   {
    "articulo": "200",
    "tipo": "cuerpo",
-   "pagina_pdf": 246,
-   "linea_inicio": 7085,
-   "linea_fin": 7088,
+   "pagina_pdf": 242,
+   "linea_inicio": 6927,
+   "linea_fin": 6930,
    "caracteres": 89,
    "reformas": [
     {
@@ -4007,9 +4379,9 @@
   {
    "articulo": "201",
    "tipo": "cuerpo",
-   "pagina_pdf": 246,
-   "linea_inicio": 7089,
-   "linea_fin": 7096,
+   "pagina_pdf": 242,
+   "linea_inicio": 6931,
+   "linea_fin": 6938,
    "caracteres": 207,
    "reformas": [
     {
@@ -4035,9 +4407,9 @@
   {
    "articulo": "202",
    "tipo": "cuerpo",
-   "pagina_pdf": 246,
-   "linea_inicio": 7097,
-   "linea_fin": 7128,
+   "pagina_pdf": 242,
+   "linea_inicio": 6939,
+   "linea_fin": 6970,
    "caracteres": 3611,
    "reformas": [
     {
@@ -4072,9 +4444,9 @@
   {
    "articulo": "203",
    "tipo": "cuerpo",
-   "pagina_pdf": 247,
-   "linea_inicio": 7129,
-   "linea_fin": 7160,
+   "pagina_pdf": 243,
+   "linea_inicio": 6971,
+   "linea_fin": 7002,
    "caracteres": 4030,
    "reformas": [
     {
@@ -4109,9 +4481,9 @@
   {
    "articulo": "204",
    "tipo": "cuerpo",
-   "pagina_pdf": 248,
-   "linea_inicio": 7161,
-   "linea_fin": 7166,
+   "pagina_pdf": 244,
+   "linea_inicio": 7003,
+   "linea_fin": 7008,
    "caracteres": 1130,
    "reformas": [
     {
@@ -4128,9 +4500,9 @@
   {
    "articulo": "205",
    "tipo": "cuerpo",
-   "pagina_pdf": 248,
-   "linea_inicio": 7167,
-   "linea_fin": 7194,
+   "pagina_pdf": 244,
+   "linea_inicio": 7009,
+   "linea_fin": 7036,
    "caracteres": 3763,
    "reformas": [
     {
@@ -4156,11 +4528,47 @@
   {
    "articulo": "206",
    "tipo": "cuerpo",
-   "pagina_pdf": 249,
-   "linea_inicio": 7195,
-   "linea_fin": 7220,
-   "caracteres": 2184,
+   "pagina_pdf": 245,
+   "linea_inicio": 7037,
+   "linea_fin": 7064,
+   "caracteres": 3038,
    "reformas": [
+    {
+     "tipo": "reforma",
+     "ambito": "parrafo",
+     "decreto": null,
+     "po_numero": null,
+     "fecha": "2026-11-13",
+     "diario": "DOF",
+     "nota": "Párrafo reformado DOF 13-11-2026"
+    },
+    {
+     "tipo": "reforma",
+     "ambito": "capitulo:",
+     "decreto": null,
+     "po_numero": null,
+     "fecha": "2026-11-13",
+     "diario": "DOF",
+     "nota": "Capítulo: Párrafo reformado DOF 13-11-2026"
+    },
+    {
+     "tipo": "reforma",
+     "ambito": "fraccion",
+     "decreto": null,
+     "po_numero": null,
+     "fecha": "2026-11-13",
+     "diario": "DOF",
+     "nota": "Fracción reformada DOF 13-11-2026"
+    },
+    {
+     "tipo": "adicion",
+     "ambito": "parrafo",
+     "decreto": null,
+     "po_numero": null,
+     "fecha": "2026-11-13",
+     "diario": "DOF",
+     "nota": "Párrafo adicionado DOF 13-11-2026"
+    },
     {
      "tipo": "adicion",
      "ambito": "articulo",
@@ -4175,10 +4583,10 @@
   {
    "articulo": "207",
    "tipo": "cuerpo",
-   "pagina_pdf": 250,
-   "linea_inicio": 7221,
-   "linea_fin": 7234,
-   "caracteres": 2430,
+   "pagina_pdf": 246,
+   "linea_inicio": 7065,
+   "linea_fin": 7086,
+   "caracteres": 2614,
    "reformas": [
     {
      "tipo": "adicion",
@@ -4194,10 +4602,10 @@
   {
    "articulo": "208",
    "tipo": "cuerpo",
-   "pagina_pdf": 250,
-   "linea_inicio": 7235,
-   "linea_fin": 7260,
-   "caracteres": 1546,
+   "pagina_pdf": 247,
+   "linea_inicio": 7087,
+   "linea_fin": 7106,
+   "caracteres": 1363,
    "reformas": [
     {
      "tipo": "adicion",
@@ -4213,11 +4621,29 @@
   {
    "articulo": "209",
    "tipo": "cuerpo",
-   "pagina_pdf": 251,
-   "linea_inicio": 7261,
-   "linea_fin": 7388,
-   "caracteres": 7879,
+   "pagina_pdf": 247,
+   "linea_inicio": 7107,
+   "linea_fin": 7242,
+   "caracteres": 9362,
    "reformas": [
+    {
+     "tipo": "reforma",
+     "ambito": "fraccion",
+     "decreto": null,
+     "po_numero": null,
+     "fecha": "2026-11-13",
+     "diario": "DOF",
+     "nota": "Fracción reformada DOF 13-11-2026"
+    },
+    {
+     "tipo": "reforma",
+     "ambito": "inciso",
+     "decreto": null,
+     "po_numero": null,
+     "fecha": "2026-11-13",
+     "diario": "DOF",
+     "nota": "Inciso reformado DOF 13-11-2026"
+    },
     {
      "tipo": "adicion",
      "ambito": "articulo",
@@ -4232,10 +4658,10 @@
   {
    "articulo": "210",
    "tipo": "cuerpo",
-   "pagina_pdf": 254,
-   "linea_inicio": 7389,
-   "linea_fin": 7420,
-   "caracteres": 3565,
+   "pagina_pdf": 251,
+   "linea_inicio": 7243,
+   "linea_fin": 7276,
+   "caracteres": 3566,
    "reformas": [
     {
      "tipo": "adicion",
@@ -4251,9 +4677,9 @@
   {
    "articulo": "211",
    "tipo": "cuerpo",
-   "pagina_pdf": 255,
-   "linea_inicio": 7421,
-   "linea_fin": 7426,
+   "pagina_pdf": 252,
+   "linea_inicio": 7277,
+   "linea_fin": 7282,
    "caracteres": 1534,
    "reformas": [
     {
@@ -4270,9 +4696,9 @@
   {
    "articulo": "212",
    "tipo": "cuerpo",
-   "pagina_pdf": 255,
-   "linea_inicio": 7427,
-   "linea_fin": 7448,
+   "pagina_pdf": 252,
+   "linea_inicio": 7283,
+   "linea_fin": 7304,
    "caracteres": 1634,
    "reformas": [
     {
@@ -4289,9 +4715,9 @@
   {
    "articulo": "213",
    "tipo": "cuerpo",
-   "pagina_pdf": 256,
-   "linea_inicio": 7449,
-   "linea_fin": 7452,
+   "pagina_pdf": 253,
+   "linea_inicio": 7305,
+   "linea_fin": 7308,
    "caracteres": 328,
    "reformas": [
     {
@@ -4308,11 +4734,20 @@
   {
    "articulo": "214",
    "tipo": "cuerpo",
-   "pagina_pdf": 256,
-   "linea_inicio": 7453,
-   "linea_fin": 7474,
-   "caracteres": 2399,
+   "pagina_pdf": 253,
+   "linea_inicio": 7309,
+   "linea_fin": 7322,
+   "caracteres": 2334,
    "reformas": [
+    {
+     "tipo": "reforma",
+     "ambito": "parrafo",
+     "decreto": null,
+     "po_numero": null,
+     "fecha": "2026-11-13",
+     "diario": "DOF",
+     "nota": "Párrafo reformado DOF 13-11-2026"
+    },
     {
      "tipo": "adicion",
      "ambito": "articulo",
@@ -4327,10 +4762,10 @@
   {
    "articulo": "215",
    "tipo": "cuerpo",
-   "pagina_pdf": 257,
-   "linea_inicio": 7475,
-   "linea_fin": 7956,
-   "caracteres": 76060,
+   "pagina_pdf": 253,
+   "linea_inicio": 7323,
+   "linea_fin": 7814,
+   "caracteres": 76245,
    "reformas": [
     {
      "tipo": "adicion",
@@ -4346,153 +4781,153 @@
   {
    "articulo": "PRIMERO",
    "tipo": "transitorio",
-   "pagina_pdf": 278,
-   "linea_inicio": 7957,
-   "linea_fin": 7958,
+   "pagina_pdf": 275,
+   "linea_inicio": 7815,
+   "linea_fin": 7816,
    "caracteres": 68,
    "reformas": []
   },
   {
    "articulo": "SEGUNDO",
    "tipo": "transitorio",
-   "pagina_pdf": 278,
-   "linea_inicio": 7959,
-   "linea_fin": 7976,
+   "pagina_pdf": 275,
+   "linea_inicio": 7817,
+   "linea_fin": 7834,
    "caracteres": 1550,
    "reformas": []
   },
   {
    "articulo": "PRIMERO",
    "tipo": "transitorio",
-   "pagina_pdf": 279,
-   "linea_inicio": 7977,
-   "linea_fin": 7982,
+   "pagina_pdf": 276,
+   "linea_inicio": 7835,
+   "linea_fin": 7840,
    "caracteres": 2169,
    "reformas": []
   },
   {
    "articulo": "SEGUNDO",
    "tipo": "transitorio",
-   "pagina_pdf": 279,
-   "linea_inicio": 7983,
-   "linea_fin": 8214,
+   "pagina_pdf": 276,
+   "linea_inicio": 7841,
+   "linea_fin": 8072,
    "caracteres": 32047,
    "reformas": []
   },
   {
    "articulo": "TERCERO",
    "tipo": "transitorio",
-   "pagina_pdf": 288,
-   "linea_inicio": 8215,
-   "linea_fin": 8460,
+   "pagina_pdf": 285,
+   "linea_inicio": 8073,
+   "linea_fin": 8318,
    "caracteres": 20330,
    "reformas": []
   },
   {
    "articulo": "ÚNICO",
    "tipo": "transitorio",
-   "pagina_pdf": 296,
-   "linea_inicio": 8461,
-   "linea_fin": 8476,
+   "pagina_pdf": 293,
+   "linea_inicio": 8319,
+   "linea_fin": 8334,
    "caracteres": 1270,
    "reformas": []
   },
   {
    "articulo": "PRIMERO",
    "tipo": "transitorio",
-   "pagina_pdf": 297,
-   "linea_inicio": 8477,
-   "linea_fin": 8482,
+   "pagina_pdf": 294,
+   "linea_inicio": 8335,
+   "linea_fin": 8340,
    "caracteres": 1489,
    "reformas": []
   },
   {
    "articulo": "SEGUNDO",
    "tipo": "transitorio",
-   "pagina_pdf": 297,
-   "linea_inicio": 8483,
-   "linea_fin": 8532,
+   "pagina_pdf": 294,
+   "linea_inicio": 8341,
+   "linea_fin": 8390,
    "caracteres": 5784,
    "reformas": []
   },
   {
    "articulo": "ÚNICO",
    "tipo": "transitorio",
-   "pagina_pdf": 299,
-   "linea_inicio": 8533,
-   "linea_fin": 8548,
+   "pagina_pdf": 296,
+   "linea_inicio": 8391,
+   "linea_fin": 8406,
    "caracteres": 1258,
    "reformas": []
   },
   {
    "articulo": "PRIMERO",
    "tipo": "transitorio",
-   "pagina_pdf": 300,
-   "linea_inicio": 8549,
-   "linea_fin": 8554,
+   "pagina_pdf": 297,
+   "linea_inicio": 8407,
+   "linea_fin": 8412,
    "caracteres": 1747,
    "reformas": []
   },
   {
    "articulo": "SEGUNDO",
    "tipo": "transitorio",
-   "pagina_pdf": 300,
-   "linea_inicio": 8555,
-   "linea_fin": 8630,
+   "pagina_pdf": 297,
+   "linea_inicio": 8413,
+   "linea_fin": 8488,
    "caracteres": 10339,
    "reformas": []
   },
   {
    "articulo": "ÚNICO",
    "tipo": "transitorio",
-   "pagina_pdf": 303,
-   "linea_inicio": 8631,
-   "linea_fin": 8646,
+   "pagina_pdf": 300,
+   "linea_inicio": 8489,
+   "linea_fin": 8504,
    "caracteres": 1208,
    "reformas": []
   },
   {
    "articulo": "PRIMERO",
    "tipo": "transitorio",
-   "pagina_pdf": 304,
-   "linea_inicio": 8647,
-   "linea_fin": 8652,
+   "pagina_pdf": 301,
+   "linea_inicio": 8505,
+   "linea_fin": 8510,
    "caracteres": 603,
    "reformas": []
   },
   {
    "articulo": "SEGUNDO",
    "tipo": "transitorio",
-   "pagina_pdf": 304,
-   "linea_inicio": 8653,
-   "linea_fin": 8662,
+   "pagina_pdf": 301,
+   "linea_inicio": 8511,
+   "linea_fin": 8520,
    "caracteres": 946,
    "reformas": []
   },
   {
    "articulo": "ÚNICO",
    "tipo": "transitorio",
-   "pagina_pdf": 304,
-   "linea_inicio": 8663,
-   "linea_fin": 8676,
+   "pagina_pdf": 301,
+   "linea_inicio": 8521,
+   "linea_fin": 8534,
    "caracteres": 1632,
    "reformas": []
   },
   {
    "articulo": "QUINTO",
    "tipo": "transitorio",
-   "pagina_pdf": 305,
-   "linea_inicio": 8677,
-   "linea_fin": 8682,
+   "pagina_pdf": 302,
+   "linea_inicio": 8535,
+   "linea_fin": 8540,
    "caracteres": 200,
    "reformas": []
   },
   {
    "articulo": "PRIMERO",
    "tipo": "transitorio",
-   "pagina_pdf": 305,
-   "linea_inicio": 8683,
-   "linea_fin": 8684,
+   "pagina_pdf": 302,
+   "linea_inicio": 8541,
+   "linea_fin": 8542,
    "caracteres": 412,
    "reformas": [
     {
@@ -4509,18 +4944,18 @@
   {
    "articulo": "SEGUNDO",
    "tipo": "transitorio",
-   "pagina_pdf": 305,
-   "linea_inicio": 8685,
-   "linea_fin": 8686,
+   "pagina_pdf": 302,
+   "linea_inicio": 8543,
+   "linea_fin": 8544,
    "caracteres": 272,
    "reformas": []
   },
   {
    "articulo": "TERCERO",
    "tipo": "transitorio",
-   "pagina_pdf": 305,
-   "linea_inicio": 8687,
-   "linea_fin": 8688,
+   "pagina_pdf": 302,
+   "linea_inicio": 8545,
+   "linea_fin": 8546,
    "caracteres": 343,
    "reformas": [
     {
@@ -4537,9 +4972,9 @@
   {
    "articulo": "CUARTO",
    "tipo": "transitorio",
-   "pagina_pdf": 305,
-   "linea_inicio": 8689,
-   "linea_fin": 8690,
+   "pagina_pdf": 302,
+   "linea_inicio": 8547,
+   "linea_fin": 8548,
    "caracteres": 582,
    "reformas": [
     {
@@ -4556,9 +4991,9 @@
   {
    "articulo": "QUINTO",
    "tipo": "transitorio",
-   "pagina_pdf": 305,
-   "linea_inicio": 8691,
-   "linea_fin": 8700,
+   "pagina_pdf": 302,
+   "linea_inicio": 8549,
+   "linea_fin": 8558,
    "caracteres": 1126,
    "reformas": [
     {
@@ -4575,9 +5010,9 @@
   {
    "articulo": "SEXTO",
    "tipo": "transitorio",
-   "pagina_pdf": 306,
-   "linea_inicio": 8701,
-   "linea_fin": 8702,
+   "pagina_pdf": 303,
+   "linea_inicio": 8559,
+   "linea_fin": 8560,
    "caracteres": 586,
    "reformas": [
     {
@@ -4594,9 +5029,9 @@
   {
    "articulo": "SÉPTIMO",
    "tipo": "transitorio",
-   "pagina_pdf": 306,
-   "linea_inicio": 8703,
-   "linea_fin": 8728,
+   "pagina_pdf": 303,
+   "linea_inicio": 8561,
+   "linea_fin": 8586,
    "caracteres": 3970,
    "reformas": [
     {
@@ -4613,91 +5048,127 @@
   {
    "articulo": "OCTAVO",
    "tipo": "transitorio",
-   "pagina_pdf": 307,
-   "linea_inicio": 8729,
-   "linea_fin": 8732,
+   "pagina_pdf": 304,
+   "linea_inicio": 8587,
+   "linea_fin": 8590,
    "caracteres": 729,
    "reformas": []
   },
   {
    "articulo": "NOVENO",
    "tipo": "transitorio",
-   "pagina_pdf": 307,
-   "linea_inicio": 8733,
-   "linea_fin": 8734,
+   "pagina_pdf": 304,
+   "linea_inicio": 8591,
+   "linea_fin": 8592,
    "caracteres": 218,
    "reformas": []
   },
   {
    "articulo": "DÉCIMO",
    "tipo": "transitorio",
-   "pagina_pdf": 307,
-   "linea_inicio": 8735,
-   "linea_fin": 8748,
+   "pagina_pdf": 304,
+   "linea_inicio": 8593,
+   "linea_fin": 8606,
    "caracteres": 2284,
    "reformas": []
   },
   {
    "articulo": "ÚNICO",
    "tipo": "transitorio",
-   "pagina_pdf": 308,
-   "linea_inicio": 8749,
-   "linea_fin": 8754,
+   "pagina_pdf": 305,
+   "linea_inicio": 8607,
+   "linea_fin": 8612,
    "caracteres": 868,
    "reformas": []
   },
   {
    "articulo": "ÚNICO",
    "tipo": "transitorio",
-   "pagina_pdf": 308,
-   "linea_inicio": 8755,
-   "linea_fin": 8772,
+   "pagina_pdf": 305,
+   "linea_inicio": 8613,
+   "linea_fin": 8630,
    "caracteres": 1368,
    "reformas": []
   },
   {
    "articulo": "PRIMERO",
    "tipo": "transitorio",
-   "pagina_pdf": 309,
-   "linea_inicio": 8773,
-   "linea_fin": 8784,
+   "pagina_pdf": 306,
+   "linea_inicio": 8631,
+   "linea_fin": 8642,
    "caracteres": 4311,
    "reformas": []
   },
   {
    "articulo": "SEGUNDO",
    "tipo": "transitorio",
-   "pagina_pdf": 310,
-   "linea_inicio": 8785,
-   "linea_fin": 8838,
+   "pagina_pdf": 307,
+   "linea_inicio": 8643,
+   "linea_fin": 8696,
    "caracteres": 9470,
    "reformas": []
   },
   {
    "articulo": "ÚNICO",
    "tipo": "transitorio",
-   "pagina_pdf": 312,
-   "linea_inicio": 8839,
-   "linea_fin": 8852,
+   "pagina_pdf": 309,
+   "linea_inicio": 8697,
+   "linea_fin": 8710,
    "caracteres": 1297,
    "reformas": []
   },
   {
    "articulo": "DÉCIMO SÉPTIMO",
    "tipo": "transitorio",
-   "pagina_pdf": 313,
-   "linea_inicio": 8853,
-   "linea_fin": 8858,
+   "pagina_pdf": 310,
+   "linea_inicio": 8711,
+   "linea_fin": 8716,
    "caracteres": 190,
    "reformas": []
   },
   {
    "articulo": "ÚNICO",
    "tipo": "transitorio",
+   "pagina_pdf": 310,
+   "linea_inicio": 8717,
+   "linea_fin": 8730,
+   "caracteres": 1177,
+   "reformas": []
+  },
+  {
+   "articulo": "PRIMERO",
+   "tipo": "transitorio",
+   "pagina_pdf": 311,
+   "linea_inicio": 8731,
+   "linea_fin": 8736,
+   "caracteres": 1541,
+   "reformas": []
+  },
+  {
+   "articulo": "SEGUNDO",
+   "tipo": "transitorio",
+   "pagina_pdf": 311,
+   "linea_inicio": 8737,
+   "linea_fin": 8794,
+   "caracteres": 6667,
+   "reformas": []
+  },
+  {
+   "articulo": "TERCERO",
+   "tipo": "transitorio",
    "pagina_pdf": 313,
-   "linea_inicio": 8859,
-   "linea_fin": 8866,
-   "caracteres": 765,
+   "linea_inicio": 8795,
+   "linea_fin": 9608,
+   "caracteres": 96064,
+   "reformas": []
+  },
+  {
+   "articulo": "ÚNICO",
+   "tipo": "transitorio",
+   "pagina_pdf": 342,
+   "linea_inicio": 9609,
+   "linea_fin": 9622,
+   "caracteres": 949,
    "reformas": []
   }
  ]

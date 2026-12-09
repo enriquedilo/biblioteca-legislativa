@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T03:31:15.461649+00:00",
+ "actualizado": "2026-12-08T16:11:12.413775+00:00",
  "ordenamientos": {
   "Sinaloa/1": {
    "id": 1,
@@ -466,12 +466,18 @@
    "entidad": "Sinaloa",
    "nombre": "Ley de Cultura Física y Deporte",
    "pdf": {
-    "firma": null,
-    "error": "URLError"
+    "firma": {
+     "etag": "W/\"5764a-319542814",
+     "last_modified": "Mon, 05 Jan 2026 21:11:34 GMT",
+     "content_length": 357962
+    }
    },
    "word": {
-    "firma": null,
-    "error": "URLError"
+    "firma": {
+     "etag": "W/\"13353-1362042013",
+     "last_modified": "Mon, 05 Jan 2026 21:11:34 GMT",
+     "content_length": 78675
+    }
    }
   },
   "Sinaloa/27": {
@@ -479,12 +485,18 @@
    "entidad": "Sinaloa",
    "nombre": "Ley de Desarrollo Forestal Sustentable",
    "pdf": {
-    "firma": null,
-    "error": "URLError"
+    "firma": {
+     "etag": "W/\"560d4-1936647418",
+     "last_modified": "Wed, 18 Sep 2019 21:09:11 GMT",
+     "content_length": 352468
+    }
    },
    "word": {
-    "firma": null,
-    "error": "host_inaccesible"
+    "firma": {
+     "etag": "W/\"11f89-525166611",
+     "last_modified": "Wed, 23 Oct 2019 18:41:44 GMT",
+     "content_length": 73609
+    }
    }
   },
   "Sinaloa/28": {
@@ -549,12 +561,18 @@
    "entidad": "Sinaloa",
    "nombre": "Ley de Educación",
    "pdf": {
-    "firma": null,
-    "error": "URLError"
+    "firma": {
+     "etag": "W/\"10258e-2705847291",
+     "last_modified": "Tue, 15 Sep 2026 21:19:16 GMT",
+     "content_length": 1058190
+    }
    },
    "word": {
-    "firma": null,
-    "error": "URLError"
+    "firma": {
+     "etag": "W/\"213f9-952989353",
+     "last_modified": "Tue, 15 Sep 2026 21:19:16 GMT",
+     "content_length": 136185
+    }
    }
   },
   "Sinaloa/32": {
@@ -562,12 +580,18 @@
    "entidad": "Sinaloa",
    "nombre": "Ley de Ejecución de las Consecuencias Jurídicas del Delito",
    "pdf": {
-    "firma": null,
-    "error": "URLError"
+    "firma": {
+     "etag": "W/\"65d8d-1463093379",
+     "last_modified": "Wed, 18 Sep 2019 21:09:11 GMT",
+     "content_length": 417165
+    }
    },
    "word": {
-    "firma": null,
-    "error": "host_inaccesible"
+    "firma": {
+     "etag": "W/\"16e1a-2077332678",
+     "last_modified": "Wed, 23 Oct 2019 18:48:04 GMT",
+     "content_length": 93722
+    }
    }
   },
   "Sinaloa/33": {
@@ -601,8 +625,11 @@
     }
    },
    "word": {
-    "firma": null,
-    "error": "URLError"
+    "firma": {
+     "etag": "W/\"8e46-1696662054",
+     "last_modified": "Wed, 23 Oct 2019 18:47:25 GMT",
+     "content_length": 36422
+    }
    }
   },
   "Sinaloa/35": {
@@ -744,17 +771,21 @@
    "nombre": "Ley de Gobierno Municipal",
    "pdf": {
     "firma": {
-     "etag": "W/\"9c49c-2430806246",
-     "last_modified": "Wed, 09 Sep 2026 18:36:58 GMT",
-     "content_length": 640156
-    }
+     "etag": "W/\"99750-1441125303",
+     "last_modified": "Wed, 02 Dec 2026 00:53:36 GMT",
+     "content_length": 628560
+    },
+    "sha256": "ba27a4a2e568648d72e5dbb1baebf9266e6079dccfb48aaeb03dc916590a27f0",
+    "bytes": 628560
    },
    "word": {
     "firma": {
-     "etag": "W/\"3dc00-2473065608",
-     "last_modified": "Wed, 09 Sep 2026 18:36:58 GMT",
-     "content_length": 252928
-    }
+     "etag": "W/\"3de00-494742773",
+     "last_modified": "Wed, 02 Dec 2026 00:53:36 GMT",
+     "content_length": 253440
+    },
+    "sha256": "810e3834bc7b1effe6cadc1cb8359933392b20260e61f35e633f61614223d127",
+    "bytes": 253440
    }
   },
   "Sinaloa/43": {
@@ -800,13 +831,18 @@
    "entidad": "Sinaloa",
    "nombre": "Ley de Instituciones de Asistencia Privada",
    "pdf": {
-    "firma": null,
-    "error": "URLError"
+    "firma": {
+     "etag": "W/\"3ab49-4235933377",
+     "last_modified": "Wed, 18 Sep 2019 21:09:11 GMT",
+     "content_length": 240457
+    }
    },
    "word": {
-    "firma": null,
-    "sha256_prefijo": "2dfcace6effbb8887d242d825a1daad8edb7314fa6fd0db960ac1870806bd99a",
-    "bytes_prefijo": 49993
+    "firma": {
+     "etag": "W/\"c349-1395252722",
+     "last_modified": "Wed, 23 Oct 2019 19:37:41 GMT",
+     "content_length": 49993
+    }
    }
   },
   "Sinaloa/46": {
@@ -814,14 +850,18 @@
    "entidad": "Sinaloa",
    "nombre": "Ley de Instituciones y Procedimientos Electorales",
    "pdf": {
-    "firma": null,
-    "sha256_prefijo": "bc046f3141b1171676262a94121c366ae03f99e4503a1514d0da0a11f34b88c6",
-    "bytes_prefijo": 262144
+    "firma": {
+     "etag": "W/\"16ea73-517547088",
+     "last_modified": "Wed, 09 Sep 2026 18:45:38 GMT",
+     "content_length": 1501811
+    }
    },
    "word": {
-    "firma": null,
-    "sha256_prefijo": "170e70e5150b2dd601efa0048983748ae6ae17b02e366910615eb1b18fda879a",
-    "bytes_prefijo": 213174
+    "firma": {
+     "etag": "W/\"340b6-966018121",
+     "last_modified": "Wed, 09 Sep 2026 18:45:37 GMT",
+     "content_length": 213174
+    }
    }
   },
   "Sinaloa/47": {
@@ -829,9 +869,11 @@
    "entidad": "Sinaloa",
    "nombre": "Ley de Integración Social de Personas con Discapacidad",
    "pdf": {
-    "firma": null,
-    "sha256_prefijo": "ab72abdf091460fd9ffa2b2cdd954ec40ae021afb35165ee5572c9acf2df4324",
-    "bytes_prefijo": 211848
+    "firma": {
+     "etag": "W/\"33b88-3936082535",
+     "last_modified": "Wed, 18 Sep 2019 21:09:11 GMT",
+     "content_length": 211848
+    }
    },
    "word": {
     "firma": {
@@ -846,8 +888,11 @@
    "entidad": "Sinaloa",
    "nombre": "Ley de Justicia Administrativa",
    "pdf": {
-    "firma": null,
-    "error": "URLError"
+    "firma": {
+     "etag": "W/\"6fa11-986554942",
+     "last_modified": "Tue, 28 Sep 2021 19:14:17 GMT",
+     "content_length": 457233
+    }
    },
    "word": {
     "firma": {
@@ -862,14 +907,18 @@
    "entidad": "Sinaloa",
    "nombre": "Ley de la Auditoría Superior del Estado de Sinaloa",
    "pdf": {
-    "firma": null,
-    "sha256_prefijo": "74ae9e09d7645e32dac52143461e246abe526aec9f7ba683fa0122b9a744007d",
-    "bytes_prefijo": 262144
+    "firma": {
+     "etag": "W/\"ae790-830818742",
+     "last_modified": "Fri, 31 Jul 2026 21:26:13 GMT",
+     "content_length": 714640
+    }
    },
    "word": {
-    "firma": null,
-    "sha256_prefijo": "3271ac03dc7838d2a9b25b1d5e5aaba59354219850b0d3e2a65141d6329b2024",
-    "bytes_prefijo": 262144
+    "firma": {
+     "etag": "W/\"62a00-1318460257",
+     "last_modified": "Fri, 31 Jul 2026 21:26:13 GMT",
+     "content_length": 403968
+    }
    }
   },
   "Sinaloa/50": {
@@ -877,9 +926,11 @@
    "entidad": "Sinaloa",
    "nombre": "Ley de la Defensoría Pública",
    "pdf": {
-    "firma": null,
-    "sha256_prefijo": "74e52269e07823d5137e4b40c2ae48d84dae8cddc10a29082eaa1ed69a7d9388",
-    "bytes_prefijo": 262144
+    "firma": {
+     "etag": "W/\"7e8fb-1289849960",
+     "last_modified": "Thu, 13 Jan 2022 19:17:54 GMT",
+     "content_length": 518395
+    }
    },
    "word": {
     "firma": {
@@ -894,14 +945,18 @@
    "entidad": "Sinaloa",
    "nombre": "Ley de la Juventud",
    "pdf": {
-    "firma": null,
-    "sha256_prefijo": "fab00c084f4939c7641377feb1fadecdf4a70228b827e1f31347359aca32ffee",
-    "bytes_prefijo": 189969
+    "firma": {
+     "etag": "W/\"2e611-1837521494",
+     "last_modified": "Wed, 18 Sep 2019 21:09:11 GMT",
+     "content_length": 189969
+    }
    },
    "word": {
-    "firma": null,
-    "sha256_prefijo": "0de4a1b5b1e2fc0ba3d772770a811eea7c4c48defd294ec8410e378248aa7acc",
-    "bytes_prefijo": 45375
+    "firma": {
+     "etag": "W/\"b13f-2893827474",
+     "last_modified": "Wed, 23 Oct 2019 19:44:06 GMT",
+     "content_length": 45375
+    }
    }
   },
   "Sinaloa/52": {
@@ -909,14 +964,18 @@
    "entidad": "Sinaloa",
    "nombre": "Ley de los Comités Locales de Caminos Vecinales",
    "pdf": {
-    "firma": null,
-    "sha256_prefijo": "1c068c29910bf09d9393836552f5720c0484c83d6da004f0086331fde093d12d",
-    "bytes_prefijo": 35299
+    "firma": {
+     "etag": "W/\"89e3-1466477447",
+     "last_modified": "Wed, 18 Sep 2019 21:09:11 GMT",
+     "content_length": 35299
+    }
    },
    "word": {
-    "firma": null,
-    "sha256_prefijo": "39f21893bf3967ccb1875f2cc78423c488d469b366c9378067b75bd878ff9ced",
-    "bytes_prefijo": 21682
+    "firma": {
+     "etag": "W/\"54b2-431110637",
+     "last_modified": "Wed, 23 Oct 2019 19:41:55 GMT",
+     "content_length": 21682
+    }
    }
   },
   "Sinaloa/53": {
@@ -931,8 +990,11 @@
     }
    },
    "word": {
-    "firma": null,
-    "error": "URLError"
+    "firma": {
+     "etag": "W/\"f2b0-1181170838",
+     "last_modified": "Wed, 03 Nov 2021 20:46:29 GMT",
+     "content_length": 62128
+    }
    }
   },
   "Sinaloa/54": {
@@ -1301,14 +1363,18 @@
    "entidad": "Sinaloa",
    "nombre": "Ley de Protección de Datos Personales en Posesión de Sujetos Obligados",
    "pdf": {
-    "firma": null,
-    "sha256_prefijo": "cd4816f114f502b1440cbdeaeb80d481b379c3c0c1a824a104b396ef24114d71",
-    "bytes_prefijo": 262144
+    "firma": {
+     "etag": "W/\"6f8a7-2959052120",
+     "last_modified": "Thu, 31 Oct 2019 00:27:05 GMT",
+     "content_length": 456871
+    }
    },
    "word": {
-    "firma": null,
-    "sha256_prefijo": "40c368d1c5e14c29248b0544733741c92263996a3ab0721f049c706f3281020b",
-    "bytes_prefijo": 146913
+    "firma": {
+     "etag": "W/\"23de1-3888595177",
+     "last_modified": "Thu, 31 Oct 2019 00:27:05 GMT",
+     "content_length": 146913
+    }
    }
   },
   "Sinaloa/74": {
@@ -1323,9 +1389,11 @@
     }
    },
    "word": {
-    "firma": null,
-    "sha256_prefijo": "fe4e3154ae9a33e0922083d202dba4198f6fddf57080f026eed3a14bba74bc60",
-    "bytes_prefijo": 23966
+    "firma": {
+     "etag": "W/\"5d9e-2906528114",
+     "last_modified": "Tue, 23 Jun 2026 17:25:28 GMT",
+     "content_length": 23966
+    }
    }
   },
   "Sinaloa/75": {
@@ -1333,8 +1401,11 @@
    "entidad": "Sinaloa",
    "nombre": "Ley de Remuneraciones de los Servidores Públicos",
    "pdf": {
-    "firma": null,
-    "error": "URLError"
+    "firma": {
+     "etag": "W/\"55d94-3011781396",
+     "last_modified": "Thu, 25 Sep 2025 18:51:59 GMT",
+     "content_length": 351636
+    }
    },
    "word": {
     "firma": {
@@ -1349,9 +1420,11 @@
    "entidad": "Sinaloa",
    "nombre": "Ley de Residuos",
    "pdf": {
-    "firma": null,
-    "sha256_prefijo": "eba95366d6de1243e9120d2248f080e48b259f5d65eb0424c0b77b3a8e3b85c3",
-    "bytes_prefijo": 262144
+    "firma": {
+     "etag": "W/\"daa9e-2992060510",
+     "last_modified": "Fri, 28 Aug 2026 22:40:47 GMT",
+     "content_length": 895646
+    }
    },
    "word": {
     "firma": {
@@ -1366,14 +1439,18 @@
    "entidad": "Sinaloa",
    "nombre": "Ley de Responsabilidades Administrativas",
    "pdf": {
-    "firma": null,
-    "sha256_prefijo": "f06aeb221891e2e0a033b8ff0734d9a10fa169136de0e521bf1f9a9d6a876f05",
-    "bytes_prefijo": 262144
+    "firma": {
+     "etag": "W/\"b14ea-129955599",
+     "last_modified": "Wed, 18 Feb 2026 19:16:55 GMT",
+     "content_length": 726250
+    }
    },
    "word": {
-    "firma": null,
-    "sha256_prefijo": "75105fa31239cb14687d9b5f3043aa7008ddb9022c2c2da77fb72e25925a07fd",
-    "bytes_prefijo": 141162
+    "firma": {
+     "etag": "W/\"2276a-695940732",
+     "last_modified": "Wed, 18 Feb 2026 19:16:55 GMT",
+     "content_length": 141162
+    }
    }
   },
   "Sinaloa/78": {
@@ -1476,9 +1553,11 @@
    "entidad": "Sinaloa",
    "nombre": "Ley de Transparencia y Acceso a la Información Pública",
    "pdf": {
-    "firma": null,
-    "sha256_prefijo": "bfa3e77f4669f89a337db75defd92892baac550d4945c6805dd7c4c470f1d012",
-    "bytes_prefijo": 262144
+    "firma": {
+     "etag": "W/\"90d17-294582597",
+     "last_modified": "Mon, 03 Oct 2022 22:17:19 GMT",
+     "content_length": 593175
+    }
    },
    "word": {
     "firma": {
@@ -1493,14 +1572,18 @@
    "entidad": "Sinaloa",
    "nombre": "Ley de Vivienda",
    "pdf": {
-    "firma": null,
-    "sha256_prefijo": "7442f0900a30298999d359095cb1dde3a59bc202ef09b697e14c231a51bd52f9",
-    "bytes_prefijo": 262144
+    "firma": {
+     "etag": "W/\"86e5b-1556519117",
+     "last_modified": "Tue, 15 Sep 2026 21:21:30 GMT",
+     "content_length": 552539
+    }
    },
    "word": {
-    "firma": null,
-    "sha256_prefijo": "076a5e455150b55a6b83e2dc2ee99a1dd7eabcf4c323c9865cd315966edbcd8e",
-    "bytes_prefijo": 73952
+    "firma": {
+     "etag": "W/\"120e0-1865584760",
+     "last_modified": "Tue, 15 Sep 2026 21:21:30 GMT",
+     "content_length": 73952
+    }
    }
   },
   "Sinaloa/85": {
@@ -1508,13 +1591,18 @@
    "entidad": "Sinaloa",
    "nombre": "Ley del Instituto de Evaluación Educativa",
    "pdf": {
-    "firma": null,
-    "sha256_prefijo": "08944fb756286b74058b26458303f805c16d5ef53f94c8024280579243bb70f6",
-    "bytes_prefijo": 48672
+    "firma": {
+     "etag": "W/\"be20-2407460348",
+     "last_modified": "Wed, 18 Sep 2019 21:09:12 GMT",
+     "content_length": 48672
+    }
    },
    "word": {
-    "firma": null,
-    "error": "URLError"
+    "firma": {
+     "etag": "W/\"6622-4185082225",
+     "last_modified": "Thu, 24 Oct 2019 21:15:58 GMT",
+     "content_length": 26146
+    }
    }
   },
   "Sinaloa/87": {
@@ -1529,9 +1617,11 @@
     }
    },
    "word": {
-    "firma": null,
-    "sha256_prefijo": "13792bb5cf8974fdca62873f2d5c0b2f8184fc1a7ad1654cbe5bbffb3911991c",
-    "bytes_prefijo": 17420
+    "firma": {
+     "etag": "W/\"440c-1979585375",
+     "last_modified": "Thu, 24 Oct 2019 21:16:41 GMT",
+     "content_length": 17420
+    }
    }
   },
   "Sinaloa/88": {
@@ -1546,9 +1636,11 @@
     }
    },
    "word": {
-    "firma": null,
-    "sha256_prefijo": "9317959e2f31827726d29d07724b3a68fbd473cc34bf26bf6f53c1d5f0427b40",
-    "bytes_prefijo": 262144
+    "firma": {
+     "etag": "W/\"49400-1047118807",
+     "last_modified": "Wed, 09 Sep 2026 21:07:17 GMT",
+     "content_length": 300032
+    }
    }
   },
   "Sinaloa/89": {
@@ -1556,9 +1648,11 @@
    "entidad": "Sinaloa",
    "nombre": "Ley del Servicio de Administración Tributaria",
    "pdf": {
-    "firma": null,
-    "sha256_prefijo": "96d3e17263af6b2c2a51726e0b91b2e2d5032b97937bfa8fb693355a83fe978f",
-    "bytes_prefijo": 262144
+    "firma": {
+     "etag": "W/\"4e9a6-4183567844",
+     "last_modified": "Wed, 18 Sep 2019 21:09:13 GMT",
+     "content_length": 321958
+    }
    },
    "word": {
     "firma": {
@@ -1801,13 +1895,18 @@
    "entidad": "Sinaloa",
    "nombre": "Ley Orgánica del Fondo Auxiliar para la Administración de Justicia",
    "pdf": {
-    "firma": null,
-    "sha256_prefijo": "fc55465a3033a6d34a9a3f0cf8f2d3d29d24a2492231300d570bf8f190848c80",
-    "bytes_prefijo": 33889
+    "firma": {
+     "etag": "W/\"8461-3058230916",
+     "last_modified": "Wed, 18 Sep 2019 21:09:13 GMT",
+     "content_length": 33889
+    }
    },
    "word": {
-    "firma": null,
-    "error": "URLError"
+    "firma": {
+     "etag": "W/\"5390-2670404461",
+     "last_modified": "Thu, 24 Oct 2019 21:36:46 GMT",
+     "content_length": 21392
+    }
    }
   },
   "Sinaloa/104": {
@@ -1822,9 +1921,11 @@
     }
    },
    "word": {
-    "firma": null,
-    "sha256_prefijo": "e954e8dddc9b843d2cba650f5728da84971a7c8b55dd573c304a08e642ad2d91",
-    "bytes_prefijo": 197120
+    "firma": {
+     "etag": "W/\"30200-3466972678",
+     "last_modified": "Wed, 09 Sep 2026 18:41:48 GMT",
+     "content_length": 197120
+    }
    }
   },
   "Sinaloa/105": {
@@ -1832,9 +1933,11 @@
    "entidad": "Sinaloa",
    "nombre": "Ley para el Aprovechamiento Integral de Alimentos y su Donación Altruista",
    "pdf": {
-    "firma": null,
-    "sha256_prefijo": "44c4aa9dbfde5f9fa7acda3e3119d1c9fd84625fe87a9bdf61f9a5001f99524c",
-    "bytes_prefijo": 205374
+    "firma": {
+     "etag": "W/\"3223e-133068933",
+     "last_modified": "Wed, 18 Sep 2019 21:09:13 GMT",
+     "content_length": 205374
+    }
    },
    "word": {
     "firma": {
@@ -1849,14 +1952,18 @@
    "entidad": "Sinaloa",
    "nombre": "Ley para el Desarrollo de la Competitividad de las Micro, Pequeñas y Medianas Empresas",
    "pdf": {
-    "firma": null,
-    "sha256_prefijo": "971bf54ed2383e2efd30e30e6fd091ae5e39be3a3fd3f625c1ca41193b7138e8",
-    "bytes_prefijo": 262144
+    "firma": {
+     "etag": "W/\"85ae0-1130097034",
+     "last_modified": "Thu, 20 Nov 2025 20:26:40 GMT",
+     "content_length": 547552
+    }
    },
    "word": {
-    "firma": null,
-    "sha256_prefijo": "f71e51bf0420911ae7960311c36cf8b52217b9ffd3a2edd06836d077c5d294b3",
-    "bytes_prefijo": 56699
+    "firma": {
+     "etag": "W/\"dd7b-2627790099",
+     "last_modified": "Thu, 20 Nov 2025 20:26:40 GMT",
+     "content_length": 56699
+    }
    }
   },
   "Sinaloa/107": {
@@ -1864,14 +1971,18 @@
    "entidad": "Sinaloa",
    "nombre": "Ley para el Fomento de la Actividad Artesanal",
    "pdf": {
-    "firma": null,
-    "sha256_prefijo": "c48397583b14a661abbf2c9ff578c5ab83f8d095fe22a41a1134f77d36e7d160",
-    "bytes_prefijo": 133124
+    "firma": {
+     "etag": "W/\"20804-1611033071",
+     "last_modified": "Wed, 18 Sep 2019 21:09:13 GMT",
+     "content_length": 133124
+    }
    },
    "word": {
-    "firma": null,
-    "sha256_prefijo": "f4c02475d216d6ecf9af9e3523e5879fdd2047685a9d508304e91e64021e0971",
-    "bytes_prefijo": 33387
+    "firma": {
+     "etag": "W/\"826b-1263621038",
+     "last_modified": "Thu, 24 Oct 2019 21:44:30 GMT",
+     "content_length": 33387
+    }
    }
   },
   "Sinaloa/108": {
@@ -1879,14 +1990,18 @@
    "entidad": "Sinaloa",
    "nombre": "Ley para el Fomento del Turismo",
    "pdf": {
-    "firma": null,
-    "sha256_prefijo": "99e6e00db17a1e09d9cf3fdeabaed72810b807774951c91163a626cf503a54c7",
-    "bytes_prefijo": 262144
+    "firma": {
+     "etag": "W/\"44808-3142913379",
+     "last_modified": "Wed, 03 Jun 2026 21:53:11 GMT",
+     "content_length": 280584
+    }
    },
    "word": {
-    "firma": null,
-    "sha256_prefijo": "a7af4d8218a921cd5437484f5fee72dbf94b795addd23b5a28b25981f80f31a5",
-    "bytes_prefijo": 24188
+    "firma": {
+     "etag": "W/\"5e7c-3142913379",
+     "last_modified": "Wed, 03 Jun 2026 21:53:11 GMT",
+     "content_length": 24188
+    }
    }
   },
   "Sinaloa/109": {
@@ -1894,14 +2009,18 @@
    "entidad": "Sinaloa",
    "nombre": "Ley para Impulsar la Productividad y Competitividad de la Economía",
    "pdf": {
-    "firma": null,
-    "sha256_prefijo": "5563e2a2bcc40eb7c16660c8087cf7ba183ef502caf053ffb8de3840962307ba",
-    "bytes_prefijo": 138196
+    "firma": {
+     "etag": "W/\"21bd4-1916870547",
+     "last_modified": "Wed, 18 Sep 2019 21:09:13 GMT",
+     "content_length": 138196
+    }
    },
    "word": {
-    "firma": null,
-    "sha256_prefijo": "3f2e50399d7904dc4f1c35d86ea947e1f22adf182d5eafe27564c56c5e93201d",
-    "bytes_prefijo": 37289
+    "firma": {
+     "etag": "W/\"91a9-3243336682",
+     "last_modified": "Thu, 24 Oct 2019 21:46:26 GMT",
+     "content_length": 37289
+    }
    }
   },
   "Sinaloa/110": {
@@ -1909,14 +2028,18 @@
    "entidad": "Sinaloa",
    "nombre": "Ley para la Administración de Bienes Asegurados, Decomisados o Abandonados",
    "pdf": {
-    "firma": null,
-    "sha256_prefijo": "0a4e6b6a5ac594395add1c3344c7086c516de03a250972d4b18e20b9064c129e",
-    "bytes_prefijo": 189455
+    "firma": {
+     "etag": "W/\"2e40f-964635764",
+     "last_modified": "Wed, 18 Sep 2019 21:09:13 GMT",
+     "content_length": 189455
+    }
    },
    "word": {
-    "firma": null,
-    "sha256_prefijo": "cd1ceb44dd124ebea40078225ff9a87b683fb803b6a7d6ebe71022b92854908c",
-    "bytes_prefijo": 38166
+    "firma": {
+     "etag": "W/\"9516-375026481",
+     "last_modified": "Thu, 24 Oct 2019 21:47:13 GMT",
+     "content_length": 38166
+    }
    }
   },
   "Sinaloa/111": {
@@ -2026,9 +2149,11 @@
     }
    },
    "word": {
-    "firma": null,
-    "sha256_prefijo": "bbdef97f6b81e4b511ab74675a33ead77af5fe7b9e6ec8e41a1d8ec4416799fd",
-    "bytes_prefijo": 46145
+    "firma": {
+     "etag": "W/\"b441-2412135045",
+     "last_modified": "Thu, 24 Oct 2019 21:54:15 GMT",
+     "content_length": 46145
+    }
    }
   },
   "Sinaloa/117": {
@@ -2043,9 +2168,11 @@
     }
    },
    "word": {
-    "firma": null,
-    "sha256_prefijo": "3151fc3e678e1e95f703f9a99475c1502418bf860fbe963b6aaf63e560401b20",
-    "bytes_prefijo": 57515
+    "firma": {
+     "etag": "W/\"e0ab-3676784372",
+     "last_modified": "Thu, 24 Oct 2019 21:54:39 GMT",
+     "content_length": 57515
+    }
    }
   },
   "Sinaloa/118": {
@@ -2300,8 +2427,11 @@
    "entidad": "Sinaloa",
    "nombre": "Ley Reglamentaria de la Fracción III, del Artículo 104 de la Constitución Política",
    "pdf": {
-    "firma": null,
-    "error": "URLError"
+    "firma": {
+     "etag": "W/\"f28d-1223839046",
+     "last_modified": "Wed, 18 Sep 2019 21:09:13 GMT",
+     "content_length": 62093
+    }
    },
    "word": {
     "firma": {
@@ -2316,14 +2446,18 @@
    "entidad": "Sinaloa",
    "nombre": "Ley Reglamentaria del Artículo 154 Reformado de la Constitución Política del Estado",
    "pdf": {
-    "firma": null,
-    "sha256_prefijo": "069bab135504498e1b7e1185b5fe28369e5947c9f759c55b341022a9521d9604",
-    "bytes_prefijo": 30035
+    "firma": {
+     "etag": "W/\"7553-1374256135",
+     "last_modified": "Wed, 18 Sep 2019 21:09:13 GMT",
+     "content_length": 30035
+    }
    },
    "word": {
-    "firma": null,
-    "sha256_prefijo": "22478b28ffdd24866ddf0e7b52835f9e92c966073a054c915bcb8fc1625128da",
-    "bytes_prefijo": 20580
+    "firma": {
+     "etag": "W/\"5064-1888651527",
+     "last_modified": "Thu, 24 Oct 2019 23:28:43 GMT",
+     "content_length": 20580
+    }
    }
   },
   "Sinaloa/134": {
@@ -2331,14 +2465,18 @@
    "entidad": "Sinaloa",
    "nombre": "Ley sobre el Régimen de Propiedad en Condominio de Inmuebles",
    "pdf": {
-    "firma": null,
-    "sha256_prefijo": "5ad8a21c826a0875fb886a3e0f4b7e6e9c56c765e180aed9f6ed6122c1f92f60",
-    "bytes_prefijo": 83826
+    "firma": {
+     "etag": "W/\"14772-3867418861",
+     "last_modified": "Wed, 18 Sep 2019 21:09:13 GMT",
+     "content_length": 83826
+    }
    },
    "word": {
-    "firma": null,
-    "sha256_prefijo": "35728df949023056435730fabd756fdda04cec36b4d24612811fb566171b20fe",
-    "bytes_prefijo": 38716
+    "firma": {
+     "etag": "W/\"973c-1384591791",
+     "last_modified": "Thu, 24 Oct 2019 23:32:54 GMT",
+     "content_length": 38716
+    }
    }
   },
   "Sinaloa/135": {
@@ -2346,14 +2484,18 @@
    "entidad": "Sinaloa",
    "nombre": "Ley sobre el Sistema Estatal de Asistencia Social",
    "pdf": {
-    "firma": null,
-    "sha256_prefijo": "4f06295be3c64d77e439aef1e3a82137fde9824b9808655da6e97af67c327533",
-    "bytes_prefijo": 173102
+    "firma": {
+     "etag": "W/\"2a42e-3842045059",
+     "last_modified": "Wed, 18 Sep 2019 21:09:13 GMT",
+     "content_length": 173102
+    }
    },
    "word": {
-    "firma": null,
-    "sha256_prefijo": "36285a5154041307804ea95300cc1b8d7e131d129a6d17d764f18a1bd0155064",
-    "bytes_prefijo": 33497
+    "firma": {
+     "etag": "W/\"82d9-1516275912",
+     "last_modified": "Thu, 24 Oct 2019 23:30:33 GMT",
+     "content_length": 33497
+    }
    }
   },
   "Sinaloa/136": {
@@ -2361,14 +2503,18 @@
    "entidad": "Sinaloa",
    "nombre": "Ley sobre Inmuebles del Estado y Municipios",
    "pdf": {
-    "firma": null,
-    "sha256_prefijo": "2ec1bce167579af187f6fc4c321b64644e37e505b65c743dfe0f9fde88b90d4a",
-    "bytes_prefijo": 47541
+    "firma": {
+     "etag": "W/\"b9b5-116665672",
+     "last_modified": "Wed, 18 Sep 2019 21:09:13 GMT",
+     "content_length": 47541
+    }
    },
    "word": {
-    "firma": null,
-    "sha256_prefijo": "761f1797a1d0fa0ff8fbc7f7043db5fe8773aff08060d24e7f299e3eb6292f4a",
-    "bytes_prefijo": 24993
+    "firma": {
+     "etag": "W/\"61a1-1600442440",
+     "last_modified": "Thu, 24 Oct 2019 23:31:53 GMT",
+     "content_length": 24993
+    }
    }
   },
   "Sinaloa/137": {
@@ -2376,14 +2522,18 @@
    "entidad": "Sinaloa",
    "nombre": "Ley sobre Operación y Funcionamiento de Establecimientos Destinados a la Producción, Distribución, Venta y Consumo de Bebidas Alcohólicas",
    "pdf": {
-    "firma": null,
-    "sha256_prefijo": "a3be7038840aebdd5ce65fd62cffe854ea07dcd3353f4099932fb207c44144ca",
-    "bytes_prefijo": 262144
+    "firma": {
+     "etag": "W/\"44680-988006714",
+     "last_modified": "Wed, 10 Jan 2024 23:04:07 GMT",
+     "content_length": 280192
+    }
    },
    "word": {
-    "firma": null,
-    "sha256_prefijo": "9f8e17aa1f7949f1a4392bd55ec83f780d2c74b26a596ce1abde0cfe1795086c",
-    "bytes_prefijo": 52367
+    "firma": {
+     "etag": "W/\"cc8f-988006714",
+     "last_modified": "Wed, 10 Jan 2024 23:04:07 GMT",
+     "content_length": 52367
+    }
    }
   },
   "Sinaloa/138": {
@@ -2391,14 +2541,18 @@
    "entidad": "Sinaloa",
    "nombre": "Ley para la Dotación Gratuita de Uniformes, Calzado Deportivo y Útiles Escolares",
    "pdf": {
-    "firma": null,
-    "sha256_prefijo": "7719b3af945105e82caafc0edcad5e84ca94b15fbe5ff4cfca6ef7d12f6d8f41",
-    "bytes_prefijo": 122090
+    "firma": {
+     "etag": "W/\"1dcea-1536643605",
+     "last_modified": "Sat, 15 Aug 2020 18:48:08 GMT",
+     "content_length": 122090
+    }
    },
    "word": {
-    "firma": null,
-    "sha256_prefijo": "9c0d15ead561693cbe39f872885f83c66a887c73d26ebd8398effea395e74b4d",
-    "bytes_prefijo": 49647
+    "firma": {
+     "etag": "W/\"c1ef-568921740",
+     "last_modified": "Sat, 15 Aug 2020 18:48:08 GMT",
+     "content_length": 49647
+    }
    }
   },
   "Sinaloa/159": {
@@ -2406,14 +2560,18 @@
    "entidad": "Sinaloa",
    "nombre": "Ley para Prevenir, Atender y Reparar Integralmente el Desplazamiento Forzado Interno",
    "pdf": {
-    "firma": null,
-    "sha256_prefijo": "c94e546c271d69e970e499724e54794b5294e1b2fcf5631d8a83f0bf8d81d79d",
-    "bytes_prefijo": 262144
+    "firma": {
+     "etag": "W/\"a0124-288471636",
+     "last_modified": "Wed, 03 Nov 2021 20:51:05 GMT",
+     "content_length": 655652
+    }
    },
    "word": {
-    "firma": null,
-    "sha256_prefijo": "271c394a533a321cca9b8a500e6032bb34457e63495be96925b7cdaabb120cac",
-    "bytes_prefijo": 46541
+    "firma": {
+     "etag": "W/\"b5cd-1238371427",
+     "last_modified": "Wed, 03 Nov 2021 20:51:29 GMT",
+     "content_length": 46541
+    }
    }
   },
   "Sinaloa/160": {
@@ -2421,9 +2579,11 @@
    "entidad": "Sinaloa",
    "nombre": "Ley Estatal de Cambio Climático",
    "pdf": {
-    "firma": null,
-    "sha256_prefijo": "947a6da95c11be53c8a700bdf98dc7fbd00fa5ba2a12de700ca19c87a38ff74d",
-    "bytes_prefijo": 262144
+    "firma": {
+     "etag": "W/\"5c447-3331766524",
+     "last_modified": "Fri, 11 Dec 2020 22:13:56 GMT",
+     "content_length": 377927
+    }
    },
    "word": {
     "firma": {
@@ -2521,9 +2681,11 @@
     }
    },
    "word": {
-    "firma": null,
-    "sha256_prefijo": "635d282e299434e84678adfba770c5a53a46a23c68bdf03ceece2d924fafc528",
-    "bytes_prefijo": 62013
+    "firma": {
+     "etag": "W/\"f23d-1414657989",
+     "last_modified": "Tue, 04 Oct 2022 16:14:41 GMT",
+     "content_length": 62013
+    }
    }
   },
   "Sinaloa/166": {
@@ -2531,9 +2693,11 @@
    "entidad": "Sinaloa",
    "nombre": "Ley de Archivos",
    "pdf": {
-    "firma": null,
-    "sha256_prefijo": "2ccee051730a4b41418b38bb190859e523765796a3359b30c1b2fc78e075edf0",
-    "bytes_prefijo": 262144
+    "firma": {
+     "etag": "W/\"5e500-3649059378",
+     "last_modified": "Thu, 18 Sep 2025 21:32:03 GMT",
+     "content_length": 386304
+    }
    },
    "word": {
     "firma": {
@@ -2643,9 +2807,11 @@
    "entidad": "Sinaloa",
    "nombre": "Ley de Responsabilidad Patrimonial para el Estado de Sinaloa y sus Municipios",
    "pdf": {
-    "firma": null,
-    "sha256_prefijo": "b98e36938a64b93cb8816a79b5b59a9bd0370b837272df2070dbebee280c338e",
-    "bytes_prefijo": 262144
+    "firma": {
+     "etag": "W/\"b9414-3226007998",
+     "last_modified": "Wed, 10 Jan 2024 19:07:09 GMT",
+     "content_length": 758804
+    }
    },
    "word": {
     "firma": {
