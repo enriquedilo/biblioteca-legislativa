@@ -1,6 +1,6 @@
 # Biblioteca Federal
 
-Cámara de Diputados: índices vigentes capturados individualmente. 453 identidades; la compilación no certifica vigencia jurídica.
+Cámara de Diputados: índices vigentes capturados individualmente. 454 identidades; la compilación no certifica vigencia jurídica.
 
 [Avance](AVANCE.md) · [Piloto](reportes/piloto.md)
 
@@ -383,7 +383,7 @@ Sin índices de búsqueda ni articulado. URLs individuales y SHA-256 en metadata
 | 373 | Reg_LSPCAPF | REGLAMENTO de la Ley del Servicio Profesional de Carrera en la Administración Pública Federal | [Markdown](ordenamientos/373/versiones/6d3bc53ce02947da27398e9f90b2b6253953fa34eb9a1eb43e9f7758c547550a/texto.md) · procesado_con_incidencias |
 | 374 | Reg_LSPEE_MA | REGLAMENTO de la Ley del Servicio Público de Energía Eléctrica, en Materia de Aportaciones | [Markdown](ordenamientos/374/versiones/e0fc00c09dfebfc211db7f0450f0a55afc268a0c9bef3d7ade1ae7d7207f548b/texto.md) · procesado_con_incidencias |
 | 375 | Reg_LFA | REGLAMENTO de la Ley Federal de Archivos | [Markdown](ordenamientos/375/versiones/aa474be0f4baac7902daf22a6e8949cbb529d9a85c871e7242a20310763e060d/texto.md) · procesado_con_incidencias |
-| 376 | Reg_LFAFE | REGLAMENTO de la Ley Federal de Armas de Fuego y Explosivos | [Markdown](ordenamientos/376/versiones/5f1a8c2456aeb5bd79d4e4e9d6d1e5dce94ef3ae12b8b6a108545fd86e5031d1/texto.md) · procesado_con_incidencias |
+| 376 | Reg_LFAFE_1972 | **ABROGADO — REGLAMENTO de la Ley Federal de Armas de Fuego y Explosivos (DOF 6-5-1972)** (sustituido por ID 454) | [Markdown](ordenamientos/376/versiones/5f1a8c2456aeb5bd79d4e4e9d6d1e5dce94ef3ae12b8b6a108545fd86e5031d1/texto.md) · procesado_con_incidencias |
 | 377 | Reg_LFCine | REGLAMENTO de la Ley Federal de Cinematografía | [Markdown](ordenamientos/377/versiones/c8ad55019d8bcd5e0641a990e3921bec9d265bf5be880bbacef1691df95bc58f/texto.md) · procesado_con_incidencias |
 | 378 | Reg_LFCE | REGLAMENTO de la Ley Federal de Competencia Económica | [Markdown](ordenamientos/378/versiones/15976b2e0ecaf76bb87fba36008aee660b627b8f4a68dc030666b97f3381ec83/texto.md) · procesado_con_incidencias |
 | 379 | Reg_LFCP | REGLAMENTO de la Ley Federal de Correduría Pública | [Markdown](ordenamientos/379/versiones/4c208abe3a350f2a95fc40623f47cd42396f612c33cac4bc5bdffc682db11295/texto.md) · procesado_con_incidencias |
@@ -461,3 +461,4 @@ Sin índices de búsqueda ni articulado. URLs individuales y SHA-256 en metadata
 | 451 | Reg_LFIF_Art95 | REGLAMENTO del Artículo 95 de la Ley Federal de Instituciones de Fianzas, para el Cobro de Fianzas Otorgadas a Favor de la Federación, del Distrito Federal, de los Estados y de los Municipios, Distintas de las que Garantizan Obligaciones Fiscales Federales a cargo de Terceros | [Markdown](ordenamientos/451/versiones/519e13d8551dd5f085e799d00a63e04a5d5dc6a20cc48abc3c8f501787a6bfd7/texto.md) · procesado_con_incidencias |
 | 452 | Reg_CComer_MPSC | REGLAMENTO del Código de Comercio en Materia de Prestadores de Servicios de Certificación | [Markdown](ordenamientos/452/versiones/75e473401920be2137cf4360b2ac689c0aa6683c20671529f819c2ce393699fe/texto.md) · procesado_con_incidencias |
 | 453 | Reg_CFF | REGLAMENTO del Código Fiscal de la Federación | [Markdown](ordenamientos/453/versiones/34919f5783595a22a329e6df0374db304c89caf65ef7b806f71d00987d8be841/texto.md) · piloto_aprobado |
+| 454 | Reg_LFAFE | REGLAMENTO de la Ley Federal de Armas de Fuego y Explosivos (DOF 20-11-2026; abroga ID 376) | [Markdown](ordenamientos/454/versiones/efff1df5a5aaa23fcd13d61c6e0150c248e4ce43ad2ddc2d025ee5948ee8f9e2/texto.md) · procesado_con_incidencias |

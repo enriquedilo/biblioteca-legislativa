@@ -1,0 +1,82 @@
+{
+  "id": 143,
+  "nombre_catalogo": "Ley del Sistema Estatal de Seguridad Pública del Estado de Nayarit",
+  "nombre_oficial": "LEY DEL SISTEMA ESTATAL DE SEGURIDAD PÚBLICA DEL ESTADO DE NAYARIT",
+  "nombre_oficial_pendiente_de_cotejo": false,
+  "fuente": "https://congresonayarit.gob.mx/legislacion-estatal/",
+  "urls": {
+    "pdf": "https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/sistema_estatal_de_seguridad_publica_ley_del.pdf",
+    "word": "https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/sistema_estatal_de_seguridad_publica_ley_del.docx"
+  },
+  "fecha_descarga": "2026-12-15T16:12:47.621117+00:00",
+  "fecha_catalogo_sin_interpretar": null,
+  "ultima_reforma": null,
+  "evidencia_encabezado": [
+    "Ley publicada en la Sección Séptima del Periódico Oficial, Órgano del Gobierno del Estado de Nayarit, el viernes 6 de noviembre de 2026."
+  ],
+  "hash_sha256": {
+    "pdf": "73fca76f7bb6d76dd5fa7d0e4debb3bc8b42d8e0f59abf41b3e7f0a34faf3612",
+    "word": "f977c3713df8560bbc46a6d8e1fd1b3c9d1f61f8d2ba62725edd4ea55dcd7b00"
+  },
+  "version": "581ea2316c4676ab92596cb14a8c4f011e2490377c51993a8ca2b3a3170c1a1c",
+  "origen_markdown": "PDF original; conserva texto, numeración impresa, fracciones, transitorios y notas",
+  "estatus": "Incluido en catálogo de Nayarit; abroga la ley del ID 121 (segundo transitorio); vigencia jurídica no certificada",
+  "validacion": "Conversión conservada; cotejo Word/PDF con incidencias",
+  "fecha_revision_conversion": "2026-12-15T16:12:47.621117+00:00",
+  "conversor": "Poppler pdftotext -layout / controles de Sinaloa adaptados a Nayarit v2",
+  "decreto_numero": null,
+  "po_publicacion": {
+    "numero": null,
+    "edicion": null,
+    "fecha": "2026-11-06",
+    "seccion": "Sección Séptima"
+  },
+  "reformas": [],
+  "abroga": [
+    {
+      "nombre": "Ley del Sistema Estatal de Seguridad Pública",
+      "po_numero": null,
+      "fecha": "2009-05-23",
+      "decreto": null,
+      "entidad": "Nayarit",
+      "id": 121,
+      "version": "97e25875ae6c185a54e3fe5cce07c03b1c933cb0c0c0c621cde7bda62b6bb196",
+      "url_pdf": "https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/ordenamientos_abrogados/sistema_estatal_de_seguridad_publica_ley_de.pdf",
+      "evidencia": {
+        "entidad": "Nayarit",
+        "id": 143,
+        "version": "581ea2316c4676ab92596cb14a8c4f011e2490377c51993a8ca2b3a3170c1a1c",
+        "url_pdf": "https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/sistema_estatal_de_seguridad_publica_ley_del.pdf",
+        "pagina_pdf": 103,
+        "texto": "Segundo. Se abroga la Ley del Sistema Estatal de Seguridad Pública, publicada el veintitrés de mayo de dos mil nueve en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit."
+      }
+    }
+  ],
+  "slug": "ley-del-sistema-estatal-de-seguridad-publica-del-estado-de-nayarit",
+  "url_pdf": "https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/sistema_estatal_de_seguridad_publica_ley_del.pdf",
+  "url_word": "https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/sistema_estatal_de_seguridad_publica_ley_del.docx",
+  "seccion_sitio": "Leyes",
+  "secciones_sitio": [
+    "Leyes"
+  ],
+  "nombre_catalogo_sitio": "115. Sistema Estatal de Seguridad Pública del Estado de Nayarit (Ley del)",
+  "orden": "estatal",
+  "regimen": "general",
+  "tipo": "ley",
+  "estado_vigencia": "vigente",
+  "entrada_en_vigor": {
+    "fecha": null,
+    "regla": "Primero. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.",
+    "pagina_pdf": 103
+  },
+  "regimen_transitorio": [
+    {
+      "pagina_pdf": 103,
+      "texto": "Las disposiciones reglamentarias, administrativas y demás instrumentos normativos expedidos con fundamento en la Ley que se abroga continuarán aplicándose, en lo que no se opongan a la presente Ley y a la Ley General del Sistema Nacional de Seguridad Pública, hasta en tanto sean modificados, sustituidos o dejados sin efectos por las autoridades competentes."
+    },
+    {
+      "pagina_pdf": 104,
+      "texto": "Sexto. Los procedimientos iniciados con anterioridad a la entrada en vigor de la presente Ley continuarán sustanciándose y resolviéndose conforme a las disposiciones vigentes al momento de su inicio, hasta su conclusión."
+    }
+  ]
+}

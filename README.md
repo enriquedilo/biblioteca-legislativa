@@ -14,23 +14,25 @@ trazabilidad de página, validada e indexada a nivel de artículo.
 
 | Acervo | Ordenamientos | Artículos de cuerpo | Transitorios | Secciones | Notas de reforma |
 |---|---:|---:|---:|---:|---:|
-| Federal | 447 | 58,813 | 18,037 | — | 35,403 |
-| Sinaloa | 151 | 18,912 | 3,268 | — | 4,752 |
-| Nayarit | 141 | 17,144 | 2,527 | — | 5,477 |
+| Federal | 448 | 58,957 | 18,057 | — | 35,498 |
+| Sinaloa | 151 | 18,912 | 3,279 | — | 4,754 |
+| Nayarit | 142 | 17,273 | 2,538 | — | 5,477 |
 | IEEN | 60 | 2,182 | 88 | 264 | 76 |
-| **Total** | **799** | **97,051** | **23,920** | **264** | **45,708** |
+| **Total** | **801** | **97,324** | **23,962** | **264** | **45,805** |
 
-Cifras al 8 de diciembre de 2026, tomadas de `<Acervo>/indices/articulado_resumen.json`.
+Cifras al 15 de diciembre de 2026, tomadas de `<Acervo>/indices/articulado_resumen.json`.
 
 - **Federal**: compilación de leyes federales vigentes de la Cámara de
-  Diputados. 447 de los 453 ordenamientos catalogados: la Constitución, 9
-  códigos, 302 leyes —ordinarias, generales y orgánicas—, 134 reglamentos y una
-  ordenanza.
+  Diputados. 448 de los 454 ordenamientos catalogados: la Constitución, 9
+  códigos, 302 leyes —ordinarias, generales y orgánicas—, 135 reglamentos y una
+  ordenanza. Incluye el ID 376 (Reglamento de la Ley Federal de Armas de Fuego y
+  Explosivos de 1972), abrogado y conservado para trabajo histórico; el ID 454
+  contiene el reglamento sustituto (DOF 20-11-2026).
 - **Sinaloa**: los 151 ordenamientos de la categoría «Leyes Estatales» del
   Congreso del Estado. La categoría «Leyes de Ingreso» no está incluida.
-- **Nayarit**: 141 ordenamientos del Congreso del Estado (Códigos,
+- **Nayarit**: 142 ordenamientos del Congreso del Estado (Códigos,
   Constitución, Leyes, Leyes Orgánicas, Marco Jurídico del Congreso y Marco
-  Jurídico Municipal). Incluye el ID 78 abrogado para trabajo histórico; el ID 140 contiene la ley sustituta y ambas metadata están relacionadas.
+  Jurídico Municipal). Incluye los IDs 78 y 121 abrogados para trabajo histórico; los IDs 140 y 143 contienen las leyes sustitutas y sus metadata están relacionadas.
 - **IEEN**: 60 de los 64 documentos de normatividad del Instituto: normatividad
   electoral (reglamentos y lineamientos, IDs 9 a 51) e interna (estatuto,
   manuales, procedimientos, protocolos, IDs 101 a 121). Las leyes del Congreso de

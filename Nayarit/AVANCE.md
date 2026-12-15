@@ -2,7 +2,7 @@
 
 Actualizado: 11 de noviembre de 2026
 
-**Con versión: 141 de 142 identidades.** Incluye ID 78 histórico abrogado.
+**Con versión: 142 de 143 identidades.** Incluye IDs 78 y 121 históricos abrogados.
 
 Lote 14 cerrado; archivos disponibles verificados. Catálogo agotado: no existe lote 15. ID 133 pendiente de originales; consultar incidencias.
 
@@ -191,3 +191,5 @@ Incorporación fiscal anual 2026: IDs 141 y 142 promovidos; 169 artículos y 12 
 ## 2026-11-24 — Actualización para cotejo
 
 Constitución (5): nuevo PDF de 188 páginas, 144 artículos y 436 transitorios sin cambios textuales detectados respecto de la versión anterior. Conservación validada; sin OCR. Versión y originales previos conservados. Incidencias Word/PDF y metadata registradas. Rama actualizacion/2026-11-24; pendiente de cotejo y merge. Véase vigilancia/conversiones/2026-11-24/REPORTE.md.
+
+Actualización 2026-12-15: ID 143 cargado (Ley del Sistema Estatal de Seguridad Pública del Estado de Nayarit, P.O. 6-11-2026); ID 121 conservado y marcado abrogado, con URLs trasladadas a Ordenamientos Abrogados (SHA-256 idénticos). 129 artículos y 11 transitorios nuevos. Reporte: `vigilancia/conversiones/2026-12-15/REPORTE.md`.
