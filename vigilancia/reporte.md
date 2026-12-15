@@ -1,24 +1,45 @@
 # Vigilancia de reformas
 
-Corrida: 2026-12-08 16:14 UTC · 151 ordenamientos revisados · 189s
+Corrida: 2026-12-15 12:07 UTC · 739 ordenamientos revisados · 2477s
 
-**6 archivo(s) cambiaron.** Requiere conversión y validación: pasa este reporte al pipeline de mantenimiento.
+**2 archivo(s) cambiaron.** Requiere conversión y validación: pasa este reporte al pipeline de mantenimiento.
 
 ## Archivo modificado en el sitio oficial
 
 | Entidad | ID | Ordenamiento | Archivo | Detalle |
 |---|---:|---|---|---|
-| Sinaloa | 42 | Ley de Gobierno Municipal | pdf | sha publicado ba27a4a2e568… != archivado cbbed54a8fb5… |
-| Sinaloa | 42 | Ley de Gobierno Municipal | word | sha publicado 810e3834bc7b… != archivado 5460efb06359… |
+| Federal | 376 | REGLAMENTO de la Ley Federal de Armas de Fuego y Explosivos | pdf | sha publicado 9cf1ba0494da… != archivado 9fedca5f25e5… |
+| Federal | 376 | REGLAMENTO de la Ley Federal de Armas de Fuego y Explosivos | word | sha publicado f32d74afd1fe… != archivado 7548a3452c61… |
 
-## Cambio ya detectado, acervo aún sin actualizar
+## El catálogo dejó de enlazar el archivo archivado
 
 | Entidad | ID | Ordenamiento | Archivo | Detalle |
 |---|---:|---|---|---|
-| Sinaloa | 7 | Código Penal | pdf | el archivo publicado sigue difiriendo del archivado (d605522386ec… != 1273ab71e464…) |
-| Sinaloa | 7 | Código Penal | word | el archivo publicado sigue difiriendo del archivado (05a633d8aea2… != 4e34b4b5c843…) |
-| Sinaloa | 9 | Constitución Política del Estado de Sinaloa | pdf | el archivo publicado sigue difiriendo del archivado (f58590a30910… != 4b4e32aadbd4…) |
-| Sinaloa | 9 | Constitución Política del Estado de Sinaloa | word | el archivo publicado sigue difiriendo del archivado (30a2b1cbc88c… != 11c3d146070f…) |
+| Nayarit | 121 | Ley de Sistema Estatal de Seguridad Pública | — | el catálogo ya no enlaza este archivo: el sitio publicó otro y la URL archivada quedó congelada |
+
+## La página de catálogo cambió
+
+| Entidad | ID | Ordenamiento | Archivo | Detalle |
+|---|---:|---|---|---|
+| Nayarit | — | — | — | el catálogo cambió — alta (4): sistema_estatal_de_seguridad_publica_ley_del.docx, sistema_estatal_de_seguridad_publica_ley_del.pdf, sistema_estatal_de_seguridad_publica_ley_de.doc, sistema_estatal_de_seguridad_publica_ley_de.pdf; baja (2): sistema_estatal_de_seguridad_publica_ley_de.doc, sistema_estatal_de_seguridad_publica_ley_de.pdf |
+| Federal | — | — | — | el catálogo cambió — alta (3): Reg_LFAFE_1972.doc, Reg_LFAFE_1972.pdf, Reg_LFAFE_orig_20nov26.doc |
+
+## No se pudo leer el archivo
+
+| Entidad | ID | Ordenamiento | Archivo | Detalle |
+|---|---:|---|---|---|
+| Sinaloa | 33 | Ley de Entidades Paraestatales | pdf | URLError |
+| Sinaloa | 35 | Ley de Extinción de Dominio | word | URLError |
+| Sinaloa | 42 | Ley de Gobierno Municipal | word | URLError |
+| Sinaloa | 53 | Ley de los Derechos de las Personas Adultas Mayores | word | URLError |
+| Sinaloa | 65 | Ley de Pensiones | word | URLError |
+| Sinaloa | 78 | Ley de Responsabilidades de los Servidores Públicos | word | URLError |
+| Sinaloa | 91 | Ley del Sistema de Medios de Impugnación en Materia Electora | word | URLError |
+| Sinaloa | 104 | Ley Orgánica del Poder Judicial | word | URLError |
+| Sinaloa | 117 | Ley para la Protección, Apoyo y Promoción a la Lactancia Mat | word | URLError |
+| Sinaloa | 130 | Ley que Regula la Prevención y el Control de las Adicciones | word | URLError |
+| Sinaloa | 163 | Ley de Fomento y Protección del Maíz Nativo | word | URLError |
+| Sinaloa | 177 | Ley para Prevenir, Investigar y Sancionar el Delito de Extor | pdf | URLError |
 
 ---
 
