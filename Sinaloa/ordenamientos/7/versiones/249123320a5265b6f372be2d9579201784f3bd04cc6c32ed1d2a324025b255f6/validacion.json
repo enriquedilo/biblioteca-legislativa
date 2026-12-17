@@ -952,5 +952,39 @@
       "motivo": "El conversor de Sinaloa (bin/biblioteca.py) no genera ultima_reforma estructurada, decreto_numero, po_publicacion, reformas ni abroga; la versión anterior sí los tenía (pase de metadatos aparte). ultima_reforma queda como texto impreso.",
       "version_anterior": "eba064f96b3765e06426992f12746f63f8fab3438b5d6cb2d376cb15f6d9ff7f"
     }
-  ]
+  ],
+  "metadatos_normativos": {
+    "estado": "parcial: campos no localizados o estructura impresa no representable en el objeto solicitado",
+    "incidencias": [
+      {
+        "campo": "abroga",
+        "motivo": "No se extrajo abrogación nominativa expresa en transitorios; no se convierten derogaciones genéricas en abrogaciones."
+      }
+    ],
+    "evidencia": {
+      "decreto_numero": {
+        "pagina": 1,
+        "texto": "DECRETO NÚMERO 539"
+      },
+      "po_publicacion": {
+        "pagina": 1,
+        "texto": "Publicado en el P.O. No. 131 del 28 de Octubre de 1992"
+      },
+      "ultima_reforma": {
+        "pagina": 1,
+        "texto": "Última reforma publicada en el P.O. No. 143, del 30 de noviembre de 2026."
+      },
+      "abroga": []
+    },
+    "extractor": "bin/sinaloa_metadatos.py",
+    "heredado_de_version_anterior": {
+      "version": "eba064f96b3765e06426992f12746f63f8fab3438b5d6cb2d376cb15f6d9ff7f",
+      "campos": [
+        "decreto_numero",
+        "po_publicacion"
+      ],
+      "criterio": "Campos que no cambian con una reforma, tomados de la versión cotejada anterior tras comprobar que siguen impresos."
+    },
+    "fecha_extraccion": "2026-12-09T21:00:13.542146+00:00"
+  }
 }

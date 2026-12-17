@@ -1,8 +1,8 @@
 {
   "id": 42,
   "nombre_catalogo": "Ley de Gobierno Municipal",
-  "nombre_oficial": null,
-  "nombre_oficial_pendiente_de_cotejo": true,
+  "nombre_oficial": "LEY DE GOBIERNO MUNICIPAL DEL ESTADO DE SINALOA",
+  "nombre_oficial_pendiente_de_cotejo": false,
   "fuente": "https://gaceta.congresosinaloa.gob.mx/#/leyes",
   "urls": {
     "pdf": "https://gaceta.congresosinaloa.gob.mx:3001/pdfs/leyes/Ley_42.pdf",
@@ -10,7 +10,11 @@
   },
   "fecha_descarga": "2026-12-08T16:14:45.236114+00:00",
   "fecha_catalogo_sin_interpretar": "30/11/2026",
-  "ultima_reforma": "Última reforma publicada en el P.O. No. 143, del 30 de noviembre de 2026.",
+  "ultima_reforma": {
+    "numero": "143",
+    "edicion": null,
+    "fecha": "2026-11-30"
+  },
   "evidencia_encabezado": [
     "TEXTO VIGENTE",
     "Última reforma publicada en el P.O. No. 143, del 30 de noviembre de 2026.",
@@ -30,5 +34,21 @@
   "version": "4ce1387c9dd2e02dfe8c7eefbc6201e17dbc3dc2130ac142b19f3f44a158ef6b",
   "origen_markdown": "PDF; conserva numeración impresa, notas y páginas",
   "estatus": "Incluido en catálogo de Leyes Estatales; vigencia jurídica no verificada",
-  "validacion": "pendiente de cotejo visual"
+  "validacion": "pendiente de cotejo visual",
+  "decreto_numero": "716",
+  "po_publicacion": {
+    "numero": "142",
+    "edicion": null,
+    "fecha": "2001-11-26"
+  },
+  "reformas": [],
+  "abroga": [
+    {
+      "nombre": "Ley Orgánica Municipal del Estado de Sinaloa",
+      "po_numero": "63 Bis",
+      "fecha": "1984-05-25",
+      "decreto": null
+    }
+  ],
+  "conversor": "bin/biblioteca.py v3 (metadatos: bin/sinaloa_metadatos.py, aplicado tras la conversión)"
 }
