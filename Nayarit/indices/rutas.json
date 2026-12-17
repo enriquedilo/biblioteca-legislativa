@@ -1,6 +1,6 @@
 {
  "entidad": "Nayarit",
- "generado": "2026-12-07T19:48:08.299929+00:00",
+ "generado": "2026-12-15T16:14:32.273575+00:00",
  "base_raw": "https://raw.githubusercontent.com/enriquedilo/biblioteca-legislativa/main/",
  "nota": "Rutas relativas a la raiz del repositorio, con la version vigente ya resuelta. Antepon base_raw para leer por HTTP. No uses el enlace actual/ por HTTP: es un symlink.",
  "ordenamientos": [
@@ -1229,7 +1229,24 @@
    "texto": "Nayarit/ordenamientos/121/versiones/97e25875ae6c185a54e3fe5cce07c03b1c933cb0c0c0c621cde7bda62b6bb196/texto.md",
    "metadata": "Nayarit/ordenamientos/121/versiones/97e25875ae6c185a54e3fe5cce07c03b1c933cb0c0c0c621cde7bda62b6bb196/metadata.json",
    "validacion": "Nayarit/ordenamientos/121/versiones/97e25875ae6c185a54e3fe5cce07c03b1c933cb0c0c0c621cde7bda62b6bb196/validacion.json",
-   "articulado": "Nayarit/indices/articulos/121.json"
+   "articulado": "Nayarit/indices/articulos/121.json",
+   "estado_vigencia": "abrogada",
+   "abrogada_por": {
+    "entidad": "Nayarit",
+    "id": 143,
+    "nombre": "LEY DEL SISTEMA ESTATAL DE SEGURIDAD PÚBLICA DEL ESTADO DE NAYARIT",
+    "version": "581ea2316c4676ab92596cb14a8c4f011e2490377c51993a8ca2b3a3170c1a1c",
+    "fecha_publicacion": "2026-11-06",
+    "decreto_numero": null,
+    "evidencia": {
+     "entidad": "Nayarit",
+     "id": 143,
+     "version": "581ea2316c4676ab92596cb14a8c4f011e2490377c51993a8ca2b3a3170c1a1c",
+     "url_pdf": "https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/sistema_estatal_de_seguridad_publica_ley_del.pdf",
+     "pagina_pdf": 103,
+     "texto": "Segundo. Se abroga la Ley del Sistema Estatal de Seguridad Pública, publicada el veintitrés de mayo de dos mil nueve en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit."
+    }
+   }
   },
   {
    "id": 122,
@@ -1451,6 +1468,37 @@
    "metadata": "Nayarit/ordenamientos/142/versiones/78e5191602ec54bd0a0e69ead2f44c1f4cf45a2bdbfea5b39d518bc5a7bd7b63/metadata.json",
    "validacion": "Nayarit/ordenamientos/142/versiones/78e5191602ec54bd0a0e69ead2f44c1f4cf45a2bdbfea5b39d518bc5a7bd7b63/validacion.json",
    "articulado": "Nayarit/indices/articulos/142.json"
+  },
+  {
+   "id": 143,
+   "nombre": "Ley del Sistema Estatal de Seguridad Pública del Estado de Nayarit",
+   "nombre_oficial": "LEY DEL SISTEMA ESTATAL DE SEGURIDAD PÚBLICA DEL ESTADO DE NAYARIT",
+   "tipo": "ley",
+   "texto": "Nayarit/ordenamientos/143/versiones/581ea2316c4676ab92596cb14a8c4f011e2490377c51993a8ca2b3a3170c1a1c/texto.md",
+   "metadata": "Nayarit/ordenamientos/143/versiones/581ea2316c4676ab92596cb14a8c4f011e2490377c51993a8ca2b3a3170c1a1c/metadata.json",
+   "validacion": "Nayarit/ordenamientos/143/versiones/581ea2316c4676ab92596cb14a8c4f011e2490377c51993a8ca2b3a3170c1a1c/validacion.json",
+   "articulado": "Nayarit/indices/articulos/143.json",
+   "estado_vigencia": "vigente",
+   "abroga": [
+    {
+     "nombre": "Ley del Sistema Estatal de Seguridad Pública",
+     "po_numero": null,
+     "fecha": "2009-05-23",
+     "decreto": null,
+     "entidad": "Nayarit",
+     "id": 121,
+     "version": "97e25875ae6c185a54e3fe5cce07c03b1c933cb0c0c0c621cde7bda62b6bb196",
+     "url_pdf": "https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/ordenamientos_abrogados/sistema_estatal_de_seguridad_publica_ley_de.pdf",
+     "evidencia": {
+      "entidad": "Nayarit",
+      "id": 143,
+      "version": "581ea2316c4676ab92596cb14a8c4f011e2490377c51993a8ca2b3a3170c1a1c",
+      "url_pdf": "https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/sistema_estatal_de_seguridad_publica_ley_del.pdf",
+      "pagina_pdf": 103,
+      "texto": "Segundo. Se abroga la Ley del Sistema Estatal de Seguridad Pública, publicada el veintitrés de mayo de dos mil nueve en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit."
+     }
+    }
+   ]
   }
  ]
 }

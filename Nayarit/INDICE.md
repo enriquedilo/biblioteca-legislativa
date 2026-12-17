@@ -1,6 +1,6 @@
 # Biblioteca Legislativa de Nayarit
 
-Catálogo local: 142 identidades propias; 141 con versión disponible, incluido el ID 78 abrogado para consulta histórica. Piloto: cuatro ordenamientos.
+Catálogo local: 143 identidades propias; 142 con versión disponible, incluidos los IDs 78 y 121 abrogados para consulta histórica. Piloto: cuatro ordenamientos.
 
 Versiones descargadas del Congreso; no certifican vigencia jurídica. Los números son IDs locales estables, no números de decreto.
 
@@ -128,7 +128,7 @@ Versiones descargadas del Congreso; no certifican vigencia jurídica. Los númer
 | 118 | Ley del Sistema Anticorrupción | [Markdown](ordenamientos/118/actual/texto.md) | [PDF](ordenamientos/118/actual/original.pdf) · [Word](ordenamientos/118/actual/original.docx) | Conversión conservada; cotejo Word/PDF con incidencias |
 | 119 | Ley del Sistema de Geografía, Estadística y Evaluación del Estado de Nayarit | [Markdown](ordenamientos/119/actual/texto.md) | [PDF](ordenamientos/119/actual/original.pdf) · [Word](ordenamientos/119/actual/original.docx) | Conversión conservada; cotejo Word/PDF con incidencias |
 | 120 | Ley Sobre el Sistema Estatal de Asistencia Social de Nayarit | [Markdown](ordenamientos/120/actual/texto.md) | [PDF](ordenamientos/120/actual/original.pdf) · [Word](ordenamientos/120/actual/original.docx) | Conversión conservada; cotejo Word/PDF con incidencias |
-| 121 | Ley de Sistema Estatal de Seguridad Pública | [Markdown](ordenamientos/121/actual/texto.md) | [PDF](ordenamientos/121/actual/original.pdf) · [Word](ordenamientos/121/actual/original.doc) | Conversión conservada; cotejo Word/PDF con incidencias |
+| 121 | **ABROGADA — Ley de Sistema Estatal de Seguridad Pública** (sustituida por ID 143; consultar régimen transitorio) | [Markdown](ordenamientos/121/actual/texto.md) | [PDF](ordenamientos/121/actual/original.pdf) · [Word](ordenamientos/121/actual/original.doc) | Conversión conservada; cotejo Word/PDF con incidencias |
 | 122 | Ley de Transparencia y Acceso a la Información Pública del Estado de Nayarit | [Markdown](ordenamientos/122/actual/texto.md) | [PDF](ordenamientos/122/actual/original.pdf) · [Word](ordenamientos/122/actual/original.docx) | Conversión conservada; cotejo Word/PDF con incidencias |
 | 123 | Ley de Víctimas para el Estado de Nayarit | [Markdown](ordenamientos/123/actual/texto.md) | [PDF](ordenamientos/123/actual/original.pdf) · [Word](ordenamientos/123/actual/original.doc) | Conversión conservada; cotejo Word/PDF con incidencias |
 | 124 | Ley de Vivienda para el Estado de Nayarit | [Markdown](ordenamientos/124/actual/texto.md) | [PDF](ordenamientos/124/actual/original.pdf) · [Word](ordenamientos/124/actual/original.doc) | Conversión conservada; cotejo Word/PDF con incidencias |
@@ -153,3 +153,4 @@ Versiones descargadas del Congreso; no certifican vigencia jurídica. Los númer
 
 | 141 | Ley de Ingresos del Estado Libre y Soberano de Nayarit para el Ejercicio Fiscal 2026 | [Markdown](ordenamientos/141/actual/texto.md) | [PDF](ordenamientos/141/actual/original.pdf) | Conversión conservada; sin Word; cotejo visual con incidencias |
 | 142 | Presupuesto de Egresos del Estado de Nayarit para el Ejercicio Fiscal 2026 | [Markdown](ordenamientos/142/actual/texto.md) | [PDF](ordenamientos/142/actual/original.pdf) | Promovido con limitación explícita: tablas y gráficos solo en PDF |
+| 143 | Ley del Sistema Estatal de Seguridad Pública del Estado de Nayarit | [Markdown](ordenamientos/143/actual/texto.md) | [PDF](ordenamientos/143/actual/original.pdf) · [Word](ordenamientos/143/actual/original.docx) | 129 artículos y 11 transitorios; abroga ID 121 |

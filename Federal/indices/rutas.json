@@ -1,6 +1,6 @@
 {
  "entidad": "Federal",
- "generado": "2026-12-08T16:13:58.059406+00:00",
+ "generado": "2026-12-15T16:15:26.609492+00:00",
  "base_raw": "https://raw.githubusercontent.com/enriquedilo/biblioteca-legislativa/main/",
  "nota": "Rutas relativas a la raiz del repositorio, con la version vigente ya resuelta. Antepon base_raw para leer por HTTP. No uses el enlace actual/ por HTTP: es un symlink.",
  "ordenamientos": [
@@ -3752,7 +3752,24 @@
    "texto": "Federal/ordenamientos/376/versiones/5f1a8c2456aeb5bd79d4e4e9d6d1e5dce94ef3ae12b8b6a108545fd86e5031d1/texto.md",
    "metadata": "Federal/ordenamientos/376/versiones/5f1a8c2456aeb5bd79d4e4e9d6d1e5dce94ef3ae12b8b6a108545fd86e5031d1/metadata.json",
    "validacion": "Federal/ordenamientos/376/versiones/5f1a8c2456aeb5bd79d4e4e9d6d1e5dce94ef3ae12b8b6a108545fd86e5031d1/validacion.json",
-   "articulado": "Federal/indices/articulos/376.json"
+   "articulado": "Federal/indices/articulos/376.json",
+   "estado_vigencia": "abrogada",
+   "abrogada_por": {
+    "entidad": "Federal",
+    "id": 454,
+    "nombre": "REGLAMENTO DE LA LEY FEDERAL DE ARMAS DE FUEGO Y EXPLOSIVOS",
+    "version": "efff1df5a5aaa23fcd13d61c6e0150c248e4ce43ad2ddc2d025ee5948ee8f9e2",
+    "fecha_publicacion": "2026-11-20",
+    "decreto_numero": null,
+    "evidencia": {
+     "entidad": "Federal",
+     "id": 454,
+     "version": "efff1df5a5aaa23fcd13d61c6e0150c248e4ce43ad2ddc2d025ee5948ee8f9e2",
+     "url_pdf": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFAFE.pdf",
+     "pagina_pdf": 28,
+     "texto": "SEXTO.- Se abroga el Decreto por el que se expide el Reglamento de la Ley Federal de Armas de Fuego y Explosivos publicado en el Diario Oficial de la Federación el 6 de mayo de 1972."
+    }
+   }
   },
   {
    "id": 377,
@@ -4473,6 +4490,37 @@
    "metadata": "Federal/ordenamientos/453/versiones/34919f5783595a22a329e6df0374db304c89caf65ef7b806f71d00987d8be841/metadata.json",
    "validacion": "Federal/ordenamientos/453/versiones/34919f5783595a22a329e6df0374db304c89caf65ef7b806f71d00987d8be841/validacion.json",
    "articulado": "Federal/indices/articulos/453.json"
+  },
+  {
+   "id": 454,
+   "nombre": "REGLAMENTO de la Ley Federal de Armas de Fuego y Explosivos",
+   "nombre_oficial": "REGLAMENTO DE LA LEY FEDERAL DE ARMAS DE FUEGO Y EXPLOSIVOS",
+   "tipo": "reglamento",
+   "texto": "Federal/ordenamientos/454/versiones/efff1df5a5aaa23fcd13d61c6e0150c248e4ce43ad2ddc2d025ee5948ee8f9e2/texto.md",
+   "metadata": "Federal/ordenamientos/454/versiones/efff1df5a5aaa23fcd13d61c6e0150c248e4ce43ad2ddc2d025ee5948ee8f9e2/metadata.json",
+   "validacion": "Federal/ordenamientos/454/versiones/efff1df5a5aaa23fcd13d61c6e0150c248e4ce43ad2ddc2d025ee5948ee8f9e2/validacion.json",
+   "articulado": "Federal/indices/articulos/454.json",
+   "estado_vigencia": "vigente",
+   "abroga": [
+    {
+     "nombre": "Reglamento de la Ley Federal de Armas de Fuego y Explosivos",
+     "po_numero": null,
+     "fecha": "1972-05-06",
+     "decreto": null,
+     "entidad": "Federal",
+     "id": 376,
+     "version": "5f1a8c2456aeb5bd79d4e4e9d6d1e5dce94ef3ae12b8b6a108545fd86e5031d1",
+     "url_pdf": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFAFE_1972.pdf",
+     "evidencia": {
+      "entidad": "Federal",
+      "id": 454,
+      "version": "efff1df5a5aaa23fcd13d61c6e0150c248e4ce43ad2ddc2d025ee5948ee8f9e2",
+      "url_pdf": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LFAFE.pdf",
+      "pagina_pdf": 28,
+      "texto": "SEXTO.- Se abroga el Decreto por el que se expide el Reglamento de la Ley Federal de Armas de Fuego y Explosivos publicado en el Diario Oficial de la Federación el 6 de mayo de 1972."
+     }
+    }
+   ]
   }
  ]
 }
