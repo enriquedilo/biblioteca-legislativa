@@ -422,6 +422,8 @@ archivo de validación. Un primer intento del 16 de noviembre se revirtió por
 esto. La etiqueta debe reflejar que el control no se ejecutó, o el conversor
 debe negarse a escribir la versión.
 
+**Avance 16-dic-2026:** la extracción de `.doc` ya es portátil (textutil en la Mac; `antiword -w 0` o LibreOffice en Linux), así que en GitHub Actions el cotejo sí corre. Las instrucciones de Actions exigen revisar `incidencias_descarga` y abrir el PR como borrador si el cotejo no corrió. Queda pendiente que el conversor mismo distinga la etiqueta.
+
 ### 7.8 Auditoría integral `[Previo]`
 
 El pendiente mayor registrado el 12 de noviembre queda **cumplido en su mayor

@@ -1,0 +1,128 @@
+name: Conversión semanal
+
+# Convierte lo que detectó la vigilancia y abre un PR. Corre Claude Code con
+# las instrucciones de .github/conversion/INSTRUCCIONES.md; Claude solo escribe
+# archivos y este workflow hace commit, push, PR y el Release de originales.
+# Nunca fusiona: el usuario revisa y fusiona.
+#
+# Requisitos (una vez):
+# - Secreto CLAUDE_CODE_OAUTH_TOKEN (sale de `claude setup-token`).
+# - Settings → Actions → General → "Allow GitHub Actions to create and
+#   approve pull requests".
+
+on:
+  workflow_run:
+    workflows: ["Vigilancia de reformas"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+  actions: read
+
+concurrency:
+  group: conversion
+  cancel-in-progress: false
+
+jobs:
+  convertir:
+    # Tras la vigilancia, solo si terminó bien; a mano, siempre.
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: ¿Hubo hallazgos?
+        id: gate
+        run: |
+          H=$(python3 -c 'import json;print(json.load(open("vigilancia/ultima_corrida.json")).get("hallazgos",""))')
+          echo "hallazgos=$H" >> "$GITHUB_OUTPUT"
+          echo "fecha=$(date -u +%Y-%m-%d)" >> "$GITHUB_OUTPUT"
+          echo "Hallazgos de la última vigilancia: $H"
+
+      - uses: actions/setup-python@v5
+        if: steps.gate.outputs.hallazgos == 'si'
+        with:
+          python-version: "3.12"
+
+      - name: Dependencias
+        if: steps.gate.outputs.hallazgos == 'si'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils antiword
+          pip install -q pypdf
+
+      - name: Convertir (Claude Code)
+        if: steps.gate.outputs.hallazgos == 'si'
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          prompt: |
+            Lee y sigue .github/conversion/INSTRUCCIONES.md.
+            FECHA=${{ steps.gate.outputs.fecha }}
+            SALIDA=vigilancia/conversiones/${{ steps.gate.outputs.fecha }}/
+          claude_args: |
+            --model claude-opus-5-5
+            --max-turns 250
+            --allowedTools "Read,Write,Edit,Glob,Grep,Bash(python3:*),Bash(pdftotext:*),Bash(pdftoppm:*),Bash(antiword:*),Bash(curl:*),Bash(sha256sum:*),Bash(ls:*),Bash(cat:*),Bash(head:*),Bash(tail:*),Bash(grep:*),Bash(diff:*),Bash(mkdir:*),Bash(cp:*),Bash(mv:*),Bash(rm:*),Bash(ln:*),Bash(readlink:*),Bash(skill/build.sh:*),Bash(git status:*),Bash(git diff:*),Bash(git show:*),Bash(git log:*),Bash(git checkout --:*)"
+            --disallowedTools "Bash(git push:*),Bash(git commit:*)"
+
+      - name: Abrir el PR y guardar originales
+        if: steps.gate.outputs.hallazgos == 'si'
+        env:
+          FECHA: ${{ steps.gate.outputs.fecha }}
+        run: |
+          S="vigilancia/conversiones/$FECHA"
+          if [ ! -f "$S/PR.md" ]; then
+            echo "Claude no dejó PR.md: nada que proponer."; cat "$S/NADA.md" 2>/dev/null || true
+            exit 0
+          fi
+          RAMA="actualizacion/$FECHA"
+          git ls-remote --exit-code --heads origin "$RAMA" >/dev/null && RAMA="$RAMA-actions"
+          git config user.name "Conversión semanal"
+          git config user.email "209737312+enriquedilo@users.noreply.github.com"
+          git switch -c "$RAMA"
+
+          # Originales nuevos (fuera de Git): a un Release, para la Mac y como respaldo.
+          git ls-files --others --ignored --exclude-standard \
+            | grep -E '^[A-Za-z]+/ordenamientos/[^/]+/versiones/[^/]+/(original\.[a-z]+|extraccion\.txt)$' \
+            > "$RUNNER_TEMP/originales.txt" || true
+
+          git add -A
+          git reset -q -- "$S/PR.md" "$S/PR_TITULO.txt" "$S/BORRADOR" 2>/dev/null || true
+          git commit -q -F - <<MSG
+          $(cat "$S/PR_TITULO.txt")
+
+          Conversión automática en GitHub Actions a partir de la vigilancia.
+
+          Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+          MSG
+          git push -q -u origin "$RAMA"
+
+          BORR=""; [ -f "$S/BORRADOR" ] && BORR="--draft"
+          gh pr create --base main --head "$RAMA" $BORR \
+            --title "$(cat "$S/PR_TITULO.txt")" --body-file "$S/PR.md"
+
+          if [ -s "$RUNNER_TEMP/originales.txt" ]; then
+            sort -u "$RUNNER_TEMP/originales.txt" > "$RUNNER_TEMP/o.txt"
+            tar -czf "$RUNNER_TEMP/originales-$FECHA.tar.gz" -T "$RUNNER_TEMP/o.txt"
+            ( cd "$RUNNER_TEMP" && sha256sum "originales-$FECHA.tar.gz" > "originales-$FECHA.tar.gz.sha256" )
+            gh release create "originales-$FECHA" --target "$RAMA" \
+              --title "Originales $FECHA" \
+              --notes "Originales (PDF/Word) y extracciones de las versiones nuevas del PR de la rama $RAMA. Fuera de Git por diseño." \
+              "$RUNNER_TEMP/originales-$FECHA.tar.gz" "$RUNNER_TEMP/originales-$FECHA.tar.gz.sha256"
+          fi
+
+      - name: Resumen
+        if: always() && steps.gate.outputs.hallazgos == 'si'
+        run: |
+          S="vigilancia/conversiones/${{ steps.gate.outputs.fecha }}"
+          cat "$S/REPORTE.md" "$S/NADA.md" >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || true

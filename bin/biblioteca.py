@@ -9,7 +9,7 @@ from pypdf import PdfReader
 ROOT = Path(__file__).resolve().parent.parent / 'Sinaloa'
 BASE = 'https://gaceta.congresosinaloa.gob.mx'
 def get(url, payload=None):
-    command=['/usr/bin/curl','-L','--fail','--silent','--show-error','--max-time','60','--retry','2',url]
+    command=['curl','-L','--fail','--silent','--show-error','--max-time','60','--retry','2',url]
     if payload is not None: command += ['-H','Content-Type: application/json','--data',json.dumps(payload)]
     return subprocess.check_output(command)
 def savejson(path, value):
@@ -23,6 +23,20 @@ def savejson(path, value):
         if os.path.exists(tmp):os.unlink(tmp)
 def norm(s):
     return re.sub(r'\s+', '', s).casefold()
+def doc_a_texto(p):
+    """Texto de un .doc (Word 97-2003). En la Mac, textutil; en Linux (GitHub
+    Actions), antiword sin cortar líneas o, si no está, LibreOffice. Solo se usa
+    para el cotejo Word/PDF: el texto del acervo sale siempre del PDF."""
+    import shutil
+    if os.path.exists('/usr/bin/textutil'):
+        cmd = ['/usr/bin/textutil', '-convert', 'txt', '-stdout', str(p)]
+    elif shutil.which('antiword'):
+        cmd = ['antiword', '-w', '0', '-m', 'UTF-8.txt', str(p)]
+    elif shutil.which('soffice'):
+        cmd = ['soffice', '--headless', '--cat', str(p)]
+    else:
+        raise RuntimeError('Sin conversor de .doc: instala antiword o LibreOffice')
+    return subprocess.check_output(cmd).decode('utf-8', 'replace')
 def extract_word(data, ext):
     if ext == 'docx':
         with zipfile.ZipFile(io.BytesIO(data)) as z:
@@ -31,7 +45,7 @@ def extract_word(data, ext):
         return '\n\n'.join(''.join(t.text or '' for t in p.findall('.//w:t', ns)) for p in root.findall('.//w:p', ns))
     with tempfile.TemporaryDirectory() as tmp:
         p = Path(tmp)/'original.doc'; p.write_bytes(data)
-        return subprocess.check_output(['/usr/bin/textutil','-convert','txt','-stdout',str(p)]).decode('utf-8')
+        return doc_a_texto(p)
 def markers(text):
     found=re.findall(r'(?m)^\s*(?:Artículo|ARTÍCULO|ARTICULO|Articulo|Art\.|ART\.)\s+(\d+(?:[oº°.]?\s*(?i:bis|ter|qu[áa]ter)(?:\s+[A-Z]\b)?)?)', text)
     return [re.sub(r'\s+',' ',x.replace('.','').replace('º','').replace('°','')).strip().casefold() for x in found]
