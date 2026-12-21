@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T16:12:38.809730+00:00",
+ "actualizado": "2026-12-21T22:04:04.151561+00:00",
  "ordenamientos": {
   "Sinaloa/1": {
    "id": 1,
@@ -121,17 +121,21 @@
    "nombre": "Código Penal",
    "pdf": {
     "firma": {
-     "etag": "W/\"1054fe-4115355623",
-     "last_modified": "Wed, 02 Dec 2026 00:52:34 GMT",
-     "content_length": 1070334
-    }
+     "etag": "W/\"1059df-2516361514",
+     "last_modified": "Wed, 16 Dec 2026 18:26:15 GMT",
+     "content_length": 1071583
+    },
+    "sha256": "29b9c27caf431c4acf54c33e9dfe5de618a4ddef90b753f28136474901a165ab",
+    "bytes": 1071583
    },
    "word": {
     "firma": {
-     "etag": "W/\"a5000-1101193059",
-     "last_modified": "Wed, 02 Dec 2026 00:52:34 GMT",
+     "etag": "W/\"a5000-1222265371",
+     "last_modified": "Wed, 16 Dec 2026 18:26:16 GMT",
      "content_length": 675840
-    }
+    },
+    "sha256": "102b031b357fa495d540d8b75a670988991f828f7ec71fc19fff0b2369b4e47a",
+    "bytes": 675840
    }
   },
   "Sinaloa/9": {
@@ -311,17 +315,21 @@
    "nombre": "Ley de Bibliotecas",
    "pdf": {
     "firma": {
-     "etag": "W/\"24ae2-1347099304",
-     "last_modified": "Wed, 22 Sep 2021 19:34:31 GMT",
-     "content_length": 150242
-    }
+     "etag": "W/\"3ed70-2177371089",
+     "last_modified": "Thu, 17 Dec 2026 21:14:30 GMT",
+     "content_length": 257392
+    },
+    "sha256": "c9f5892604fe8b1e2d5f7e19e73e29a55597a5a540b17063c24fea55ecb75e7c",
+    "bytes": 257392
    },
    "word": {
     "firma": {
-     "etag": "W/\"e600-2691816172",
-     "last_modified": "Wed, 22 Sep 2021 19:34:27 GMT",
-     "content_length": 58880
-    }
+     "etag": "W/\"10e00-1494239740",
+     "last_modified": "Thu, 17 Dec 2026 21:14:30 GMT",
+     "content_length": 69120
+    },
+    "sha256": "f04178c5c2911c2fec90a4d7f5f8aaddcee741f740b21def069476837348744d",
+    "bytes": 69120
    }
   },
   "Sinaloa/19": {
@@ -444,17 +452,21 @@
    "nombre": "Ley de Cultura",
    "pdf": {
     "firma": {
-     "etag": "W/\"3d5a1-897441658",
-     "last_modified": "Mon, 06 Sep 2021 18:29:05 GMT",
-     "content_length": 251297
-    }
+     "etag": "W/\"5690f-4074326890",
+     "last_modified": "Thu, 17 Dec 2026 21:16:51 GMT",
+     "content_length": 354575
+    },
+    "sha256": "d809b486ddc5782a822e1c5f3c97b4140beba6857368a6391d686e6e0d96b033",
+    "bytes": 354575
    },
    "word": {
     "firma": {
-     "etag": "W/\"18000-2563546584",
-     "last_modified": "Mon, 06 Sep 2021 18:29:13 GMT",
-     "content_length": 98304
-    }
+     "etag": "W/\"19c00-3896946245",
+     "last_modified": "Thu, 17 Dec 2026 21:16:51 GMT",
+     "content_length": 105472
+    },
+    "sha256": "9b34d8f84ff6f7d41947fc3c4a537241585c7ba70c05379c5b111d21e15fd526",
+    "bytes": 105472
    }
   },
   "Sinaloa/26": {
@@ -538,11 +550,8 @@
    "entidad": "Sinaloa",
    "nombre": "Ley de Deuda Pública",
    "pdf": {
-    "firma": {
-     "etag": "W/\"36e0b-2175485617",
-     "last_modified": "Wed, 18 Sep 2019 21:09:11 GMT",
-     "content_length": 224779
-    }
+    "firma": null,
+    "error": "URLError"
    },
    "word": {
     "firma": {
@@ -558,17 +567,21 @@
    "nombre": "Ley de Educación",
    "pdf": {
     "firma": {
-     "etag": "W/\"10258e-2705847291",
-     "last_modified": "Tue, 15 Sep 2026 21:19:16 GMT",
-     "content_length": 1058190
-    }
+     "etag": "W/\"110295-3897682611",
+     "last_modified": "Thu, 17 Dec 2026 21:19:55 GMT",
+     "content_length": 1114773
+    },
+    "sha256": "f5c66252875bd21991634f5aab4b09198c11e80fc8262c21600e1c4fa2763a76",
+    "bytes": 1114773
    },
    "word": {
     "firma": {
-     "etag": "W/\"213f9-952989353",
-     "last_modified": "Tue, 15 Sep 2026 21:19:16 GMT",
-     "content_length": 136185
-    }
+     "etag": "W/\"21e54-697473503",
+     "last_modified": "Thu, 17 Dec 2026 21:19:55 GMT",
+     "content_length": 138836
+    },
+    "sha256": "ab914b1ab7c040baaf1e6ae66cf53f357e7e46bcf1fc4f30ed2328c0f0faa42e",
+    "bytes": 138836
    }
   },
   "Sinaloa/32": {
@@ -614,11 +627,8 @@
    "entidad": "Sinaloa",
    "nombre": "Ley de Entrega y Recepción de los Asuntos y Recursos Públicos",
    "pdf": {
-    "firma": {
-     "etag": "W/\"1272f-3631580959",
-     "last_modified": "Wed, 18 Sep 2019 21:09:11 GMT",
-     "content_length": 75567
-    }
+    "firma": null,
+    "error": "URLError"
    },
    "word": {
     "firma": {
@@ -811,11 +821,8 @@
     }
    },
    "word": {
-    "firma": {
-     "etag": "W/\"5d000-3685225140",
-     "last_modified": "Mon, 17 Aug 2026 20:08:44 GMT",
-     "content_length": 380928
-    }
+    "firma": null,
+    "error": "URLError"
    }
   },
   "Sinaloa/45": {
@@ -1014,17 +1021,21 @@
    "nombre": "Ley de los Derechos de Niñas, Niños y Adolescentes",
    "pdf": {
     "firma": {
-     "etag": "W/\"9621a-17158891",
-     "last_modified": "Wed, 07 Oct 2026 21:24:50 GMT",
-     "content_length": 614938
-    }
+     "etag": "W/\"9700f-3122734545",
+     "last_modified": "Thu, 17 Dec 2026 21:21:50 GMT",
+     "content_length": 618511
+    },
+    "sha256": "064a86de020f159840169f8f025f5bd1cb0f957014841fef57dcb163b7c931e2",
+    "bytes": 618511
    },
    "word": {
     "firma": {
-     "etag": "W/\"1e5b8-3125421196",
-     "last_modified": "Wed, 07 Oct 2026 21:24:50 GMT",
-     "content_length": 124344
-    }
+     "etag": "W/\"1e85a-2143284054",
+     "last_modified": "Thu, 17 Dec 2026 21:21:50 GMT",
+     "content_length": 125018
+    },
+    "sha256": "0c58ae7f37692bb18f282584644556f78f87323c7ab871ff515cf593a2dfd04f",
+    "bytes": 125018
    }
   },
   "Sinaloa/56": {
@@ -1032,11 +1043,8 @@
    "entidad": "Sinaloa",
    "nombre": "Ley de los Trabajadores al Servicio de los Municipios\r\n",
    "pdf": {
-    "firma": {
-     "etag": "W/\"7014b-3204240855",
-     "last_modified": "Wed, 09 Sep 2026 18:53:20 GMT",
-     "content_length": 459083
-    }
+    "firma": null,
+    "error": "URLError"
    },
    "word": {
     "firma": {
@@ -1260,11 +1268,8 @@
    "entidad": "Sinaloa",
    "nombre": "Ley de prestación de servicios para la atención, cuidado y desarrollo integral infantil",
    "pdf": {
-    "firma": {
-     "etag": "W/\"618f7-951613033",
-     "last_modified": "Thu, 24 Aug 2023 19:57:43 GMT",
-     "content_length": 399607
-    }
+    "firma": null,
+    "error": "URLError"
    },
    "word": {
     "firma": {
@@ -1488,11 +1493,8 @@
    "entidad": "Sinaloa",
    "nombre": "Ley de Salud Mental",
    "pdf": {
-    "firma": {
-     "etag": "W/\"7b016-834844805",
-     "last_modified": "Tue, 21 Jul 2026 19:17:18 GMT",
-     "content_length": 503830
-    }
+    "firma": null,
+    "error": "URLError"
    },
    "word": {
     "firma": {
@@ -1723,11 +1725,8 @@
     }
    },
    "word": {
-    "firma": {
-     "etag": "W/\"13800-3628451985",
-     "last_modified": "Mon, 03 Oct 2022 22:09:20 GMT",
-     "content_length": 79872
-    }
+    "firma": null,
+    "error": "URLError"
    }
   },
   "Sinaloa/94": {
@@ -1869,17 +1868,21 @@
    "nombre": "Ley Orgánica del Congreso del Estado de Sinaloa",
    "pdf": {
     "firma": {
-     "etag": "W/\"b38a8-2195093232",
-     "last_modified": "Tue, 25 Feb 2025 19:25:56 GMT",
-     "content_length": 735400
-    }
+     "etag": "W/\"9db81-276272968",
+     "last_modified": "Wed, 16 Dec 2026 18:25:41 GMT",
+     "content_length": 646017
+    },
+    "sha256": "85c23b2cfb367ec3a7256249b39d7f3c5a0c14954794233f2f830610489f009f",
+    "bytes": 646017
    },
    "word": {
     "firma": {
-     "etag": "W/\"6cc00-1442179386",
-     "last_modified": "Tue, 25 Feb 2025 19:25:56 GMT",
-     "content_length": 445440
-    }
+     "etag": "W/\"6d200-1679465065",
+     "last_modified": "Wed, 16 Dec 2026 18:25:41 GMT",
+     "content_length": 446976
+    },
+    "sha256": "442d91e50b5ae594915b7f35547a9061f32e4e13a09d13d59c8ec0824188d51b",
+    "bytes": 446976
    }
   },
   "Sinaloa/102": {
@@ -1944,11 +1947,8 @@
    "entidad": "Sinaloa",
    "nombre": "Ley para el Desarrollo de la Competitividad de las Micro, Pequeñas y Medianas Empresas",
    "pdf": {
-    "firma": {
-     "etag": "W/\"85ae0-1130097034",
-     "last_modified": "Thu, 20 Nov 2025 20:26:40 GMT",
-     "content_length": 547552
-    }
+    "firma": null,
+    "error": "URLError"
    },
    "word": {
     "firma": {
@@ -2172,11 +2172,8 @@
    "entidad": "Sinaloa",
    "nombre": "Ley para la Protección, Atención y Asistencia a las Víctimas de los Delitos en Materia de Trata de Personas",
    "pdf": {
-    "firma": {
-     "etag": "W/\"3c423-2266294493",
-     "last_modified": "Mon, 30 Jan 2023 18:00:00 GMT",
-     "content_length": 246819
-    }
+    "firma": null,
+    "error": "URLError"
    },
    "word": {
     "firma": {
@@ -2388,11 +2385,8 @@
     }
    },
    "word": {
-    "firma": {
-     "etag": "W/\"ccfc-2533696805",
-     "last_modified": "Thu, 24 Oct 2019 23:25:36 GMT",
-     "content_length": 52476
-    }
+    "firma": null,
+    "error": "URLError"
    }
   },
   "Sinaloa/131": {
@@ -2616,11 +2610,8 @@
     }
    },
    "word": {
-    "firma": {
-     "etag": "W/\"163b7-3539865813",
-     "last_modified": "Wed, 12 May 2021 15:41:14 GMT",
-     "content_length": 91063
-    }
+    "firma": null,
+    "error": "URLError"
    }
   },
   "Sinaloa/163": {
@@ -2863,11 +2854,8 @@
     }
    },
    "word": {
-    "firma": {
-     "etag": "W/\"73cd-3339483771",
-     "last_modified": "Mon, 23 Mar 2026 18:55:36 GMT",
-     "content_length": 29645
-    }
+    "firma": null,
+    "error": "URLError"
    }
   },
   "Nayarit/1": {
@@ -3161,17 +3149,21 @@
    "nombre": "Ley de Atención y Protección a Migrantes y sus Familias del Estado de Nayarit",
    "pdf": {
     "firma": {
-     "etag": "6aceb9ba-76493",
-     "last_modified": "Tue, 13 Oct 2026 23:07:38 GMT",
-     "content_length": 484499
-    }
+     "etag": "6b245dee-780c7",
+     "last_modified": "Thu, 17 Dec 2026 22:10:54 GMT",
+     "content_length": 491719
+    },
+    "sha256": "a3a97db96d41ef2b2c94a6922df4dffc355992c99ece8479daaadf389bba3b66",
+    "bytes": 491719
    },
    "word": {
     "firma": {
-     "etag": "176ad-65dc0e063ba00",
-     "last_modified": "Tue, 13 Oct 2026 23:07:20 GMT",
-     "content_length": 95917
-    }
+     "etag": "18082-662d87b56ad80",
+     "last_modified": "Thu, 17 Dec 2026 18:23:02 GMT",
+     "content_length": 98434
+    },
+    "sha256": "f9c08cc735356ec841ac862b758e2647fee41209b167a6ec66c1a07dfda99fed",
+    "bytes": 98434
    }
   },
   "Nayarit/17": {
@@ -4674,17 +4666,21 @@
    "nombre": "Ley para Prevenir y Erradicar la Discriminación en el Estado de Nayarit",
    "pdf": {
     "firma": {
-     "etag": "6a30839e-6ec79",
-     "last_modified": "Mon, 15 Jun 2026 22:58:38 GMT",
-     "content_length": 453753
-    }
+     "etag": "6b242a41-6621f",
+     "last_modified": "Thu, 17 Dec 2026 18:30:25 GMT",
+     "content_length": 418335
+    },
+    "sha256": "ba74ed07298414ea8ff6ca0d4e74b979dea2e175755a8a4a23fab7e8cd57515a",
+    "bytes": 418335
    },
    "word": {
     "firma": {
-     "etag": "2a988-65452c406f70e",
-     "last_modified": "Mon, 15 Jun 2026 22:58:33 GMT",
-     "content_length": 174472
-    }
+     "etag": "58e9b-662d87afb2000",
+     "last_modified": "Thu, 17 Dec 2026 18:22:56 GMT",
+     "content_length": 364187
+    },
+    "sha256": "be6a4a70c578efc003168e95a7925547436c24842424f5ac1b7390db90f17b19",
+    "bytes": 364187
    }
   },
   "Nayarit/97": {
@@ -5149,17 +5145,21 @@
    "nombre": "Ley de Sistema Estatal de Seguridad Pública",
    "pdf": {
     "firma": {
-     "etag": "6952cf69-cc538",
-     "last_modified": "Mon, 29 Dec 2025 18:58:49 GMT",
+     "etag": "6b1893da-cc538",
+     "last_modified": "Tue, 08 Dec 2026 23:33:46 GMT",
      "content_length": 836920
-    }
+    },
+    "sha256": "4056bbc50b023a36d7657583d6e0948fd7907dc050b4c3e65fe298761ed7a2e8",
+    "bytes": 836920
    },
    "word": {
     "firma": {
-     "etag": "6952ca38-53000",
-     "last_modified": "Mon, 29 Dec 2025 18:36:40 GMT",
+     "etag": "6b1893c0-53000",
+     "last_modified": "Tue, 08 Dec 2026 23:33:20 GMT",
      "content_length": 339968
-    }
+    },
+    "sha256": "d950ab305a709b2404cd0930ba0d295f4eb66bc862c93814960f139fb1450f54",
+    "bytes": 339968
    }
   },
   "Nayarit/122": {
@@ -5377,17 +5377,21 @@
    "nombre": "Reglamento para el Gobierno Interior del Congreso",
    "pdf": {
     "firma": {
-     "etag": "6a692195-11bd83",
-     "last_modified": "Tue, 28 Jul 2026 21:39:33 GMT",
-     "content_length": 1162627
-    }
+     "etag": "6b242a1a-12141a",
+     "last_modified": "Thu, 17 Dec 2026 18:29:46 GMT",
+     "content_length": 1184794
+    },
+    "sha256": "d1d31e6cd7d1b5f49bc20e76e4fd0a262ab6cf046bfee1329d93c15f8919e7fb",
+    "bytes": 1184794
    },
    "word": {
     "firma": {
-     "etag": "6a69218b-b6000",
-     "last_modified": "Tue, 28 Jul 2026 21:39:23 GMT",
-     "content_length": 745472
-    }
+     "etag": "6b24287b-f6200",
+     "last_modified": "Thu, 17 Dec 2026 18:22:51 GMT",
+     "content_length": 1008128
+    },
+    "sha256": "113b636c5737a337bd5cf065e1645b281849080454b9afe3338f7d7b7f1b54a5",
+    "bytes": 1008128
    }
   },
   "Nayarit/135": {
@@ -5434,17 +5438,21 @@
    "nombre": "Ley Orgánica del Poder Legislativo del Estado de Nayarit",
    "pdf": {
     "firma": {
-     "etag": "6a69217c-9d0e9",
-     "last_modified": "Tue, 28 Jul 2026 21:39:08 GMT",
-     "content_length": 643305
-    }
+     "etag": "6b2429fc-84e5d",
+     "last_modified": "Thu, 17 Dec 2026 18:29:16 GMT",
+     "content_length": 544349
+    },
+    "sha256": "22553a07005f7b4630ed0e9e0f03ea5b161a00f3f3e7cd4ce205d7a5b3242fa4",
+    "bytes": 544349
    },
    "word": {
     "firma": {
-     "etag": "6a692170-56c00",
-     "last_modified": "Tue, 28 Jul 2026 21:38:56 GMT",
-     "content_length": 355328
-    }
+     "etag": "6b242877-89c00",
+     "last_modified": "Thu, 17 Dec 2026 18:22:47 GMT",
+     "content_length": 564224
+    },
+    "sha256": "1e1950d710e48cb900a3812b73047cc1082b5f8d411d2b54fe3bcfc03280d535",
+    "bytes": 564224
    }
   },
   "Nayarit/138": {
@@ -6658,18 +6666,14 @@
      "etag": "ba4c0-66032864ba680",
      "last_modified": "Sat, 14 Nov 2026 01:32:58 GMT",
      "content_length": 763072
-    },
-    "sha256": "1c247831459988960cbb9ef86868c9174e1bce7532957e8156b359e214ac10db",
-    "bytes": 763072
+    }
    },
    "word": {
     "firma": {
      "etag": "72c00-6603286796d40",
      "last_modified": "Sat, 14 Nov 2026 01:33:01 GMT",
      "content_length": 470016
-    },
-    "sha256": "52dce4792ae371b0c1930647a49586ca074768f8272547f53407988e33d1e1ba",
-    "bytes": 470016
+    }
    }
   },
   "Federal/61": {
@@ -8730,17 +8734,21 @@
    "nombre": "LEY Federal del Derecho de Autor",
    "pdf": {
     "firma": {
-     "etag": "ec98a-65220e8893080",
-     "last_modified": "Tue, 19 May 2026 00:39:14 GMT",
-     "content_length": 969098
-    }
+     "etag": "ef72c-6632766c00ac0",
+     "last_modified": "Mon, 21 Dec 2026 16:32:19 GMT",
+     "content_length": 980780
+    },
+    "sha256": "a31face7d4c71bd459e67aaad6fd907a0569a5ad7af9089ac98d90e3029359ac",
+    "bytes": 980780
    },
    "word": {
     "firma": {
-     "etag": "6ba00-65220e3b53a40",
-     "last_modified": "Tue, 19 May 2026 00:37:53 GMT",
-     "content_length": 440832
-    }
+     "etag": "6dc00-66327643f2c40",
+     "last_modified": "Mon, 21 Dec 2026 16:31:37 GMT",
+     "content_length": 449536
+    },
+    "sha256": "83c8f7b45653ccb77c414a47526ee6103e652b539a1a0d56e84e37cd20091ff4",
+    "bytes": 449536
    }
   },
   "Federal/170": {
@@ -12644,21 +12652,21 @@
    "nombre": "REGLAMENTO de la Ley Federal de Armas de Fuego y Explosivos",
    "pdf": {
     "firma": {
-     "etag": "8a33c-6624dfe8e33c0",
-     "last_modified": "Thu, 10 Dec 2026 21:09:43 GMT",
-     "content_length": 566076
+     "etag": "2cc7b-563b487ca52c0",
+     "last_modified": "Fri, 26 Jan 2018 21:25:07 GMT",
+     "content_length": 183419
     },
-    "sha256": "9cf1ba0494daee43219c5cdd744a7e586837846cab198c498ab1087f2c6dc660",
-    "bytes": 566076
+    "sha256": "9fedca5f25e5e912e6a91ad595c8782841e8227ffe9538bfb55c8d0bd4d7d183",
+    "bytes": 183419
    },
    "word": {
     "firma": {
-     "etag": "29e00-6624dfebbfa80",
-     "last_modified": "Thu, 10 Dec 2026 21:09:46 GMT",
-     "content_length": 171520
+     "etag": "19200-563b487bb1080",
+     "last_modified": "Fri, 26 Jan 2018 21:25:06 GMT",
+     "content_length": 102912
     },
-    "sha256": "f32d74afd1fe8f7e09f72aeaa5f8e4a3a5006638a75578bb234a1325ab0cdf9a",
-    "bytes": 171520
+    "sha256": "7548a3452c614156252db90e3785cd995fb3debbe98b16c2c3648c2dd2078ffe",
+    "bytes": 102912
    }
   },
   "Federal/377": {
@@ -14028,6 +14036,44 @@
      "content_length": 218112
     }
    }
+  },
+  "Nayarit/143": {
+   "id": 143,
+   "entidad": "Nayarit",
+   "nombre": "Ley del Sistema Estatal de Seguridad Pública del Estado de Nayarit",
+   "pdf": {
+    "firma": {
+     "etag": "6b189216-bad2b",
+     "last_modified": "Tue, 08 Dec 2026 23:26:14 GMT",
+     "content_length": 765227
+    }
+   },
+   "word": {
+    "firma": {
+     "etag": "6445a-66227aac5b47c",
+     "last_modified": "Tue, 08 Dec 2026 23:26:08 GMT",
+     "content_length": 410714
+    }
+   }
+  },
+  "Federal/454": {
+   "id": 454,
+   "entidad": "Federal",
+   "nombre": "REGLAMENTO de la Ley Federal de Armas de Fuego y Explosivos",
+   "pdf": {
+    "firma": {
+     "etag": "8a33c-6624dfe8e33c0",
+     "last_modified": "Thu, 10 Dec 2026 21:09:43 GMT",
+     "content_length": 566076
+    }
+   },
+   "word": {
+    "firma": {
+     "etag": "29e00-6624dfebbfa80",
+     "last_modified": "Thu, 10 Dec 2026 21:09:46 GMT",
+     "content_length": 171520
+    }
+   }
   }
  },
  "catalogos": {
@@ -14410,7 +14456,7 @@
     "https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/ordenamientos_abrogados/tribunal_de_justicia_administrativa_de_nayarit_ley_organica_del_abrogada.docx",
     "https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/ordenamientos_abrogados/tribunal_de_justicia_administrativa_de_nayarit_ley_organica_del_abrogada.pdf"
    ],
-   "cobertura": 0.993
+   "cobertura": 1.0
   },
   "Federal": {
    "sha256_enlaces": "c5d0ad2c5230aaeccc03446ef0cd864952f8ef464f1c848f3a3608dda57ae4c8",
