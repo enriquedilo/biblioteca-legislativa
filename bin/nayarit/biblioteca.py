@@ -13,6 +13,20 @@ def savejson(path,value):
  fd,tmp=tempfile.mkstemp(dir=path.parent,prefix=path.name+'.',suffix='.tmp')
  with os.fdopen(fd,'w',encoding='utf-8') as f:json.dump(value,f,ensure_ascii=False,indent=2);f.flush();os.fsync(f.fileno())
  os.replace(tmp,path)
+def doc_a_texto(p):
+    """Texto de un .doc (Word 97-2003). En la Mac, textutil; en Linux (GitHub
+    Actions), antiword sin cortar líneas o, si no está, LibreOffice. Solo se usa
+    para el cotejo Word/PDF: el texto del acervo sale siempre del PDF."""
+    import shutil
+    if os.path.exists('/usr/bin/textutil'):
+        cmd = ['/usr/bin/textutil', '-convert', 'txt', '-stdout', str(p)]
+    elif shutil.which('antiword'):
+        cmd = ['antiword', '-w', '0', '-m', 'UTF-8.txt', str(p)]
+    elif shutil.which('soffice'):
+        cmd = ['soffice', '--headless', '--cat', str(p)]
+    else:
+        raise RuntimeError('Sin conversor de .doc: instala antiword o LibreOffice')
+    return subprocess.check_output(cmd).decode('utf-8', 'replace')
 def extract_word(data,ext):
  if ext=='docx':
   with zipfile.ZipFile(io.BytesIO(data)) as z:root=ET.fromstring(z.read('word/document.xml'))
@@ -20,7 +34,7 @@ def extract_word(data,ext):
   return '\n\n'.join(''.join(t.text or '' for t in p.findall('.//w:t',ns)) for p in root.findall('.//w:p',ns))
  with tempfile.TemporaryDirectory() as tmp:
   p=Path(tmp)/'original.doc';p.write_bytes(data)
-  return subprocess.check_output(['/usr/bin/textutil','-convert','txt','-stdout',str(p)]).decode('utf-8')
+  return doc_a_texto(p)
 def get(url):
  if not url:raise ValueError('El catálogo no ofrece enlace al original')
  return subprocess.check_output(['curl','-L','--fail','--silent','--show-error','--max-time','60','--retry','2',url])
