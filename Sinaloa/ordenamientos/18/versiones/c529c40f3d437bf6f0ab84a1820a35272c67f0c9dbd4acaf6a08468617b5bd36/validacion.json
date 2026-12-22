@@ -1,0 +1,92 @@
+{
+  "texto_conservado": true,
+  "paginas_pdf": 10,
+  "paginas_sin_texto": [],
+  "articulos_word": [
+    "1",
+    "1 bis",
+    "2",
+    "2 bis",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17"
+  ],
+  "articulos_pdf": [
+    "1",
+    "1 bis",
+    "2",
+    "2 bis",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17"
+  ],
+  "solo_pdf": [],
+  "solo_word": [],
+  "transitorios_word": 2,
+  "transitorios_pdf": 2,
+  "alcance": "Control mecánico; requiere cotejo visual y no certifica vigencia jurídica.",
+  "metadatos_normativos": {
+    "estado": "parcial: campos no localizados o estructura impresa no representable en el objeto solicitado",
+    "incidencias": [
+      {
+        "campo": "nombre_oficial",
+        "motivo": "El nombre del catálogo no aparece literal en la cabecera; queda null."
+      }
+    ],
+    "evidencia": {
+      "decreto_numero": {
+        "pagina": 1,
+        "texto": "DECRETO NÚMERO: 534"
+      },
+      "po_publicacion": {
+        "pagina": 1,
+        "texto": "* Publicado en el Periódico Oficial No. 060, de viernes 18 de Mayo de 2001"
+      },
+      "ultima_reforma": {
+        "pagina": 1,
+        "texto": "Última reforma publicado P.O. 151 del 16 de diciembre de 2026."
+      },
+      "abroga": [
+        {
+          "pagina": null,
+          "texto": "Se abroga la Ley que crea en el Estado de Sinaloa las bibliotecas populares, expedida por Decreto 569 por la XXXVI Legislatura del Honorable Congreso del Estado, publicada en el periódico oficial de fecha sábado 27 de mayo de 1939, y se derogan las disposiciones que se opongan a las normas previstas en la presente ley."
+        }
+      ]
+    },
+    "extractor": "bin/sinaloa_metadatos.py",
+    "heredado_de_version_anterior": {
+      "version": "f16e5e932da3256df6b74a40c048582911b833d3bf5ab655b84fa7266eb63299",
+      "campos": [
+        "decreto_numero",
+        "po_publicacion",
+        "abroga"
+      ],
+      "criterio": "Campos que no cambian con una reforma, tomados de la versión cotejada anterior tras comprobar que siguen impresos."
+    },
+    "fecha_extraccion": "2026-12-22T16:14:48.826635+00:00"
+  }
+}

@@ -14,13 +14,13 @@ trazabilidad de página, validada e indexada a nivel de artículo.
 
 | Acervo | Ordenamientos | Artículos de cuerpo | Transitorios | Secciones | Notas de reforma |
 |---|---:|---:|---:|---:|---:|
-| Federal | 448 | 58,957 | 18,057 | — | 35,498 |
-| Sinaloa | 151 | 18,912 | 3,279 | — | 4,754 |
-| Nayarit | 142 | 17,273 | 2,538 | — | 5,477 |
+| Federal | 448 | 58,959 | 18,061 | — | 35,502 |
+| Sinaloa | 151 | 18,915 | 3,295 | — | 4,774 |
+| Nayarit | 142 | 17,273 | 2,549 | — | 5,482 |
 | IEEN | 60 | 2,182 | 88 | 264 | 76 |
-| **Total** | **801** | **97,324** | **23,962** | **264** | **45,805** |
+| **Total** | **801** | **97,329** | **23,993** | **264** | **45,834** |
 
-Cifras al 15 de diciembre de 2026, tomadas de `<Acervo>/indices/articulado_resumen.json`.
+Cifras al 22 de diciembre de 2026, tomadas de `<Acervo>/indices/articulado_resumen.json`.
 
 - **Federal**: compilación de leyes federales vigentes de la Cámara de
   Diputados. 448 de los 454 ordenamientos catalogados: la Constitución, 9
