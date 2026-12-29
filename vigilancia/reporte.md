@@ -1,15 +1,8 @@
 # Vigilancia de reformas
 
-Corrida: 2026-12-29 00:26 UTC · 741 ordenamientos revisados · 2259s
+Corrida: 2026-12-29 16:14 UTC · 151 ordenamientos revisados · 181s
 
-**24 archivo(s) cambiaron.** Requiere conversión y validación: pasa este reporte al pipeline de mantenimiento.
-
-## Archivo modificado en el sitio oficial
-
-| Entidad | ID | Ordenamiento | Archivo | Detalle |
-|---|---:|---|---|---|
-| Nayarit | 43 | Ley de Derechos y Cultura Indígena del Estado de Nayarit | pdf | sha publicado 81e1821cde8c… != archivado 570c99d5b969… |
-| Nayarit | 43 | Ley de Derechos y Cultura Indígena del Estado de Nayarit | word | sha publicado f9bd6b08fbc2… != archivado 286006ecdfde… |
+**12 archivo(s) cambiaron.** Requiere conversión y validación: pasa este reporte al pipeline de mantenimiento.
 
 ## Cambio ya detectado, acervo aún sin actualizar
 
@@ -27,26 +20,6 @@ Corrida: 2026-12-29 00:26 UTC · 741 ordenamientos revisados · 2259s
 | Sinaloa | 55 | Ley de los Derechos de Niñas, Niños y Adolescentes | word | el archivo publicado sigue difiriendo del archivado (0c58ae7f3769… != ef983bc37f60…) |
 | Sinaloa | 101 | Ley Orgánica del Congreso del Estado de Sinaloa | pdf | el archivo publicado sigue difiriendo del archivado (85c23b2cfb36… != 945491bba447…) |
 | Sinaloa | 101 | Ley Orgánica del Congreso del Estado de Sinaloa | word | el archivo publicado sigue difiriendo del archivado (442d91e50b5a… != a88dd984e2c2…) |
-| Nayarit | 16 | Ley de Atención y Protección a Migrantes y sus Familias del  | pdf | el archivo publicado sigue difiriendo del archivado (a3a97db96d41… != 6a34e45cbc8b…) |
-| Nayarit | 16 | Ley de Atención y Protección a Migrantes y sus Familias del  | word | el archivo publicado sigue difiriendo del archivado (f9c08cc73535… != 6d5b6fa6a2e2…) |
-| Nayarit | 96 | Ley para Prevenir y Erradicar la Discriminación en el Estado | pdf | el archivo publicado sigue difiriendo del archivado (ba74ed072984… != 7be65463a628…) |
-| Nayarit | 96 | Ley para Prevenir y Erradicar la Discriminación en el Estado | word | el archivo publicado sigue difiriendo del archivado (be6a4a70c578… != 830756e27fec…) |
-| Nayarit | 134 | Reglamento para el Gobierno Interior del Congreso | pdf | el archivo publicado sigue difiriendo del archivado (d1d31e6cd7d1… != 90c923f27e7b…) |
-| Nayarit | 134 | Reglamento para el Gobierno Interior del Congreso | word | el archivo publicado sigue difiriendo del archivado (113b636c5737… != 311725f825d2…) |
-| Nayarit | 137 | Ley Orgánica del Poder Legislativo del Estado de Nayarit | pdf | el archivo publicado sigue difiriendo del archivado (22553a07005f… != 198d65a20678…) |
-| Nayarit | 137 | Ley Orgánica del Poder Legislativo del Estado de Nayarit | word | el archivo publicado sigue difiriendo del archivado (1e1950d710e4… != ad0a8633da80…) |
-| Federal | 169 | LEY Federal del Derecho de Autor | pdf | el archivo publicado sigue difiriendo del archivado (a31face7d4c7… != 1844f4e56b27…) |
-| Federal | 169 | LEY Federal del Derecho de Autor | word | el archivo publicado sigue difiriendo del archivado (83c8f7b45653… != 8c4c11b98889…) |
-
-## No se pudo leer el archivo
-
-| Entidad | ID | Ordenamiento | Archivo | Detalle |
-|---|---:|---|---|---|
-| Sinaloa | 33 | Ley de Entidades Paraestatales | word | URLError |
-| Sinaloa | 40 | Ley de Fomento para el Desarrollo Económico de Madres Jefas  | pdf | URLError |
-| Sinaloa | 50 | Ley de la Defensoría Pública | word | URLError |
-| Sinaloa | 62 | Ley Orgánica del Tribunal de Justicia Administrativa del Est | pdf | URLError |
-| Sinaloa | 73 | Ley de Protección de Datos Personales en Posesión de Sujetos | word | URLError |
 
 ---
 
