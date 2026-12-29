@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T22:04:04.151561+00:00",
+ "actualizado": "2026-12-28T23:48:49.487494+00:00",
  "ordenamientos": {
   "Sinaloa/1": {
    "id": 1,
@@ -125,8 +125,7 @@
      "last_modified": "Wed, 16 Dec 2026 18:26:15 GMT",
      "content_length": 1071583
     },
-    "sha256": "29b9c27caf431c4acf54c33e9dfe5de618a4ddef90b753f28136474901a165ab",
-    "bytes": 1071583
+    "sha256": "29b9c27caf431c4acf54c33e9dfe5de618a4ddef90b753f28136474901a165ab"
    },
    "word": {
     "firma": {
@@ -134,8 +133,7 @@
      "last_modified": "Wed, 16 Dec 2026 18:26:16 GMT",
      "content_length": 675840
     },
-    "sha256": "102b031b357fa495d540d8b75a670988991f828f7ec71fc19fff0b2369b4e47a",
-    "bytes": 675840
+    "sha256": "102b031b357fa495d540d8b75a670988991f828f7ec71fc19fff0b2369b4e47a"
    }
   },
   "Sinaloa/9": {
@@ -319,8 +317,7 @@
      "last_modified": "Thu, 17 Dec 2026 21:14:30 GMT",
      "content_length": 257392
     },
-    "sha256": "c9f5892604fe8b1e2d5f7e19e73e29a55597a5a540b17063c24fea55ecb75e7c",
-    "bytes": 257392
+    "sha256": "c9f5892604fe8b1e2d5f7e19e73e29a55597a5a540b17063c24fea55ecb75e7c"
    },
    "word": {
     "firma": {
@@ -328,8 +325,7 @@
      "last_modified": "Thu, 17 Dec 2026 21:14:30 GMT",
      "content_length": 69120
     },
-    "sha256": "f04178c5c2911c2fec90a4d7f5f8aaddcee741f740b21def069476837348744d",
-    "bytes": 69120
+    "sha256": "f04178c5c2911c2fec90a4d7f5f8aaddcee741f740b21def069476837348744d"
    }
   },
   "Sinaloa/19": {
@@ -456,8 +452,7 @@
      "last_modified": "Thu, 17 Dec 2026 21:16:51 GMT",
      "content_length": 354575
     },
-    "sha256": "d809b486ddc5782a822e1c5f3c97b4140beba6857368a6391d686e6e0d96b033",
-    "bytes": 354575
+    "sha256": "d809b486ddc5782a822e1c5f3c97b4140beba6857368a6391d686e6e0d96b033"
    },
    "word": {
     "firma": {
@@ -465,8 +460,7 @@
      "last_modified": "Thu, 17 Dec 2026 21:16:51 GMT",
      "content_length": 105472
     },
-    "sha256": "9b34d8f84ff6f7d41947fc3c4a537241585c7ba70c05379c5b111d21e15fd526",
-    "bytes": 105472
+    "sha256": "9b34d8f84ff6f7d41947fc3c4a537241585c7ba70c05379c5b111d21e15fd526"
    }
   },
   "Sinaloa/26": {
@@ -550,8 +544,11 @@
    "entidad": "Sinaloa",
    "nombre": "Ley de Deuda Pública",
    "pdf": {
-    "firma": null,
-    "error": "URLError"
+    "firma": {
+     "etag": "W/\"36e0b-2175485617",
+     "last_modified": "Wed, 18 Sep 2019 21:09:11 GMT",
+     "content_length": 224779
+    }
    },
    "word": {
     "firma": {
@@ -571,8 +568,7 @@
      "last_modified": "Thu, 17 Dec 2026 21:19:55 GMT",
      "content_length": 1114773
     },
-    "sha256": "f5c66252875bd21991634f5aab4b09198c11e80fc8262c21600e1c4fa2763a76",
-    "bytes": 1114773
+    "sha256": "f5c66252875bd21991634f5aab4b09198c11e80fc8262c21600e1c4fa2763a76"
    },
    "word": {
     "firma": {
@@ -580,8 +576,7 @@
      "last_modified": "Thu, 17 Dec 2026 21:19:55 GMT",
      "content_length": 138836
     },
-    "sha256": "ab914b1ab7c040baaf1e6ae66cf53f357e7e46bcf1fc4f30ed2328c0f0faa42e",
-    "bytes": 138836
+    "sha256": "ab914b1ab7c040baaf1e6ae66cf53f357e7e46bcf1fc4f30ed2328c0f0faa42e"
    }
   },
   "Sinaloa/32": {
@@ -615,11 +610,8 @@
     }
    },
    "word": {
-    "firma": {
-     "etag": "W/\"5ae1f-779411506",
-     "last_modified": "Mon, 03 Oct 2022 22:11:35 GMT",
-     "content_length": 372255
-    }
+    "firma": null,
+    "error": "URLError"
    }
   },
   "Sinaloa/34": {
@@ -627,8 +619,11 @@
    "entidad": "Sinaloa",
    "nombre": "Ley de Entrega y Recepción de los Asuntos y Recursos Públicos",
    "pdf": {
-    "firma": null,
-    "error": "URLError"
+    "firma": {
+     "etag": "W/\"1272f-3631580959",
+     "last_modified": "Wed, 18 Sep 2019 21:09:11 GMT",
+     "content_length": 75567
+    }
    },
    "word": {
     "firma": {
@@ -738,11 +733,8 @@
    "entidad": "Sinaloa",
    "nombre": "Ley de Fomento para el Desarrollo Económico de Madres Jefas de Familia",
    "pdf": {
-    "firma": {
-     "etag": "W/\"20523-359040876",
-     "last_modified": "Wed, 18 Sep 2019 21:09:11 GMT",
-     "content_length": 132387
-    }
+    "firma": null,
+    "error": "URLError"
    },
    "word": {
     "firma": {
@@ -821,8 +813,11 @@
     }
    },
    "word": {
-    "firma": null,
-    "error": "URLError"
+    "firma": {
+     "etag": "W/\"5d000-3685225140",
+     "last_modified": "Mon, 17 Aug 2026 20:08:44 GMT",
+     "content_length": 380928
+    }
    }
   },
   "Sinaloa/45": {
@@ -932,11 +927,8 @@
     }
    },
    "word": {
-    "firma": {
-     "etag": "W/\"f841-1741479851",
-     "last_modified": "Thu, 13 Jan 2022 19:17:54 GMT",
-     "content_length": 63553
-    }
+    "firma": null,
+    "error": "URLError"
    }
   },
   "Sinaloa/51": {
@@ -1025,8 +1017,7 @@
      "last_modified": "Thu, 17 Dec 2026 21:21:50 GMT",
      "content_length": 618511
     },
-    "sha256": "064a86de020f159840169f8f025f5bd1cb0f957014841fef57dcb163b7c931e2",
-    "bytes": 618511
+    "sha256": "064a86de020f159840169f8f025f5bd1cb0f957014841fef57dcb163b7c931e2"
    },
    "word": {
     "firma": {
@@ -1034,8 +1025,7 @@
      "last_modified": "Thu, 17 Dec 2026 21:21:50 GMT",
      "content_length": 125018
     },
-    "sha256": "0c58ae7f37692bb18f282584644556f78f87323c7ab871ff515cf593a2dfd04f",
-    "bytes": 125018
+    "sha256": "0c58ae7f37692bb18f282584644556f78f87323c7ab871ff515cf593a2dfd04f"
    }
   },
   "Sinaloa/56": {
@@ -1043,8 +1033,11 @@
    "entidad": "Sinaloa",
    "nombre": "Ley de los Trabajadores al Servicio de los Municipios\r\n",
    "pdf": {
-    "firma": null,
-    "error": "URLError"
+    "firma": {
+     "etag": "W/\"7014b-3204240855",
+     "last_modified": "Wed, 09 Sep 2026 18:53:20 GMT",
+     "content_length": 459083
+    }
    },
    "word": {
     "firma": {
@@ -1154,11 +1147,8 @@
    "entidad": "Sinaloa",
    "nombre": "Ley Orgánica del Tribunal de Justicia Administrativa del Estado de Sinaloa",
    "pdf": {
-    "firma": {
-     "etag": "W/\"77e06-1661909135",
-     "last_modified": "Mon, 03 Oct 2022 22:23:29 GMT",
-     "content_length": 491014
-    }
+    "firma": null,
+    "error": "URLError"
    },
    "word": {
     "firma": {
@@ -1268,8 +1258,11 @@
    "entidad": "Sinaloa",
    "nombre": "Ley de prestación de servicios para la atención, cuidado y desarrollo integral infantil",
    "pdf": {
-    "firma": null,
-    "error": "URLError"
+    "firma": {
+     "etag": "W/\"618f7-951613033",
+     "last_modified": "Thu, 24 Aug 2023 19:57:43 GMT",
+     "content_length": 399607
+    }
    },
    "word": {
     "firma": {
@@ -1367,11 +1360,8 @@
     }
    },
    "word": {
-    "firma": {
-     "etag": "W/\"23de1-3888595177",
-     "last_modified": "Thu, 31 Oct 2019 00:27:05 GMT",
-     "content_length": 146913
-    }
+    "firma": null,
+    "error": "URLError"
    }
   },
   "Sinaloa/74": {
@@ -1493,8 +1483,11 @@
    "entidad": "Sinaloa",
    "nombre": "Ley de Salud Mental",
    "pdf": {
-    "firma": null,
-    "error": "URLError"
+    "firma": {
+     "etag": "W/\"7b016-834844805",
+     "last_modified": "Tue, 21 Jul 2026 19:17:18 GMT",
+     "content_length": 503830
+    }
    },
    "word": {
     "firma": {
@@ -1725,8 +1718,11 @@
     }
    },
    "word": {
-    "firma": null,
-    "error": "URLError"
+    "firma": {
+     "etag": "W/\"13800-3628451985",
+     "last_modified": "Mon, 03 Oct 2022 22:09:20 GMT",
+     "content_length": 79872
+    }
    }
   },
   "Sinaloa/94": {
@@ -1872,8 +1868,7 @@
      "last_modified": "Wed, 16 Dec 2026 18:25:41 GMT",
      "content_length": 646017
     },
-    "sha256": "85c23b2cfb367ec3a7256249b39d7f3c5a0c14954794233f2f830610489f009f",
-    "bytes": 646017
+    "sha256": "85c23b2cfb367ec3a7256249b39d7f3c5a0c14954794233f2f830610489f009f"
    },
    "word": {
     "firma": {
@@ -1881,8 +1876,7 @@
      "last_modified": "Wed, 16 Dec 2026 18:25:41 GMT",
      "content_length": 446976
     },
-    "sha256": "442d91e50b5ae594915b7f35547a9061f32e4e13a09d13d59c8ec0824188d51b",
-    "bytes": 446976
+    "sha256": "442d91e50b5ae594915b7f35547a9061f32e4e13a09d13d59c8ec0824188d51b"
    }
   },
   "Sinaloa/102": {
@@ -1948,7 +1942,8 @@
    "nombre": "Ley para el Desarrollo de la Competitividad de las Micro, Pequeñas y Medianas Empresas",
    "pdf": {
     "firma": null,
-    "error": "URLError"
+    "sha256_prefijo": "971bf54ed2383e2efd30e30e6fd091ae5e39be3a3fd3f625c1ca41193b7138e8",
+    "bytes_prefijo": 262144
    },
    "word": {
     "firma": {
@@ -2172,8 +2167,11 @@
    "entidad": "Sinaloa",
    "nombre": "Ley para la Protección, Atención y Asistencia a las Víctimas de los Delitos en Materia de Trata de Personas",
    "pdf": {
-    "firma": null,
-    "error": "URLError"
+    "firma": {
+     "etag": "W/\"3c423-2266294493",
+     "last_modified": "Mon, 30 Jan 2023 18:00:00 GMT",
+     "content_length": 246819
+    }
    },
    "word": {
     "firma": {
@@ -2195,11 +2193,9 @@
     }
    },
    "word": {
-    "firma": {
-     "etag": "W/\"a287-175471036",
-     "last_modified": "Tue, 27 Aug 2024 22:13:33 GMT",
-     "content_length": 41607
-    }
+    "firma": null,
+    "sha256_prefijo": "4aecbb4d35f0e3122d815611032fa8d74e7275b3629abf1797abf56fae5d4d1a",
+    "bytes_prefijo": 41607
    }
   },
   "Sinaloa/120": {
@@ -2226,11 +2222,9 @@
    "entidad": "Sinaloa",
    "nombre": "Ley por las que se establece el Fondo para la Dotación y Mantenimiento de Equipo y Programas de Cómputo a los Planteles de Educación Pública Básica",
    "pdf": {
-    "firma": {
-     "etag": "W/\"9354-4223473544",
-     "last_modified": "Wed, 18 Sep 2019 21:09:13 GMT",
-     "content_length": 37716
-    }
+    "firma": null,
+    "sha256_prefijo": "02eee1a9f9cfdd05ccb3b77e4e1a63cc980108c128c614215895a2ce23614ae9",
+    "bytes_prefijo": 37716
    },
    "word": {
     "firma": {
@@ -2385,8 +2379,11 @@
     }
    },
    "word": {
-    "firma": null,
-    "error": "URLError"
+    "firma": {
+     "etag": "W/\"ccfc-2533696805",
+     "last_modified": "Thu, 24 Oct 2019 23:25:36 GMT",
+     "content_length": 52476
+    }
    }
   },
   "Sinaloa/131": {
@@ -2527,11 +2524,9 @@
    "entidad": "Sinaloa",
    "nombre": "Ley para la Dotación Gratuita de Uniformes, Calzado Deportivo y Útiles Escolares",
    "pdf": {
-    "firma": {
-     "etag": "W/\"1dcea-1536643605",
-     "last_modified": "Sat, 15 Aug 2020 18:48:08 GMT",
-     "content_length": 122090
-    }
+    "firma": null,
+    "sha256_prefijo": "7719b3af945105e82caafc0edcad5e84ca94b15fbe5ff4cfca6ef7d12f6d8f41",
+    "bytes_prefijo": 122090
    },
    "word": {
     "firma": {
@@ -2610,8 +2605,11 @@
     }
    },
    "word": {
-    "firma": null,
-    "error": "URLError"
+    "firma": {
+     "etag": "W/\"163b7-3539865813",
+     "last_modified": "Wed, 12 May 2021 15:41:14 GMT",
+     "content_length": 91063
+    }
    }
   },
   "Sinaloa/163": {
@@ -2797,11 +2795,9 @@
     }
    },
    "word": {
-    "firma": {
-     "etag": "W/\"bad3-3646146815",
-     "last_modified": "Wed, 10 Jan 2024 19:07:09 GMT",
-     "content_length": 47827
-    }
+    "firma": null,
+    "sha256_prefijo": "14dd198ffa1bf714274cc00452845eb5c8bd3090804fb3556ab50b9aac83af26",
+    "bytes_prefijo": 47827
    }
   },
   "Sinaloa/173": {
@@ -2854,8 +2850,11 @@
     }
    },
    "word": {
-    "firma": null,
-    "error": "URLError"
+    "firma": {
+     "etag": "W/\"73cd-3339483771",
+     "last_modified": "Mon, 23 Mar 2026 18:55:36 GMT",
+     "content_length": 29645
+    }
    }
   },
   "Nayarit/1": {
@@ -3153,8 +3152,7 @@
      "last_modified": "Thu, 17 Dec 2026 22:10:54 GMT",
      "content_length": 491719
     },
-    "sha256": "a3a97db96d41ef2b2c94a6922df4dffc355992c99ece8479daaadf389bba3b66",
-    "bytes": 491719
+    "sha256": "a3a97db96d41ef2b2c94a6922df4dffc355992c99ece8479daaadf389bba3b66"
    },
    "word": {
     "firma": {
@@ -3162,8 +3160,7 @@
      "last_modified": "Thu, 17 Dec 2026 18:23:02 GMT",
      "content_length": 98434
     },
-    "sha256": "f9c08cc735356ec841ac862b758e2647fee41209b167a6ec66c1a07dfda99fed",
-    "bytes": 98434
+    "sha256": "f9c08cc735356ec841ac862b758e2647fee41209b167a6ec66c1a07dfda99fed"
    }
   },
   "Nayarit/17": {
@@ -3666,17 +3663,21 @@
    "nombre": "Ley de Derechos y Cultura Indígena del Estado de Nayarit",
    "pdf": {
     "firma": {
-     "etag": "68d1b7c9-3090d",
-     "last_modified": "Mon, 22 Sep 2025 20:55:37 GMT",
-     "content_length": 198925
-    }
+     "etag": "6b2af896-45442",
+     "last_modified": "Tue, 22 Dec 2026 22:24:22 GMT",
+     "content_length": 283714
+    },
+    "sha256": "81e1821cde8cfe6b533606d908a0a1354ddc7f53429136b0e65694d73811c940",
+    "bytes": 283714
    },
    "word": {
     "firma": {
-     "etag": "68d1a168-266400",
-     "last_modified": "Mon, 22 Sep 2025 19:20:08 GMT",
-     "content_length": 2515968
-    }
+     "etag": "6b2af7cd-254e00",
+     "last_modified": "Tue, 22 Dec 2026 22:21:01 GMT",
+     "content_length": 2444800
+    },
+    "sha256": "f9bd6b08fbc286315b8ed893fe8d582b7b8f6b0706e108ce88a96480f499c75b",
+    "bytes": 2444800
    }
   },
   "Nayarit/44": {
@@ -4670,8 +4671,7 @@
      "last_modified": "Thu, 17 Dec 2026 18:30:25 GMT",
      "content_length": 418335
     },
-    "sha256": "ba74ed07298414ea8ff6ca0d4e74b979dea2e175755a8a4a23fab7e8cd57515a",
-    "bytes": 418335
+    "sha256": "ba74ed07298414ea8ff6ca0d4e74b979dea2e175755a8a4a23fab7e8cd57515a"
    },
    "word": {
     "firma": {
@@ -4679,8 +4679,7 @@
      "last_modified": "Thu, 17 Dec 2026 18:22:56 GMT",
      "content_length": 364187
     },
-    "sha256": "be6a4a70c578efc003168e95a7925547436c24842424f5ac1b7390db90f17b19",
-    "bytes": 364187
+    "sha256": "be6a4a70c578efc003168e95a7925547436c24842424f5ac1b7390db90f17b19"
    }
   },
   "Nayarit/97": {
@@ -5148,18 +5147,14 @@
      "etag": "6b1893da-cc538",
      "last_modified": "Tue, 08 Dec 2026 23:33:46 GMT",
      "content_length": 836920
-    },
-    "sha256": "4056bbc50b023a36d7657583d6e0948fd7907dc050b4c3e65fe298761ed7a2e8",
-    "bytes": 836920
+    }
    },
    "word": {
     "firma": {
      "etag": "6b1893c0-53000",
      "last_modified": "Tue, 08 Dec 2026 23:33:20 GMT",
      "content_length": 339968
-    },
-    "sha256": "d950ab305a709b2404cd0930ba0d295f4eb66bc862c93814960f139fb1450f54",
-    "bytes": 339968
+    }
    }
   },
   "Nayarit/122": {
@@ -5381,8 +5376,7 @@
      "last_modified": "Thu, 17 Dec 2026 18:29:46 GMT",
      "content_length": 1184794
     },
-    "sha256": "d1d31e6cd7d1b5f49bc20e76e4fd0a262ab6cf046bfee1329d93c15f8919e7fb",
-    "bytes": 1184794
+    "sha256": "d1d31e6cd7d1b5f49bc20e76e4fd0a262ab6cf046bfee1329d93c15f8919e7fb"
    },
    "word": {
     "firma": {
@@ -5390,8 +5384,7 @@
      "last_modified": "Thu, 17 Dec 2026 18:22:51 GMT",
      "content_length": 1008128
     },
-    "sha256": "113b636c5737a337bd5cf065e1645b281849080454b9afe3338f7d7b7f1b54a5",
-    "bytes": 1008128
+    "sha256": "113b636c5737a337bd5cf065e1645b281849080454b9afe3338f7d7b7f1b54a5"
    }
   },
   "Nayarit/135": {
@@ -5442,8 +5435,7 @@
      "last_modified": "Thu, 17 Dec 2026 18:29:16 GMT",
      "content_length": 544349
     },
-    "sha256": "22553a07005f7b4630ed0e9e0f03ea5b161a00f3f3e7cd4ce205d7a5b3242fa4",
-    "bytes": 544349
+    "sha256": "22553a07005f7b4630ed0e9e0f03ea5b161a00f3f3e7cd4ce205d7a5b3242fa4"
    },
    "word": {
     "firma": {
@@ -5451,8 +5443,7 @@
      "last_modified": "Thu, 17 Dec 2026 18:22:47 GMT",
      "content_length": 564224
     },
-    "sha256": "1e1950d710e48cb900a3812b73047cc1082b5f8d411d2b54fe3bcfc03280d535",
-    "bytes": 564224
+    "sha256": "1e1950d710e48cb900a3812b73047cc1082b5f8d411d2b54fe3bcfc03280d535"
    }
   },
   "Nayarit/138": {
@@ -8738,8 +8729,7 @@
      "last_modified": "Mon, 21 Dec 2026 16:32:19 GMT",
      "content_length": 980780
     },
-    "sha256": "a31face7d4c71bd459e67aaad6fd907a0569a5ad7af9089ac98d90e3029359ac",
-    "bytes": 980780
+    "sha256": "a31face7d4c71bd459e67aaad6fd907a0569a5ad7af9089ac98d90e3029359ac"
    },
    "word": {
     "firma": {
@@ -8747,8 +8737,7 @@
      "last_modified": "Mon, 21 Dec 2026 16:31:37 GMT",
      "content_length": 449536
     },
-    "sha256": "83c8f7b45653ccb77c414a47526ee6103e652b539a1a0d56e84e37cd20091ff4",
-    "bytes": 449536
+    "sha256": "83c8f7b45653ccb77c414a47526ee6103e652b539a1a0d56e84e37cd20091ff4"
    }
   },
   "Federal/170": {
@@ -12655,18 +12644,14 @@
      "etag": "2cc7b-563b487ca52c0",
      "last_modified": "Fri, 26 Jan 2018 21:25:07 GMT",
      "content_length": 183419
-    },
-    "sha256": "9fedca5f25e5e912e6a91ad595c8782841e8227ffe9538bfb55c8d0bd4d7d183",
-    "bytes": 183419
+    }
    },
    "word": {
     "firma": {
      "etag": "19200-563b487bb1080",
      "last_modified": "Fri, 26 Jan 2018 21:25:06 GMT",
      "content_length": 102912
-    },
-    "sha256": "7548a3452c614156252db90e3785cd995fb3debbe98b16c2c3648c2dd2078ffe",
-    "bytes": 102912
+    }
    }
   },
   "Federal/377": {
